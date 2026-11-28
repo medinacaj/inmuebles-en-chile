@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-11-28T18:15:47Z",
-  "lastAttemptAt": "2026-11-28T18:15:47Z",
+  "updatedAt": "2026-11-28T23:45:33Z",
+  "lastAttemptAt": "2026-11-28T23:45:33Z",
   "sources": [
     {
       "id": "df-economia",
@@ -60,7 +60,7 @@
         "origin": "rss",
         "credit": "Andres Perez",
         "alt": "",
-        "checkedAt": "2026-11-28T18:15:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -71,7 +71,15 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T14:19:42Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
+      "image": {
+        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/images-1.jpeg",
+        "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/los-errores-de-fin-de-ano-que-cuestan-dinero-a-los-gestores-del-arriendos-y-como-evitarlos/",
+        "origin": "opengraph",
+        "credit": "El Diario Inmobiliario",
+        "alt": "",
+        "checkedAt": "2026-11-28T23:45:33Z"
+      }
     },
     {
       "id": "5e8cdafb7cc1b042fe",
@@ -81,7 +89,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "9ebfa538909a073a7e",
@@ -91,7 +99,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-27T11:30:45Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "7da32500aef106bc01",
@@ -156,13 +164,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-25T16:30:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/N2D52SGW4NE37DPGO5MKFMC3HY.jpeg?auth=341a5510a5ce0eb3efb340bc68082aabdecf687f0322853b3ff1620d1b774268&smart=true&width=1280&height=981",
+        "url": "https://www.latercera.com/resizer/v2/N2D52SGW4NE37DPGO5MKFMC3HY.jpeg?auth=341a5510a5ce0eb3efb340bc68082aabdecf687f0322853b3ff1620d1b774268&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/que-proponen-los-partidos-espanoles-en-politicas-de-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Protesta contra los desahucios en España. Fotografía recuperada del sitio web de PAH",
-        "checkedAt": "2026-11-25T19:57:47Z"
-      }
+        "checkedAt": "2026-11-28T23:45:33Z"
+      },
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "8ba752aad406ef317e",
@@ -189,6 +198,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-24T19:11:35Z",
+      "imageCheckedAt": "2026-11-28T18:15:47Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BYFBKDV3VNFTVDGU7O6CGTB63E.jpg?auth=2ed6bf585c0ad547047fa8e569f9be50bfa3db6d75fd48ccbe2f92dc1ff928dd&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/expectativas-para-comprar-vivienda-se-deterioran-y-optimismo-cae-a-su-nivel-mas-bajo-desde-abril-de-2024-segun-sondeo/",
@@ -196,8 +206,7 @@
         "credit": "La Tercera",
         "alt": "Javier Salvo/Aton Chile",
         "checkedAt": "2026-11-28T18:15:47Z"
-      },
-      "imageCheckedAt": "2026-11-28T18:15:47Z"
+      }
     },
     {
       "id": "7bd4630998b102bfd5",
@@ -207,6 +216,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-24T19:00:00Z",
+      "imageCheckedAt": "2026-11-28T18:15:47Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/FHH2LEE3YJAJDD4VZ5FCCIXOW4.jpg?auth=43a6c1fb9a8c6ae9cbbc184f7b2f7b35e5d76da1f5a38c75d8deb1b58abcbecf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/planos-reguladores-vs-cambios-a-la-ordenanza-de-construccion-la-batalla-legal-que-se-viene-entre-municipios-y-gobierno/",
@@ -214,8 +224,7 @@
         "credit": "La Tercera",
         "alt": "EDIFICIOS GUETO - Guetos verticales",
         "checkedAt": "2026-11-28T18:15:47Z"
-      },
-      "imageCheckedAt": "2026-11-28T18:15:47Z"
+      }
     },
     {
       "id": "e503b9934a557672dc",
@@ -236,13 +245,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:20:17Z",
       "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/CLUSTER-INMOBILIARIO-4.png",
+        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/CLUSTER-INMOBILIARIO-2.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/cluster-inmobiliario-etmday-2026-copiar-2/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "El Diario Inmobiliario",
         "alt": "",
-        "checkedAt": "2026-11-25T19:57:47Z"
-      }
+        "checkedAt": "2026-11-28T23:45:33Z"
+      },
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "d9880af7d4991ef216",
@@ -259,7 +269,8 @@
         "credit": "El Diario Inmobiliario",
         "alt": "Viviendas en Beja, Portugal, distrito que registró la mayor alza anual de los precios de arriendo.",
         "checkedAt": "2026-11-25T19:57:47Z"
-      }
+      },
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "e4a922e72a9a7b59fb",
@@ -297,14 +308,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T21:13:14Z",
-      "imageCheckedAt": "2026-11-25T19:57:47Z",
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/DRM6URJ5JBHNZOCVN2ATTOXJ5Y.jpeg?auth=b106cc2abf57a06c507a4206bcc68137a784e10afeacaf473562914c6f24af19&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/reportan-caida-de-avioneta-en-condominio-de-penalolen-habria-cuatro-personas-lesionadas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Accidente aéreo en Peñalolén",
-        "checkedAt": "2026-11-25T19:57:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -315,14 +326,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T15:41:06Z",
-      "imageCheckedAt": "2026-11-25T19:57:47Z",
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/5UCPLIL7Y5FCTGUVOF6BFWPWFE.jpg?auth=6cebe6fd11e5f367490b296edb5fba5854b21f4a2ab501927214ab146c107ba5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/gobernador-orrego-cuestiona-nueva-ordenanza-de-construccion-esto-es-pan-para-hoy-pan-para-manana/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Claudio Orrego",
-        "checkedAt": "2026-11-25T19:57:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -351,14 +362,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T13:07:39Z",
-      "imageCheckedAt": "2026-11-25T19:57:47Z",
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/NIEWMJUTD5HWZIIZ5P5RF7OAHQ.jpeg?auth=b812fa8228e1ff9061ad7158ee57440d9d6c7380a7f9920194948c73b0e6c619&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/mas-de-2-mil-aislados-y-casi-40-viviendas-afectadas-se-registran-en-las-regiones-de-coquimbo-y-atacama/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Crecida de ríos en Atacama",
-        "checkedAt": "2026-11-25T19:57:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -405,14 +416,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T10:00:00Z",
-      "imageCheckedAt": "2026-11-25T19:57:47Z",
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OCWMV2SUG5EBRA63MBWYETZAJI.jpg?auth=6d15bc6b89816f608fdb14ef2bf69fc0b3addd2cc59bb5621f90066d1fbbfa70&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/colliers-calcula-el-efecto-de-nueva-ordenanza-de-construccion-en-el-acceso-a-la-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "vivienda",
-        "checkedAt": "2026-11-25T19:57:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -441,7 +452,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-20T09:12:07Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "be21692cf1631c1150",
@@ -451,7 +462,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-20T02:39:08Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "c79f13cc4340560c82",
@@ -529,14 +540,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-18T12:21:56Z",
-      "imageCheckedAt": "2026-11-25T19:57:47Z",
+      "imageCheckedAt": "2026-11-28T23:45:33Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/WYSMVGO72FCQNOYZU3BWJTF23A.jpg?auth=044681e4ead42ef000bbe694a2731df06a23644cc9e72daf8355a64001abbce0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/senapred-reporta-mas-de-1700-personas-aisladas-y-34-viviendas-con-danos-menores-por-crecidas-de-rios-en-atacama-y-coquimbo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Senapred reporta más de 1.700 personas aisladas y 34 viviendas con daños menores por crecidas de ríos en Atacama y Coquimbo",
-        "checkedAt": "2026-11-25T19:57:47Z"
+        "checkedAt": "2026-11-28T23:45:33Z"
       }
     },
     {
@@ -641,7 +652,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-17T09:10:52Z",
-      "imageCheckedAt": "2026-11-26T19:39:58Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "00fd619acfbc99110c",
@@ -651,7 +662,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-17T09:10:43Z",
-      "imageCheckedAt": "2026-11-26T19:39:58Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "739d2564251afaca05",
@@ -661,7 +672,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-17T09:10:36Z",
-      "imageCheckedAt": "2026-11-26T19:39:58Z"
+      "imageCheckedAt": "2026-11-28T23:45:33Z"
     },
     {
       "id": "89e762df73dc1b01f1",
@@ -719,8 +730,8 @@
     }
   ],
   "imageStats": {
-    "total": 26,
+    "total": 27,
     "checkedArticles": 16,
-    "unavailable": 9
+    "unavailable": 8
   }
 }

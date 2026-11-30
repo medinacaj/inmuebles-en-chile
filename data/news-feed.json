@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "ok",
-  "updatedAt": "2026-11-29T18:43:54Z",
-  "lastAttemptAt": "2026-11-29T18:43:54Z",
+  "health": "degraded",
+  "updatedAt": "2026-11-30T23:26:13Z",
+  "lastAttemptAt": "2026-11-30T23:26:13Z",
   "sources": [
     {
       "id": "df-economia",
@@ -19,23 +19,68 @@
     {
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0,
+      "error": "TimeoutError"
     },
     {
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "sii-noticias",
       "name": "Servicio de Impuestos Internos",
       "ok": true,
-      "count": 0
+      "count": 1
     }
   ],
   "items": [
+    {
+      "id": "b02ad4ed31a0fb6fc9",
+      "title": "Asmar destaca el impacto de elevar las compras locales en construcción naval para impulsar la economía",
+      "url": "https://www.latercera.com/pulso/noticia/asmar-destaca-el-impacto-de-elevar-las-compras-locales-en-construccion-naval-para-impulsar-la-economia/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-11-30T18:49:51Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/MXX3DARZIZHF3HPB25S7GOPHSA.jpeg?auth=ac59535e2ef332ed6f0a7483431dd66823e25db209af426873bd0d1b8000213e&smart=true&width=1024&height=683",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/asmar-destaca-el-impacto-de-elevar-las-compras-locales-en-construccion-naval-para-impulsar-la-economia/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-11-30T23:26:13Z"
+      }
+    },
+    {
+      "id": "269711c945af78f229",
+      "title": "Pablo Longueira anuncia la creación de fundación que tendrá como objetivo la construcción de una coalición política",
+      "url": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-11-30T16:29:40Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&smart=true&width=5184&height=3456",
+        "sourceUrl": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
+        "origin": "rss",
+        "credit": "PEDRO RODRIGUEZ",
+        "alt": "17-06-2026 PABLO LONGUEIRA FOTO: PEDRO RODRIGUEZ",
+        "checkedAt": "2026-11-30T23:26:13Z"
+      }
+    },
+    {
+      "id": "22d2a5306ce362a77e",
+      "title": "Este 1Â° de diciembre entra en vigencia la exenciÃ³n y la devoluciÃ³n especial transitorias del IVA a la venta de viviendas nuevas",
+      "url": "https://www.sii.cl/noticias/2026/301126noti02pcr.htm",
+      "source": "Servicio de Impuestos Internos",
+      "sourceId": "sii-noticias",
+      "category": "Proyectos",
+      "publishedAt": "2026-11-30T14:51:27Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
+    },
     {
       "id": "e474962ba0b1edb1a8",
       "title": "Darinka Czischke, urbanista: “Esos guetos verticales hay que pararlos. Definitivamente, eso no es vivienda adecuada para nadie”",
@@ -95,7 +140,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-28T12:16:57Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "8676b09588dade0726",
@@ -140,7 +185,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "9ebfa538909a073a7e",
@@ -150,7 +195,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-27T11:30:45Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "7da32500aef106bc01",
@@ -161,13 +206,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-11-26T18:07:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/7OKREDKQ3BEWPE4L77CT4QKZQ4.jpg?auth=dfb16613c3f8d1255d26de38f7e64bfd69138db1e3da3fd7a65617c1162c5658&smart=true&width=1200&height=800",
+        "url": "https://www.latercera.com/resizer/v2/7OKREDKQ3BEWPE4L77CT4QKZQ4.jpg?auth=dfb16613c3f8d1255d26de38f7e64bfd69138db1e3da3fd7a65617c1162c5658&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/este-viernes-termina-la-postulacion-al-subsidio-ds1-como-solicitar-el-nuevo-tramo-4000/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Este viernes termina la postulación al Subsidio DS1: ¿Cómo solicitar el nuevo Tramo 4.000? Foto referencial.",
-        "checkedAt": "2026-11-26T19:39:58Z"
-      }
+        "checkedAt": "2026-11-30T23:26:13Z"
+      },
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "95d7f0c0b273c03c33",
@@ -178,13 +224,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-26T14:50:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/RIAHH6W7Z5HCBBYBPJAA3LV6FU.jpg?auth=1a02c9dca5a7f5d0e51bb7cf841785083126252bc952a7e61d01ce0957d054e7&smart=true&width=3500&height=2625",
+        "url": "https://www.latercera.com/resizer/v2/RIAHH6W7Z5HCBBYBPJAA3LV6FU.jpg?auth=1a02c9dca5a7f5d0e51bb7cf841785083126252bc952a7e61d01ce0957d054e7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/justicia-culpa-a-fisco-por-socavon-en-vina-y-lo-obliga-a-indemnizar-a-dueno-de-departamento-desalojado/",
-        "origin": "rss",
-        "credit": "DEDVI MISSENE",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "21 MARZO 2024 VISTA AEREA DEL SOCAVON EN LAS DUNAS DE VINA DEL MAR CON CON..",
-        "checkedAt": "2026-11-26T19:39:58Z"
-      }
+        "checkedAt": "2026-11-30T23:26:13Z"
+      },
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "d2310eec886838cd85",
@@ -194,7 +241,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:37Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "66dbc17a046e64aeb7",
@@ -204,7 +251,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:22Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "005abd3b1906f5f9a6",
@@ -239,7 +286,8 @@
         "credit": "El Diario Inmobiliario",
         "alt": "",
         "checkedAt": "2026-11-26T19:39:58Z"
-      }
+      },
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "d527fe9194d89a0130",
@@ -313,7 +361,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:19:34Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/BEJA.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/arriendos-portugal-alzas-precios/",
@@ -331,14 +379,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-23T20:45:16Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OMOAIZG4ZRD2FKDT5LRBC24ZVI.jpg?auth=58cca11eee88fafc3e9ca1c4bbe87b5e0f4415b13e691ba51c1876c747655e5a&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/pedro-sanchez-anuncia-un-nuevo-impuesto-a-ultrarricos-que-recaudara-2000-millones-para-vivienda-pensiones-y-crianza/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Pedro Sánchez saluda durante un acto de campaña del 29-N en Córdoba, Andalucía, el 23 de noviembre de 2026. Foto: Europa Press",
-        "checkedAt": "2026-11-27T19:29:53Z"
+        "checkedAt": "2026-11-30T23:26:13Z"
       }
     },
     {
@@ -485,14 +533,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-20T12:59:08Z",
-      "imageCheckedAt": "2026-11-27T19:29:53Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RD6YA4IS7ZEQHMPD5OYC5B5W3U.png?auth=4264b66623d4ed0be5e09c774a8027b84068ff24c80014901840b733923231ac&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/emergencia-por-crecidas-mas-de-2-mil-personas-aisladas-y-41-viviendas-con-danos-en-atacama-y-coquimbo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Crecida de ríos en Atacama.",
-        "checkedAt": "2026-11-27T19:29:53Z"
+        "checkedAt": "2026-11-30T23:26:13Z"
       }
     },
     {
@@ -503,7 +551,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-20T09:12:07Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "be21692cf1631c1150",
@@ -513,7 +561,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-20T02:39:08Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z"
+      "imageCheckedAt": "2026-11-30T23:26:13Z"
     },
     {
       "id": "c79f13cc4340560c82",
@@ -573,14 +621,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-11-18T13:36:17Z",
-      "imageCheckedAt": "2026-11-26T19:39:58Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/CCKGB7UFXBF7ZFGLI2DNUERBCA.jpg?auth=a7cab1b05dce8238aa0618e865b869efe7a108d3ef589fc3a68fc4e2656fdc11&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/comienza-la-postulacion-al-nuevo-tramo-4000-del-subsidio-ds1-como-postular/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Comienza la postulación al nuevo Tramo 4.000 del Subsidio DS1: ¿Cómo postular? Foto Pixabay.",
-        "checkedAt": "2026-11-26T19:39:58Z"
+        "checkedAt": "2026-11-30T23:26:13Z"
       }
     },
     {
@@ -609,7 +657,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-18T10:54:18Z",
-      "imageCheckedAt": "2026-11-26T19:39:58Z",
+      "imageCheckedAt": "2026-11-30T23:26:13Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2023/10/SANTIAGO-DE-CHILE-region-metropolitana.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/en-la-region-metropolitana-se-pide-hasta-un-8-mas-de-lo-que-se-paga-por-un-departamento-ya-arrendado/",
@@ -694,41 +742,11 @@
         "alt": "Senapred llama a evitar acercamientos al Río del Carmen en Alto del Carmen por alerta de crecida",
         "checkedAt": "2026-11-28T18:15:47Z"
       }
-    },
-    {
-      "id": "f7e0c142ba1e9b4563",
-      "title": "Santiago concentra los desistimientos de departamentos y Buin lidera los de casas en septiembre",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/santiago-concentra-los-desistimientos-de-departamentos-y-buin-lidera-los-de-casas-en-septiembre/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-17T09:10:52Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z"
-    },
-    {
-      "id": "00fd619acfbc99110c",
-      "title": "Puerto Varas, Puerto Montt, y Punta Arenas incorporan la construcción industrializada en proyectos residenciales",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/construccion-industrializada-sur-chile/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Proyectos",
-      "publishedAt": "2026-11-17T09:10:43Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z"
-    },
-    {
-      "id": "739d2564251afaca05",
-      "title": "CChC proyecta un alza de 20,3% en las ventas de viviendas para 2027 y anticipa recuperación de la inversión en construcción",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/cchc-proyecta-alza-ventas-viviendas-2027/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-17T09:10:36Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z"
     }
   ],
   "imageStats": {
-    "total": 27,
+    "total": 29,
     "checkedArticles": 16,
-    "unavailable": 16
+    "unavailable": 11
   }
 }

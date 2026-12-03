@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-02T08:02:25Z",
-  "lastAttemptAt": "2026-12-02T08:02:25Z",
+  "updatedAt": "2026-12-03T12:40:04Z",
+  "lastAttemptAt": "2026-12-03T12:40:04Z",
   "sources": [
     {
       "id": "df-economia",
@@ -26,7 +26,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "id": "sii-noticias",
@@ -36,6 +36,83 @@
     }
   ],
   "items": [
+    {
+      "id": "899e27117dab4e3664",
+      "title": "SERNAC, CChC y CONAR presentan decálogo de buenas prácticas para la publicidad inmobiliaria",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/decalogo-publicidad-inmobiliaria-sernac-cchc-conar/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T07:22:09Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
+    {
+      "id": "0d3ec03d40e3a4db0c",
+      "title": "Viviendas usadas bajo presión: cómo la exención del IVA podría cambiar los precios del mercado",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/exencion-iva-viviendas-usadas-precios/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T07:21:59Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
+    {
+      "id": "0f90c9eea2749b9963",
+      "title": "Santiago concentra el 13,6% de la oferta de arriendos en Chile: las comunas con más propiedades y mayores precios",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/arriendos-chile-comunas-oferta-precios/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T07:21:36Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
+    {
+      "id": "7b1b5ef97b79cbe292",
+      "title": "Gobierno ve que hay más de 160 proyectos de vivienda social en riesgo sin la extensión del crédito especial para constructoras",
+      "url": "https://www.latercera.com/pulso/noticia/gobierno-estima-que-mas-de-160-proyectos-de-vivienda-social-no-se-realizaran-si-no-se-extiende-el-credito-especial-para-constructoras/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-02T23:40:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/LOCSTVYKUBDDNKZY6UMDQFVO6A.jpeg?auth=b59652882334423abc953f0a37bec1fd70a3c5b15f3a59d29bb0a25ac7434700&smart=true&width=3862&height=2575",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/gobierno-estima-que-mas-de-160-proyectos-de-vivienda-social-no-se-realizaran-si-no-se-extiende-el-credito-especial-para-constructoras/",
+        "origin": "rss",
+        "credit": "Diego Martin",
+        "alt": "Fuerte derrumbe en expectativas de inversión este año",
+        "checkedAt": "2026-12-03T12:40:04Z"
+      }
+    },
+    {
+      "id": "05bca74d6e9265764c",
+      "title": "Nuevos proyectos de construcción aumentan 73% hasta septiembre, pero ingresos caen en octubre",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/nuevos-proyectos-construccion-chile-2026/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-02T09:44:28Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
+    {
+      "id": "c481d5d6f7a6c4281b",
+      "title": "Registro Social de Hogares: estudio detecta 53% de hogares unipersonales y advierte diferencias en la asignación de subsidios",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/registro-social-de-hogares-estudio-diferencias/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-02T09:43:40Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
+    {
+      "id": "efe59c543a3cced69c",
+      "title": "Viviendas con entrega inmediata: los nuevos precios tras la rebaja del IVA",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/viviendas-con-entrega-inmediata-los-nuevos-precios-tras-la-rebaja-del-iva/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-01T16:22:47Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
+    },
     {
       "id": "af6c550ce117ee46b3",
       "title": "Empresas están firmando arriendos de oficinas por más de cinco años: contratos ya representan el 33,3% de las operaciones",
@@ -98,7 +175,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -149,13 +226,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-29T09:30:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&smart=true&width=5524&height=3683",
+        "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
-        "origin": "rss",
-        "credit": "MARIO TELLEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "26/11/2026 - DARINKA CZISCHKE. Foto: Mario Tellez",
-        "checkedAt": "2026-11-29T18:43:54Z"
-      }
+        "checkedAt": "2026-12-03T12:40:04Z"
+      },
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "cf75f4e6d8573f5747",
@@ -166,13 +244,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:40:14Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&smart=true&width=4000&height=2667",
+        "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
-        "origin": "rss",
-        "credit": "DIEGO MARTIN/ATON CHILE",
-        "alt": "",
-        "checkedAt": "2026-11-29T18:43:54Z"
-      }
+        "origin": "opengraph",
+        "credit": "La Tercera",
+        "alt": "Turbazo",
+        "checkedAt": "2026-12-03T12:40:04Z"
+      },
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "db4028b265d90338e2",
@@ -183,13 +262,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:11:06Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&smart=true&width=611&height=680",
+        "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&height=630&width=1200&focal=291%2C356",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: @bayron_lopez01",
-        "checkedAt": "2026-11-29T18:43:54Z"
-      }
+        "checkedAt": "2026-12-03T12:40:04Z"
+      },
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "00d0b401efd88f990b",
@@ -209,6 +289,7 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-11-28T10:00:00Z",
+      "imageCheckedAt": "2026-12-02T08:02:25Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XL5XYDPPPRD3RLJY563G3BUGWM.jpg?auth=9cc88d214973f1f4168f487213f5acbd48b12be1e166e5cbc49cd2558555e8c7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estudio-estima-que-el-fonavi-tendra-un-efecto-acotado-en-las-tasas-hipotecarias-si-no-esta-dispuesto-a-asumir-perdidas/",
@@ -216,8 +297,7 @@
         "credit": "La Tercera",
         "alt": "Christian Larrain",
         "checkedAt": "2026-12-02T08:02:25Z"
-      },
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      }
     },
     {
       "id": "c1113285b0f568d0de",
@@ -393,7 +473,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:20:33Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "2cd06cf18ee53140d8",
@@ -457,7 +537,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-23T13:23:00Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     },
     {
       "id": "5dbf70074aaf3bd1df",
@@ -485,14 +565,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T15:41:06Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/5UCPLIL7Y5FCTGUVOF6BFWPWFE.jpg?auth=6cebe6fd11e5f367490b296edb5fba5854b21f4a2ab501927214ab146c107ba5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/gobernador-orrego-cuestiona-nueva-ordenanza-de-construccion-esto-es-pan-para-hoy-pan-para-manana/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Claudio Orrego",
-        "checkedAt": "2026-11-28T23:45:33Z"
+        "checkedAt": "2026-12-03T12:40:04Z"
       }
     },
     {
@@ -521,14 +601,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T13:07:39Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/NIEWMJUTD5HWZIIZ5P5RF7OAHQ.jpeg?auth=b812fa8228e1ff9061ad7158ee57440d9d6c7380a7f9920194948c73b0e6c619&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/mas-de-2-mil-aislados-y-casi-40-viviendas-afectadas-se-registran-en-las-regiones-de-coquimbo-y-atacama/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Crecida de ríos en Atacama",
-        "checkedAt": "2026-11-28T23:45:33Z"
+        "checkedAt": "2026-12-03T12:40:04Z"
       }
     },
     {
@@ -575,14 +655,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-21T10:00:00Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OCWMV2SUG5EBRA63MBWYETZAJI.jpg?auth=6d15bc6b89816f608fdb14ef2bf69fc0b3addd2cc59bb5621f90066d1fbbfa70&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/colliers-calcula-el-efecto-de-nueva-ordenanza-de-construccion-en-el-acceso-a-la-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "vivienda",
-        "checkedAt": "2026-11-28T23:45:33Z"
+        "checkedAt": "2026-12-03T12:40:04Z"
       }
     },
     {
@@ -631,106 +711,12 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-19T08:33:29Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
-    },
-    {
-      "id": "8e3f004aeb39b12c6f",
-      "title": "Santiago y Macul concentran el mayor ingreso de departamentos nuevos a la oferta inmobiliaria en septiembre",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/departamentos-nuevos-santiago-septiembre-2026/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-19T08:31:30Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
-    },
-    {
-      "id": "17897c99c3b6a7b501",
-      "title": "Subsidio DS1 Tramo 4: comenzó la postulación al beneficio que entrega 400 UF para comprar viviendas de hasta 4.000 UF",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/subsidio-ds1-tramo-4-requisitos-postulacion-2026/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-19T08:31:14Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
-    },
-    {
-      "id": "b97c4f47322071a461",
-      "title": "Cenco Malls inicia construcción de su primer outlet en Maipú con una inversión de US$35 millones",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/outlet-maipu-cenco-malls/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-19T08:30:58Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
-    },
-    {
-      "id": "7abee1b361c2813431",
-      "title": "El 88% de los franceses considera difícil encontrar una vivienda, según encuesta de Ifop",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/franceses-dificultades-acceso-vivienda-ifop/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-19T08:19:34Z",
-      "imageCheckedAt": "2026-11-29T18:43:54Z"
-    },
-    {
-      "id": "e9194666efa381b22a",
-      "title": "Comienza la postulación al nuevo Tramo 4.000 del Subsidio DS1: ¿Cómo solicitarlo?",
-      "url": "https://www.latercera.com/servicios/noticia/comienza-la-postulacion-al-nuevo-tramo-4000-del-subsidio-ds1-como-postular/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-18T13:36:17Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/CCKGB7UFXBF7ZFGLI2DNUERBCA.jpg?auth=a7cab1b05dce8238aa0618e865b869efe7a108d3ef589fc3a68fc4e2656fdc11&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/servicios/noticia/comienza-la-postulacion-al-nuevo-tramo-4000-del-subsidio-ds1-como-postular/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Comienza la postulación al nuevo Tramo 4.000 del Subsidio DS1: ¿Cómo postular? Foto Pixabay.",
-        "checkedAt": "2026-11-30T23:26:13Z"
-      }
-    },
-    {
-      "id": "789c7f4015ea1276eb",
-      "title": "Senapred reporta más de 1.700 personas aisladas y 34 viviendas con daños menores por crecidas de ríos en Atacama y Coquimbo",
-      "url": "https://www.latercera.com/nacional/noticia/senapred-reporta-mas-de-1700-personas-aisladas-y-34-viviendas-con-danos-menores-por-crecidas-de-rios-en-atacama-y-coquimbo/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-18T12:21:56Z",
-      "imageCheckedAt": "2026-11-28T23:45:33Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/WYSMVGO72FCQNOYZU3BWJTF23A.jpg?auth=044681e4ead42ef000bbe694a2731df06a23644cc9e72daf8355a64001abbce0&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/senapred-reporta-mas-de-1700-personas-aisladas-y-34-viviendas-con-danos-menores-por-crecidas-de-rios-en-atacama-y-coquimbo/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Senapred reporta más de 1.700 personas aisladas y 34 viviendas con daños menores por crecidas de ríos en Atacama y Coquimbo",
-        "checkedAt": "2026-11-28T23:45:33Z"
-      }
-    },
-    {
-      "id": "a5aabf95daa0f5d498",
-      "title": "En la Región Metropolitana se pide hasta un 8% más de lo que se paga por un departamento ya arrendado",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/en-la-region-metropolitana-se-pide-hasta-un-8-mas-de-lo-que-se-paga-por-un-departamento-ya-arrendado/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-18T10:54:18Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2023/10/SANTIAGO-DE-CHILE-region-metropolitana.png",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/en-la-region-metropolitana-se-pide-hasta-un-8-mas-de-lo-que-se-paga-por-un-departamento-ya-arrendado/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-11-26T19:39:58Z"
-      }
+      "imageCheckedAt": "2026-12-03T12:40:04Z"
     }
   ],
   "imageStats": {
-    "total": 27,
+    "total": 25,
     "checkedArticles": 16,
-    "unavailable": 8
+    "unavailable": 10
   }
 }

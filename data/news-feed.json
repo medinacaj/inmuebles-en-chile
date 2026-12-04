@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-04T09:42:45Z",
-  "lastAttemptAt": "2026-12-04T09:42:45Z",
+  "updatedAt": "2026-12-04T19:10:05Z",
+  "lastAttemptAt": "2026-12-04T19:10:05Z",
   "sources": [
     {
       "id": "df-economia",
@@ -20,13 +20,13 @@
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 4
     },
     {
       "id": "sii-noticias",
@@ -36,6 +36,84 @@
     }
   ],
   "items": [
+    {
+      "id": "98a6fe4668e9584317",
+      "title": "“Yo soy del Colo”: alcalde de Santiago descarta la construcción del Estadio de la U en el Parque O’Higgins",
+      "url": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-04T19:05:11Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/RXEMIQ3XJNDFNNFK73FVWASUAY.jpg?auth=9cae069499ec356da8f62ac460f41e45895d241ded437033142980830dfaad82&smart=true&width=3343&height=2229",
+        "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
+        "origin": "rss",
+        "credit": "JONNATHAN OYARZUN/PHOTOSPORT",
+        "alt": "Foto: Jonnathan Oyarzun/Photosport.",
+        "checkedAt": "2026-12-04T19:10:05Z"
+      }
+    },
+    {
+      "id": "ea4f7b30c86d51ed52",
+      "title": "Incendio destruye cuatro viviendas de un cité en Estación Central",
+      "url": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-04T18:41:21Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/KYMJTMQMUFE3NHF7HHJKIBIO4E.jpg?auth=9c84d69706f202fef232982aa21119a11184a0e8b2331a39b40372d381af9e22&smart=true&width=1900&height=1070",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Foto referencial",
+        "checkedAt": "2026-12-04T19:10:05Z"
+      }
+    },
+    {
+      "id": "ccd812801e010134ec",
+      "title": "Inversionistas de Grupo Santafe presentan querella por estafa y acusan perjuicio de $3.840 millones en negocio inmobiliario",
+      "url": "https://www.latercera.com/pulso/noticia/inversionistas-de-grupo-santafe-presentan-querella-por-estafa-y-acusan-perjuicio-de-3840-millones-en-negocio-inmobiliario/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-04T15:00:06Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/A5ANAN3XLZC2LN4JJNBHRUI2HI.jpg?auth=0e6abad2f3d063736cce5d3f5f17300a776276a8768c07130c4601138a2da6d8&smart=true&width=6000&height=4000",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/inversionistas-de-grupo-santafe-presentan-querella-por-estafa-y-acusan-perjuicio-de-3840-millones-en-negocio-inmobiliario/",
+        "origin": "rss",
+        "credit": "JAVIER TORRES/ATON CHILE",
+        "alt": "Santiago 28 de enero 2025. Fachada de Juzgados de Garantia y Tribunales de juicio oral peal en el centro de Justicia. Javier Torres/Aton Chile",
+        "checkedAt": "2026-12-04T19:10:05Z"
+      }
+    },
+    {
+      "id": "9ecd4f42a969748bcc",
+      "title": "Este lunes comienza la sexta convocatoria al Subsidio Eléctrico: ¿Cómo postular?",
+      "url": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-04T14:19:52Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&smart=true&width=1900&height=1070",
+        "sourceUrl": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-04T19:10:05Z"
+      }
+    },
+    {
+      "id": "a07d306a066cf98303",
+      "title": "Estación Central, Independencia y Cerrillos lideran los arriendos más económicos de la Región Metropolitana",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/arriendos-mas-baratos-region-metropolitana/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-04T10:30:57Z",
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
+    },
     {
       "id": "f1ab3053a2d0c96ae5",
       "title": "Contraloría detecta irregularidades por más de $761 millones en construcción del Consultorio de Bahía Mansa",
@@ -85,7 +163,7 @@
         "origin": "rss",
         "credit": "El Diario Inmobiliario",
         "alt": "",
-        "checkedAt": "2026-12-04T09:42:45Z"
+        "checkedAt": "2026-12-04T19:10:05Z"
       }
     },
     {
@@ -96,7 +174,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -106,7 +184,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -116,7 +194,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -143,7 +221,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -153,7 +231,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -163,7 +241,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -193,6 +271,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-30T18:49:51Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/MXX3DARZIZHF3HPB25S7GOPHSA.jpeg?auth=ac59535e2ef332ed6f0a7483431dd66823e25db209af426873bd0d1b8000213e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/asmar-destaca-el-impacto-de-elevar-las-compras-locales-en-construccion-naval-para-impulsar-la-economia/",
@@ -200,8 +279,7 @@
         "credit": "La Tercera",
         "alt": "Segunda versión del Encuentro Empresarial de Magallanes en Punta Arenas.",
         "checkedAt": "2026-12-04T09:42:45Z"
-      },
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      }
     },
     {
       "id": "269711c945af78f229",
@@ -211,6 +289,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-30T16:29:40Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
@@ -218,8 +297,7 @@
         "credit": "La Tercera",
         "alt": "17-06-2026 PABLO LONGUEIRA FOTO: PEDRO RODRIGUEZ",
         "checkedAt": "2026-12-04T09:42:45Z"
-      },
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      }
     },
     {
       "id": "22d2a5306ce362a77e",
@@ -229,7 +307,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -239,7 +317,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "3f8b592f6a850bd02a",
@@ -249,7 +327,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "d55e3e411e4fad2814",
@@ -259,7 +337,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:15:20Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "986d258a5c714dd147",
@@ -269,7 +347,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:14:42Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "e474962ba0b1edb1a8",
@@ -527,7 +605,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:20:33Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "2cd06cf18ee53140d8",
@@ -537,7 +615,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:20:17Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-04T19:10:05Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/CLUSTER-INMOBILIARIO-2.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/cluster-inmobiliario-etmday-2026-copiar-2/",
@@ -591,7 +669,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-23T13:23:00Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      "imageCheckedAt": "2026-12-04T19:10:05Z"
     },
     {
       "id": "5dbf70074aaf3bd1df",
@@ -646,101 +724,11 @@
         "alt": "",
         "checkedAt": "2026-12-02T08:02:25Z"
       }
-    },
-    {
-      "id": "f33e5759abd6591fdc",
-      "title": "Crecida de ríos en Atacama y Coquimbo: más de 2 mil aislados y casi 40 viviendas con daños desde mediados de noviembre",
-      "url": "https://www.latercera.com/nacional/noticia/mas-de-2-mil-aislados-y-casi-40-viviendas-afectadas-se-registran-en-las-regiones-de-coquimbo-y-atacama/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T13:07:39Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/NIEWMJUTD5HWZIIZ5P5RF7OAHQ.jpeg?auth=b812fa8228e1ff9061ad7158ee57440d9d6c7380a7f9920194948c73b0e6c619&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/mas-de-2-mil-aislados-y-casi-40-viviendas-afectadas-se-registran-en-las-regiones-de-coquimbo-y-atacama/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Crecida de ríos en Atacama",
-        "checkedAt": "2026-12-03T12:40:04Z"
-      }
-    },
-    {
-      "id": "6a36346daefba4b6b4",
-      "title": "Estudiantes impulsan el mercado de arriendos en el eje República",
-      "url": "https://eldiarioinmobiliario.cl/noticias/nacional/estudiantes-impulsan-el-mercado-de-arriendos-en-el-eje-republica/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T12:07:19Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/images.jpeg",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/nacional/estudiantes-impulsan-el-mercado-de-arriendos-en-el-eje-republica/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-11-28T18:15:47Z"
-      }
-    },
-    {
-      "id": "f03ecfcbf0b5de2744",
-      "title": "Subsidios de emergencia al empleo: demanda duplica cupos que quedan por asignar",
-      "url": "https://www.latercera.com/pulso/noticia/subsidios-de-emergencia-al-empleo-demanda-duplica-cupos-que-quedan-por-asignar/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-21T10:00:00Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/JCSAOIE7D5FJHNDOZ5SXQKUNWM.JPG?auth=9e1a4d398a3be235a32ff2188fbc7599c2d697f7a2d15907c43e7ad331b811c9&height=630&width=1200&focal=2459%2C1240",
-        "sourceUrl": "https://www.latercera.com/pulso/noticia/subsidios-de-emergencia-al-empleo-demanda-duplica-cupos-que-quedan-por-asignar/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "06 Mayo 2025 Construccion , Trabajadores, empleo, cemento. Foto: Andres Perez",
-        "checkedAt": "2026-12-02T08:02:25Z"
-      }
-    },
-    {
-      "id": "ec41977d4027a89839",
-      "title": "Colliers calcula el efecto de nueva ordenanza de construcción en el acceso a la vivienda",
-      "url": "https://www.latercera.com/pulso/noticia/colliers-calcula-el-efecto-de-nueva-ordenanza-de-construccion-en-el-acceso-a-la-vivienda/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T10:00:00Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/OCWMV2SUG5EBRA63MBWYETZAJI.jpg?auth=6d15bc6b89816f608fdb14ef2bf69fc0b3addd2cc59bb5621f90066d1fbbfa70&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/pulso/noticia/colliers-calcula-el-efecto-de-nueva-ordenanza-de-construccion-en-el-acceso-a-la-vivienda/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "vivienda",
-        "checkedAt": "2026-12-03T12:40:04Z"
-      }
-    },
-    {
-      "id": "cdf47f2a500cc0730f",
-      "title": "Emergencia por crecidas: más de 2 mil personas aisladas y 41 viviendas con daños en Atacama y Coquimbo",
-      "url": "https://www.latercera.com/nacional/noticia/emergencia-por-crecidas-mas-de-2-mil-personas-aisladas-y-41-viviendas-con-danos-en-atacama-y-coquimbo/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-20T12:59:08Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/RD6YA4IS7ZEQHMPD5OYC5B5W3U.png?auth=4264b66623d4ed0be5e09c774a8027b84068ff24c80014901840b733923231ac&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/emergencia-por-crecidas-mas-de-2-mil-personas-aisladas-y-41-viviendas-con-danos-en-atacama-y-coquimbo/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Crecida de ríos en Atacama.",
-        "checkedAt": "2026-12-04T09:42:45Z"
-      }
     }
   ],
   "imageStats": {
-    "total": 28,
-    "checkedArticles": 16,
-    "unavailable": 9
+    "total": 27,
+    "checkedArticles": 15,
+    "unavailable": 15
   }
 }

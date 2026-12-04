@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-03T12:40:04Z",
-  "lastAttemptAt": "2026-12-03T12:40:04Z",
+  "updatedAt": "2026-12-04T09:42:45Z",
+  "lastAttemptAt": "2026-12-04T09:42:45Z",
   "sources": [
     {
       "id": "df-economia",
@@ -20,7 +20,7 @@
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "id": "la-tercera",
@@ -36,6 +36,58 @@
     }
   ],
   "items": [
+    {
+      "id": "f1ab3053a2d0c96ae5",
+      "title": "Contraloría detecta irregularidades por más de $761 millones en construcción del Consultorio de Bahía Mansa",
+      "url": "https://www.latercera.com/nacional/noticia/contraloria-detecta-irregularidades-por-mas-de-761-millones-en-construccion-del-consultorio-de-bahia-mansa/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T21:58:51Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/6ZCMHWEITVDZBA6XM26U4RJ2OM.jpg?auth=ef3a3d9eedd8b9e4307119bf90f0227981811be55ee53809f5834ce90affc6b1&smart=true&width=2455&height=1336",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/contraloria-detecta-irregularidades-por-mas-de-761-millones-en-construccion-del-consultorio-de-bahia-mansa/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Construcción del proyecto “Reposición Consultorio de Salud Rural Bahía Mansa, San Juan de la Costa”, a cargo del Servicio de Salud Osorno. Foto: contraloria.cl.",
+        "checkedAt": "2026-12-04T09:42:45Z"
+      }
+    },
+    {
+      "id": "707a61078d9d191637",
+      "title": "Sala Cuna Universal: el impacto en la demanda de locales y la inversión inmobiliaria",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T16:11:17Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
+      "image": {
+        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
+        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
+        "origin": "opengraph",
+        "credit": "El Diario Inmobiliario",
+        "alt": "",
+        "checkedAt": "2026-12-04T09:42:45Z"
+      }
+    },
+    {
+      "id": "f24a9c526a420b8bb3",
+      "title": "Dos comunas ícono de la inversión: comportamiento de pago de arriendos en Santiago y Estación Central",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-03T14:24:25Z",
+      "image": {
+        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Leasity_1-300x181.png",
+        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
+        "origin": "rss",
+        "credit": "El Diario Inmobiliario",
+        "alt": "",
+        "checkedAt": "2026-12-04T09:42:45Z"
+      }
+    },
     {
       "id": "899e27117dab4e3664",
       "title": "SERNAC, CChC y CONAR presentan decálogo de buenas prácticas para la publicidad inmobiliaria",
@@ -121,7 +173,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T07:47:33Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "45b06f06ab31f3c285",
@@ -131,7 +183,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-12-01T07:46:49Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "b02ad4ed31a0fb6fc9",
@@ -142,13 +194,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-30T18:49:51Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/MXX3DARZIZHF3HPB25S7GOPHSA.jpeg?auth=ac59535e2ef332ed6f0a7483431dd66823e25db209af426873bd0d1b8000213e&smart=true&width=1024&height=683",
+        "url": "https://www.latercera.com/resizer/v2/MXX3DARZIZHF3HPB25S7GOPHSA.jpeg?auth=ac59535e2ef332ed6f0a7483431dd66823e25db209af426873bd0d1b8000213e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/asmar-destaca-el-impacto-de-elevar-las-compras-locales-en-construccion-naval-para-impulsar-la-economia/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-11-30T23:26:13Z"
-      }
+        "alt": "Segunda versión del Encuentro Empresarial de Magallanes en Punta Arenas.",
+        "checkedAt": "2026-12-04T09:42:45Z"
+      },
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "269711c945af78f229",
@@ -159,13 +212,14 @@
       "category": "Mercado",
       "publishedAt": "2026-11-30T16:29:40Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&smart=true&width=5184&height=3456",
+        "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
-        "origin": "rss",
-        "credit": "PEDRO RODRIGUEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "17-06-2026 PABLO LONGUEIRA FOTO: PEDRO RODRIGUEZ",
-        "checkedAt": "2026-11-30T23:26:13Z"
-      }
+        "checkedAt": "2026-12-04T09:42:45Z"
+      },
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "22d2a5306ce362a77e",
@@ -225,6 +279,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T09:30:00Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
@@ -232,8 +287,7 @@
         "credit": "La Tercera",
         "alt": "26/11/2026 - DARINKA CZISCHKE. Foto: Mario Tellez",
         "checkedAt": "2026-12-03T12:40:04Z"
-      },
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      }
     },
     {
       "id": "cf75f4e6d8573f5747",
@@ -243,6 +297,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:40:14Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
@@ -250,8 +305,7 @@
         "credit": "La Tercera",
         "alt": "Turbazo",
         "checkedAt": "2026-12-03T12:40:04Z"
-      },
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      }
     },
     {
       "id": "db4028b265d90338e2",
@@ -261,6 +315,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:11:06Z",
+      "imageCheckedAt": "2026-12-03T12:40:04Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&height=630&width=1200&focal=291%2C356",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
@@ -268,8 +323,7 @@
         "credit": "La Tercera",
         "alt": "Foto: @bayron_lopez01",
         "checkedAt": "2026-12-03T12:40:04Z"
-      },
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
+      }
     },
     {
       "id": "00d0b401efd88f990b",
@@ -279,7 +333,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-28T12:16:57Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "8676b09588dade0726",
@@ -325,7 +379,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "9ebfa538909a073a7e",
@@ -335,7 +389,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-27T11:30:45Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "7da32500aef106bc01",
@@ -345,14 +399,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-11-26T18:07:00Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/7OKREDKQ3BEWPE4L77CT4QKZQ4.jpg?auth=dfb16613c3f8d1255d26de38f7e64bfd69138db1e3da3fd7a65617c1162c5658&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/este-viernes-termina-la-postulacion-al-subsidio-ds1-como-solicitar-el-nuevo-tramo-4000/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Este viernes termina la postulación al Subsidio DS1: ¿Cómo solicitar el nuevo Tramo 4.000? Foto referencial.",
-        "checkedAt": "2026-11-30T23:26:13Z"
+        "checkedAt": "2026-12-04T09:42:45Z"
       }
     },
     {
@@ -363,14 +417,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-26T14:50:00Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RIAHH6W7Z5HCBBYBPJAA3LV6FU.jpg?auth=1a02c9dca5a7f5d0e51bb7cf841785083126252bc952a7e61d01ce0957d054e7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/justicia-culpa-a-fisco-por-socavon-en-vina-y-lo-obliga-a-indemnizar-a-dueno-de-departamento-desalojado/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "21 MARZO 2024 VISTA AEREA DEL SOCAVON EN LAS DUNAS DE VINA DEL MAR CON CON..",
-        "checkedAt": "2026-11-30T23:26:13Z"
+        "checkedAt": "2026-12-04T09:42:45Z"
       }
     },
     {
@@ -381,7 +435,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:37Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "66dbc17a046e64aeb7",
@@ -391,7 +445,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:22Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
+      "imageCheckedAt": "2026-12-04T09:42:45Z"
     },
     {
       "id": "005abd3b1906f5f9a6",
@@ -419,7 +473,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-25T09:16:31Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/FEDERACION-DE-TENIS-DE-CHILE-2.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/poduje-desalojo-federacion-tenis-las-condes/",
@@ -501,7 +555,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:19:34Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/BEJA.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/arriendos-portugal-alzas-precios/",
@@ -519,14 +573,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-23T20:45:16Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OMOAIZG4ZRD2FKDT5LRBC24ZVI.jpg?auth=58cca11eee88fafc3e9ca1c4bbe87b5e0f4415b13e691ba51c1876c747655e5a&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/pedro-sanchez-anuncia-un-nuevo-impuesto-a-ultrarricos-que-recaudara-2000-millones-para-vivienda-pensiones-y-crianza/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Pedro Sánchez saluda durante un acto de campaña del 29-N en Córdoba, Andalucía, el 23 de noviembre de 2026. Foto: Europa Press",
-        "checkedAt": "2026-11-30T23:26:13Z"
+        "checkedAt": "2026-12-04T09:42:45Z"
       }
     },
     {
@@ -673,50 +727,20 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-20T12:59:08Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z",
+      "imageCheckedAt": "2026-12-04T09:42:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RD6YA4IS7ZEQHMPD5OYC5B5W3U.png?auth=4264b66623d4ed0be5e09c774a8027b84068ff24c80014901840b733923231ac&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/emergencia-por-crecidas-mas-de-2-mil-personas-aisladas-y-41-viviendas-con-danos-en-atacama-y-coquimbo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Crecida de ríos en Atacama.",
-        "checkedAt": "2026-11-30T23:26:13Z"
+        "checkedAt": "2026-12-04T09:42:45Z"
       }
-    },
-    {
-      "id": "97ccd4f62e709926cd",
-      "title": "Arriendos en Chile: Región Metropolitana registra los departamentos más económicos, mientras Maule lidera en casas",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/precios-arriendo-chile-regiones/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-20T09:12:07Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
-    },
-    {
-      "id": "be21692cf1631c1150",
-      "title": "Vivienda, crédito hipotecario y tecnología marcaron la jornada del Cluster Inmobiliario en ETMday 2026",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/cluster-inmobiliario-etmday-2026-copiar/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-20T02:39:08Z",
-      "imageCheckedAt": "2026-11-30T23:26:13Z"
-    },
-    {
-      "id": "c79f13cc4340560c82",
-      "title": "ETMDay 2026: El Diario Inmobiliario llevará la conversación sobre el futuro del sector al Cluster Inmobiliario",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/etmday-2026-el-diario-inmobiliario-llevara-la-conversacion-sobre-el-futuro-del-sector-al-cluster-inmobiliario/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-19T08:33:29Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z"
     }
   ],
   "imageStats": {
-    "total": 25,
+    "total": 28,
     "checkedArticles": 16,
-    "unavailable": 10
+    "unavailable": 9
   }
 }

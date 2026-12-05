@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-04T19:10:05Z",
-  "lastAttemptAt": "2026-12-04T19:10:05Z",
+  "updatedAt": "2026-12-05T18:48:13Z",
+  "lastAttemptAt": "2026-12-05T18:48:13Z",
   "sources": [
     {
       "id": "df-economia",
@@ -20,13 +20,13 @@
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "id": "sii-noticias",
@@ -36,6 +36,67 @@
     }
   ],
   "items": [
+    {
+      "id": "206a3ae456ab5ec175",
+      "title": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+      "url": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-05T15:12:24Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/XD6HFB6L3NARBMABGXCBQJXPOQ.jpg?auth=07ad2b58091f2f01db980874e06e311c8a3f469787a520aee6d8bfbc9cb4ecef&smart=true&width=2656&height=1771",
+        "sourceUrl": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
+        "origin": "rss",
+        "credit": "MARIO TELLEZ",
+        "alt": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
+        "checkedAt": "2026-12-05T18:48:13Z"
+      }
+    },
+    {
+      "id": "1a14f81553c3bbeafb",
+      "title": "Grupo Indumotora e Ingevec se alían para un proyecto inmobiliario de más de US$ 50 millones",
+      "url": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Proyectos",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&smart=true&width=1536&height=1600",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-05T18:48:13Z"
+      }
+    },
+    {
+      "id": "b0438c2e3d78f263fd",
+      "title": "Anticiparse para cuidar: la renovada misión del urbanismo",
+      "url": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-05T09:00:01Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&smart=true&width=4000&height=2667",
+        "sourceUrl": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
+        "origin": "rss",
+        "credit": "DIEGO MARTIN/ATON CHILE",
+        "alt": "",
+        "checkedAt": "2026-12-05T18:48:13Z"
+      }
+    },
+    {
+      "id": "2efb6a6c1459ee3ba0",
+      "title": "Kast remueve a Iván Poduje del Ministerio de Vivienda tras disputa con la Dipres: los hitos de su gestión y su evaluación en encuestas",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/kast-pide-salida-ivan-poduje-ministerio-vivienda/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-05T00:03:04Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
+    },
     {
       "id": "98a6fe4668e9584317",
       "title": "“Yo soy del Colo”: alcalde de Santiago descarta la construcción del Estadio de la U en el Parque O’Higgins",
@@ -112,7 +173,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "f1ab3053a2d0c96ae5",
@@ -251,7 +312,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T07:47:33Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "45b06f06ab31f3c285",
@@ -261,7 +322,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-12-01T07:46:49Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "b02ad4ed31a0fb6fc9",
@@ -411,7 +472,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-28T12:16:57Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "8676b09588dade0726",
@@ -421,14 +482,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-11-28T10:00:00Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XL5XYDPPPRD3RLJY563G3BUGWM.jpg?auth=9cc88d214973f1f4168f487213f5acbd48b12be1e166e5cbc49cd2558555e8c7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estudio-estima-que-el-fonavi-tendra-un-efecto-acotado-en-las-tasas-hipotecarias-si-no-esta-dispuesto-a-asumir-perdidas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Christian Larrain",
-        "checkedAt": "2026-12-02T08:02:25Z"
+        "checkedAt": "2026-12-05T18:48:13Z"
       }
     },
     {
@@ -439,14 +500,14 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T14:19:42Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/images-1.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/los-errores-de-fin-de-ano-que-cuestan-dinero-a-los-gestores-del-arriendos-y-como-evitarlos/",
         "origin": "opengraph",
         "credit": "El Diario Inmobiliario",
         "alt": "",
-        "checkedAt": "2026-12-02T08:02:25Z"
+        "checkedAt": "2026-12-05T18:48:13Z"
       }
     },
     {
@@ -457,7 +518,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "9ebfa538909a073a7e",
@@ -467,7 +528,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-11-27T11:30:45Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "7da32500aef106bc01",
@@ -513,7 +574,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:37Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "66dbc17a046e64aeb7",
@@ -523,7 +584,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-26T08:12:22Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z"
+      "imageCheckedAt": "2026-12-05T18:48:13Z"
     },
     {
       "id": "005abd3b1906f5f9a6",
@@ -533,14 +594,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-25T16:30:00Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/N2D52SGW4NE37DPGO5MKFMC3HY.jpeg?auth=341a5510a5ce0eb3efb340bc68082aabdecf687f0322853b3ff1620d1b774268&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/que-proponen-los-partidos-espanoles-en-politicas-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Protesta contra los desahucios en España. Fotografía recuperada del sitio web de PAH",
-        "checkedAt": "2026-12-02T08:02:25Z"
+        "checkedAt": "2026-12-05T18:48:13Z"
       }
     },
     {
@@ -551,7 +612,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-25T09:16:31Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/FEDERACION-DE-TENIS-DE-CHILE-2.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/poduje-desalojo-federacion-tenis-las-condes/",
@@ -569,14 +630,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-24T19:11:35Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BYFBKDV3VNFTVDGU7O6CGTB63E.jpg?auth=2ed6bf585c0ad547047fa8e569f9be50bfa3db6d75fd48ccbe2f92dc1ff928dd&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/expectativas-para-comprar-vivienda-se-deterioran-y-optimismo-cae-a-su-nivel-mas-bajo-desde-abril-de-2024-segun-sondeo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Javier Salvo/Aton Chile",
-        "checkedAt": "2026-12-02T08:02:25Z"
+        "checkedAt": "2026-12-05T18:48:13Z"
       }
     },
     {
@@ -587,14 +648,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-24T19:00:00Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/FHH2LEE3YJAJDD4VZ5FCCIXOW4.jpg?auth=43a6c1fb9a8c6ae9cbbc184f7b2f7b35e5d76da1f5a38c75d8deb1b58abcbecf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/planos-reguladores-vs-cambios-a-la-ordenanza-de-construccion-la-batalla-legal-que-se-viene-entre-municipios-y-gobierno/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "EDIFICIOS GUETO - Guetos verticales",
-        "checkedAt": "2026-12-02T08:02:25Z"
+        "checkedAt": "2026-12-05T18:48:13Z"
       }
     },
     {
@@ -633,7 +694,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:19:34Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z",
+      "imageCheckedAt": "2026-12-05T18:48:13Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/BEJA.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/arriendos-portugal-alzas-precios/",
@@ -660,75 +721,11 @@
         "alt": "Pedro Sánchez saluda durante un acto de campaña del 29-N en Córdoba, Andalucía, el 23 de noviembre de 2026. Foto: Europa Press",
         "checkedAt": "2026-12-04T09:42:45Z"
       }
-    },
-    {
-      "id": "fb83ffe478bd978f84",
-      "title": "Aluvión en San Carlos de Apoquindo: expertos analizan su impacto en la plusvalía y el futuro inmobiliario del sector",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/aluvion-san-carlos-de-apoquindo-impacto-inmobiliario/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-23T13:23:00Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
-    },
-    {
-      "id": "5dbf70074aaf3bd1df",
-      "title": "Avioneta cae en condominio de Peñalolén: hay cuatro personas lesionadas",
-      "url": "https://www.latercera.com/nacional/noticia/reportan-caida-de-avioneta-en-condominio-de-penalolen-habria-cuatro-personas-lesionadas/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T21:13:14Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/DRM6URJ5JBHNZOCVN2ATTOXJ5Y.jpeg?auth=b106cc2abf57a06c507a4206bcc68137a784e10afeacaf473562914c6f24af19&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/reportan-caida-de-avioneta-en-condominio-de-penalolen-habria-cuatro-personas-lesionadas/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Accidente aéreo en Peñalolén",
-        "checkedAt": "2026-12-02T08:02:25Z"
-      }
-    },
-    {
-      "id": "e6ad486c2f2b757268",
-      "title": "Gobernador Orrego cuestiona nueva ordenanza de construcción: “Esto es pan para hoy, hambre para mañana”",
-      "url": "https://www.latercera.com/nacional/noticia/gobernador-orrego-cuestiona-nueva-ordenanza-de-construccion-esto-es-pan-para-hoy-pan-para-manana/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T15:41:06Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/5UCPLIL7Y5FCTGUVOF6BFWPWFE.jpg?auth=6cebe6fd11e5f367490b296edb5fba5854b21f4a2ab501927214ab146c107ba5&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/gobernador-orrego-cuestiona-nueva-ordenanza-de-construccion-esto-es-pan-para-hoy-pan-para-manana/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Claudio Orrego",
-        "checkedAt": "2026-12-03T12:40:04Z"
-      }
-    },
-    {
-      "id": "71107d97e7de6ae925",
-      "title": "Cluster Inmobiliario reúne a representantes del Congreso y municipios para discutir el desarrollo de las ciudades en ETMday 2026",
-      "url": "https://eldiarioinmobiliario.cl/portada/cluster-inmobiliario-etmday-2026/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-21T14:07:08Z",
-      "imageCheckedAt": "2026-12-02T08:02:25Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-11.06.01.jpeg",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/portada/cluster-inmobiliario-etmday-2026/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-12-02T08:02:25Z"
-      }
     }
   ],
   "imageStats": {
     "total": 27,
-    "checkedArticles": 15,
-    "unavailable": 15
+    "checkedArticles": 16,
+    "unavailable": 11
   }
 }

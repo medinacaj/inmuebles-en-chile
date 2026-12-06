@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-05T18:48:13Z",
-  "lastAttemptAt": "2026-12-05T18:48:13Z",
+  "updatedAt": "2026-12-06T18:45:17Z",
+  "lastAttemptAt": "2026-12-06T18:45:17Z",
   "sources": [
     {
       "id": "df-economia",
@@ -26,7 +26,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "sii-noticias",
@@ -36,6 +36,40 @@
     }
   ],
   "items": [
+    {
+      "id": "a263f8242630060f01",
+      "title": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
+      "url": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-06T11:49:57Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/UOFZTC5OL5AS5AWPFTPCTGRFT4.jpg?auth=882596fbbd664912c54a1c8f47ab17689687ed0bbb0646024e521f2763c38f6d&smart=true&width=1920&height=1080",
+        "sourceUrl": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
+        "checkedAt": "2026-12-06T18:45:17Z"
+      }
+    },
+    {
+      "id": "8b97d0e816e8dc02a9",
+      "title": "Despliegan brigadas nocturnas para combatir incendio forestal cercano a viviendas en Paine",
+      "url": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-06T00:26:48Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/VRUZFPZGRVDSVJSX7XFYAS2O5I.jpg?auth=b8165c97ddf812bb820a4e41848f444490654d888e43cf4cc6842785d0a96216&smart=true&width=5297&height=3532",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
+        "origin": "rss",
+        "credit": "MARCELO HERNANDEZ/ATON CHILE",
+        "alt": "Incendio forestal Marcelo Hernandez/ Aton Chile.",
+        "checkedAt": "2026-12-06T18:45:17Z"
+      }
+    },
     {
       "id": "206a3ae456ab5ec175",
       "title": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
@@ -235,7 +269,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -245,7 +279,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -255,7 +289,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -266,13 +300,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-02T23:40:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/LOCSTVYKUBDDNKZY6UMDQFVO6A.jpeg?auth=b59652882334423abc953f0a37bec1fd70a3c5b15f3a59d29bb0a25ac7434700&smart=true&width=3862&height=2575",
+        "url": "https://www.latercera.com/resizer/v2/LOCSTVYKUBDDNKZY6UMDQFVO6A.jpeg?auth=b59652882334423abc953f0a37bec1fd70a3c5b15f3a59d29bb0a25ac7434700&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/gobierno-estima-que-mas-de-160-proyectos-de-vivienda-social-no-se-realizaran-si-no-se-extiende-el-credito-especial-para-constructoras/",
-        "origin": "rss",
-        "credit": "Diego Martin",
-        "alt": "Fuerte derrumbe en expectativas de inversión este año",
-        "checkedAt": "2026-12-03T12:40:04Z"
-      }
+        "origin": "opengraph",
+        "credit": "La Tercera",
+        "alt": "Fuerte caída en expectativas de inversión este año, pero mejoran para 2027 y también PIB",
+        "checkedAt": "2026-12-06T18:45:17Z"
+      },
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "05bca74d6e9265764c",
@@ -282,7 +317,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -292,7 +327,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -302,7 +337,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -368,7 +403,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -378,7 +413,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "3f8b592f6a850bd02a",
@@ -388,7 +423,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "d55e3e411e4fad2814",
@@ -398,7 +433,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:15:20Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "986d258a5c714dd147",
@@ -408,7 +443,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:14:42Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "e474962ba0b1edb1a8",
@@ -418,14 +453,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T09:30:00Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
+      "imageCheckedAt": "2026-12-06T18:45:17Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "26/11/2026 - DARINKA CZISCHKE. Foto: Mario Tellez",
-        "checkedAt": "2026-12-03T12:40:04Z"
+        "checkedAt": "2026-12-06T18:45:17Z"
       }
     },
     {
@@ -436,14 +471,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:40:14Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
+      "imageCheckedAt": "2026-12-06T18:45:17Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Turbazo",
-        "checkedAt": "2026-12-03T12:40:04Z"
+        "checkedAt": "2026-12-06T18:45:17Z"
       }
     },
     {
@@ -454,14 +489,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:11:06Z",
-      "imageCheckedAt": "2026-12-03T12:40:04Z",
+      "imageCheckedAt": "2026-12-06T18:45:17Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&height=630&width=1200&focal=291%2C356",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: @bayron_lopez01",
-        "checkedAt": "2026-12-03T12:40:04Z"
+        "checkedAt": "2026-12-06T18:45:17Z"
       }
     },
     {
@@ -666,7 +701,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-24T10:20:33Z",
-      "imageCheckedAt": "2026-12-04T19:10:05Z"
+      "imageCheckedAt": "2026-12-06T18:45:17Z"
     },
     {
       "id": "2cd06cf18ee53140d8",
@@ -685,47 +720,11 @@
         "alt": "",
         "checkedAt": "2026-11-28T23:45:33Z"
       }
-    },
-    {
-      "id": "d9880af7d4991ef216",
-      "title": "Portugal cambia su mapa de arriendos: ciudades fuera de Lisboa registran las mayores alzas de precios",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/arriendos-portugal-alzas-precios/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-24T10:19:34Z",
-      "imageCheckedAt": "2026-12-05T18:48:13Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/BEJA.png",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/arriendos-portugal-alzas-precios/",
-        "origin": "rss",
-        "credit": "El Diario Inmobiliario",
-        "alt": "Viviendas en Beja, Portugal, distrito que registró la mayor alza anual de los precios de arriendo.",
-        "checkedAt": "2026-11-25T19:57:47Z"
-      }
-    },
-    {
-      "id": "e4a922e72a9a7b59fb",
-      "title": "Pedro Sánchez anuncia un nuevo impuesto a ultrarricos que recaudará 2.000 millones para vivienda, pensiones y crianza",
-      "url": "https://www.latercera.com/mundo/noticia/pedro-sanchez-anuncia-un-nuevo-impuesto-a-ultrarricos-que-recaudara-2000-millones-para-vivienda-pensiones-y-crianza/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-23T20:45:16Z",
-      "imageCheckedAt": "2026-12-04T09:42:45Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/OMOAIZG4ZRD2FKDT5LRBC24ZVI.jpg?auth=58cca11eee88fafc3e9ca1c4bbe87b5e0f4415b13e691ba51c1876c747655e5a&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/mundo/noticia/pedro-sanchez-anuncia-un-nuevo-impuesto-a-ultrarricos-que-recaudara-2000-millones-para-vivienda-pensiones-y-crianza/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Pedro Sánchez saluda durante un acto de campaña del 29-N en Córdoba, Andalucía, el 23 de noviembre de 2026. Foto: Europa Press",
-        "checkedAt": "2026-12-04T09:42:45Z"
-      }
     }
   ],
   "imageStats": {
     "total": 27,
     "checkedArticles": 16,
-    "unavailable": 11
+    "unavailable": 12
   }
 }

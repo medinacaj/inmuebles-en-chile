@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "ok",
-  "updatedAt": "2026-12-07T23:51:49Z",
-  "lastAttemptAt": "2026-12-07T23:51:49Z",
+  "updatedAt": "2026-12-08T21:57:39Z",
+  "lastAttemptAt": "2026-12-08T21:57:39Z",
   "sources": [
     {
       "id": "df-economia",
@@ -20,13 +20,13 @@
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 7
+      "count": 1
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,16 @@
   ],
   "items": [
     {
+      "id": "593994b62c8cb99f2b",
+      "title": "La Florida: departamentos de 1 dormitorio y 1 baño representan el 45,4% de las ventas registradas",
+      "url": "https://eldiarioinmobiliario.cl/destacadas/la-florida-departamentos-1d1b-ventas/",
+      "source": "El Diario Inmobiliario",
+      "sourceId": "diario-inmobiliario",
+      "category": "Mercado",
+      "publishedAt": "2026-12-08T10:15:06Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
+    },
+    {
       "id": "7f42110023c5d2a23a",
       "title": "Kast opta por Guillermo Rolando para Vivienda y mantiene la cartera en manos de un independiente",
       "url": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-para-vivienda-y-mantiene-la-cartera-en-manos-de-un-independiente/",
@@ -45,12 +55,12 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T23:50:26Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/W3DYZM57QJFFXCXOG5R63U6OAE.jpg?auth=9546d012a43a55d28f69f2af76517b63d36f35eaae070badb8c798c1aa31638f&smart=true&width=5824&height=3883",
+        "url": "https://www.latercera.com/resizer/v2/3EDWEKB7JVGKRCXPA5JUJLU7OA.jpg?auth=6465af6194db32824fcbd68d153c00806675d6c73251b7c7e7623b927c4d26f0&smart=true&width=1072&height=626",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-para-vivienda-y-mantiene-la-cartera-en-manos-de-un-independiente/",
         "origin": "rss",
-        "credit": "MARIO TELLEZ",
-        "alt": "20/03/2026 - PRESIDENTE JOSE ANTONIO KAST. Foto: Mario Tellez",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-08T21:57:39Z"
       }
     },
     {
@@ -187,7 +197,7 @@
         "origin": "rss",
         "credit": "El Diario Inmobiliario",
         "alt": "Raimundo Rencoret, presidente de la Cámara Chilena de la Construcción, durante la ceremonia del Premio Aporte Urbano 2026.",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-08T21:57:39Z"
       }
     },
     {
@@ -243,13 +253,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-05T15:12:24Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/XD6HFB6L3NARBMABGXCBQJXPOQ.jpg?auth=07ad2b58091f2f01db980874e06e311c8a3f469787a520aee6d8bfbc9cb4ecef&smart=true&width=2656&height=1771",
+        "url": "https://www.latercera.com/resizer/v2/XD6HFB6L3NARBMABGXCBQJXPOQ.jpg?auth=07ad2b58091f2f01db980874e06e311c8a3f469787a520aee6d8bfbc9cb4ecef&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
-        "origin": "rss",
-        "credit": "MARIO TELLEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
-        "checkedAt": "2026-12-05T18:48:13Z"
-      }
+        "checkedAt": "2026-12-08T21:57:39Z"
+      },
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "1a14f81553c3bbeafb",
@@ -260,13 +271,14 @@
       "category": "Proyectos",
       "publishedAt": "2026-12-05T10:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&smart=true&width=1536&height=1600",
+        "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-05T18:48:13Z"
-      }
+        "alt": "Vicuña Mackenna 1130, Grupo Indumotora, Ingevec",
+        "checkedAt": "2026-12-08T21:57:39Z"
+      },
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "b0438c2e3d78f263fd",
@@ -277,13 +289,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-05T09:00:01Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&smart=true&width=4000&height=2667",
+        "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
-        "origin": "rss",
-        "credit": "DIEGO MARTIN/ATON CHILE",
-        "alt": "",
-        "checkedAt": "2026-12-05T18:48:13Z"
-      }
+        "origin": "opengraph",
+        "credit": "La Tercera",
+        "alt": "Dia del Patrimonio Cultural 2026",
+        "checkedAt": "2026-12-08T21:57:39Z"
+      },
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "2efb6a6c1459ee3ba0",
@@ -303,6 +316,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T19:05:11Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RXEMIQ3XJNDFNNFK73FVWASUAY.jpg?auth=9cae069499ec356da8f62ac460f41e45895d241ded437033142980830dfaad82&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
@@ -310,8 +324,7 @@
         "credit": "La Tercera",
         "alt": "Colo Colo y la U se enfrentan en el Nacional.",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "ea4f7b30c86d51ed52",
@@ -321,6 +334,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T18:41:21Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/KYMJTMQMUFE3NHF7HHJKIBIO4E.jpg?auth=9c84d69706f202fef232982aa21119a11184a0e8b2331a39b40372d381af9e22&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
@@ -328,8 +342,7 @@
         "credit": "La Tercera",
         "alt": "Foto referencial",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "ccd812801e010134ec",
@@ -339,6 +352,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T15:00:06Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/A5ANAN3XLZC2LN4JJNBHRUI2HI.jpg?auth=0e6abad2f3d063736cce5d3f5f17300a776276a8768c07130c4601138a2da6d8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/inversionistas-de-grupo-santafe-presentan-querella-por-estafa-y-acusan-perjuicio-de-3840-millones-en-negocio-inmobiliario/",
@@ -346,8 +360,7 @@
         "credit": "La Tercera",
         "alt": "Santiago 28 de enero 2025. Fachada de Juzgados de Garantia y Tribunales de juicio oral peal en el centro de Justicia. Javier Torres/Aton Chile",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "9ecd4f42a969748bcc",
@@ -357,6 +370,7 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-04T14:19:52Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
@@ -364,8 +378,7 @@
         "credit": "La Tercera",
         "alt": "Cuentas de la luz",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "a07d306a066cf98303",
@@ -385,6 +398,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-03T21:58:51Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6ZCMHWEITVDZBA6XM26U4RJ2OM.jpg?auth=ef3a3d9eedd8b9e4307119bf90f0227981811be55ee53809f5834ce90affc6b1&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/contraloria-detecta-irregularidades-por-mas-de-761-millones-en-construccion-del-consultorio-de-bahia-mansa/",
@@ -392,8 +406,7 @@
         "credit": "La Tercera",
         "alt": "Construcción del proyecto “Reposición Consultorio de Salud Rural Bahía Mansa, San Juan de la Costa”, a cargo del Servicio de Salud Osorno. Foto: contraloria.cl.",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "707a61078d9d191637",
@@ -421,6 +434,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T14:24:25Z",
+      "imageCheckedAt": "2026-12-07T23:51:49Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/ESTACION-CENTRAL.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
@@ -428,8 +442,7 @@
         "credit": "El Diario Inmobiliario",
         "alt": "",
         "checkedAt": "2026-12-07T23:51:49Z"
-      },
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      }
     },
     {
       "id": "899e27117dab4e3664",
@@ -439,7 +452,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -449,7 +462,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -459,7 +472,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -487,7 +500,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -497,7 +510,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -507,7 +520,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -573,7 +586,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -583,7 +596,15 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
+      "image": {
+        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/og-gps-property.jpg",
+        "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/gps-property-acompana-la-expansion-de-kavak-en-chile-con-asesoria-para-el-arriendo-de-su-nuevo-hub-en-huechuraba/",
+        "origin": "opengraph",
+        "credit": "El Diario Inmobiliario",
+        "alt": "",
+        "checkedAt": "2026-12-08T21:57:39Z"
+      }
     },
     {
       "id": "3f8b592f6a850bd02a",
@@ -593,7 +614,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     },
     {
       "id": "d55e3e411e4fad2814",
@@ -687,14 +708,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-11-28T10:00:00Z",
-      "imageCheckedAt": "2026-12-05T18:48:13Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XL5XYDPPPRD3RLJY563G3BUGWM.jpg?auth=9cc88d214973f1f4168f487213f5acbd48b12be1e166e5cbc49cd2558555e8c7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estudio-estima-que-el-fonavi-tendra-un-efecto-acotado-en-las-tasas-hipotecarias-si-no-esta-dispuesto-a-asumir-perdidas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Christian Larrain",
-        "checkedAt": "2026-12-05T18:48:13Z"
+        "checkedAt": "2026-12-08T21:57:39Z"
       }
     },
     {
@@ -705,14 +726,14 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T14:19:42Z",
-      "imageCheckedAt": "2026-12-05T18:48:13Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/images-1.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/los-errores-de-fin-de-ano-que-cuestan-dinero-a-los-gestores-del-arriendos-y-como-evitarlos/",
         "origin": "opengraph",
         "credit": "El Diario Inmobiliario",
         "alt": "",
-        "checkedAt": "2026-12-05T18:48:13Z"
+        "checkedAt": "2026-12-08T21:57:39Z"
       }
     },
     {
@@ -723,22 +744,12 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-12-05T18:48:13Z"
-    },
-    {
-      "id": "9ebfa538909a073a7e",
-      "title": "Kast anuncia 241 obras públicas para 2027 y presupuesto contempla más de 166 mil subsidios habitacionales",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/kast-241-obras-publicas-2027/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-27T11:30:45Z",
-      "imageCheckedAt": "2026-12-05T18:48:13Z"
+      "imageCheckedAt": "2026-12-08T21:57:39Z"
     }
   ],
   "imageStats": {
-    "total": 29,
+    "total": 30,
     "checkedArticles": 16,
-    "unavailable": 6
+    "unavailable": 10
   }
 }

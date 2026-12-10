@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "ok",
-  "updatedAt": "2026-12-08T21:57:39Z",
-  "lastAttemptAt": "2026-12-08T21:57:39Z",
+  "health": "degraded",
+  "updatedAt": "2026-12-10T00:56:36Z",
+  "lastAttemptAt": "2026-12-10T00:56:36Z",
   "sources": [
     {
       "id": "df-economia",
@@ -19,14 +19,15 @@
     {
       "id": "diario-inmobiliario",
       "name": "El Diario Inmobiliario",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError"
     },
     {
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "id": "sii-noticias",
@@ -37,6 +38,57 @@
   ],
   "items": [
     {
+      "id": "81f698932a204e425c",
+      "title": "Priorizar lo urgente y presencia de la industria de la construcción: la mirada del nuevo titular del Minvu en política habitacional",
+      "url": "https://www.latercera.com/politica/noticia/priorizar-lo-urgente-y-presencia-de-la-industria-de-la-construccion-la-mirada-del-nuevo-titular-del-minvu-en-politica-habitacional/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-09T20:20:51Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/W235P52ZUNFSBMDXD3EM2YCRUE.jpg?auth=2c9cb2ec4d070f6e4b6dcbc3b1de5f427209607a4e29d13d7f540acedcef3757&smart=true&width=795&height=515",
+        "sourceUrl": "https://www.latercera.com/politica/noticia/priorizar-lo-urgente-y-presencia-de-la-industria-de-la-construccion-la-mirada-del-nuevo-titular-del-minvu-en-politica-habitacional/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Guillermo Rolando, ministro de Vivienda y Urbanismo.",
+        "checkedAt": "2026-12-10T00:56:36Z"
+      }
+    },
+    {
+      "id": "5094138bed7287aae4",
+      "title": "Natalia Aguilar, removida de Vivienda, asumirá como subsecretaria de la Segegob",
+      "url": "https://www.latercera.com/politica/noticia/natalia-aguilar-removida-de-vivienda-asumira-en-la-subsecretaria-de-la-segegob/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-09T18:18:20Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/KXCYC64EMZERVCXR7DHP746H5I.jpg?auth=bf1f042367722d3b83f80f7d0326968e273ab1ea692e805ee2d50fd6d1e9db63&smart=true&width=1170&height=658",
+        "sourceUrl": "https://www.latercera.com/politica/noticia/natalia-aguilar-removida-de-vivienda-asumira-en-la-subsecretaria-de-la-segegob/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-10T00:56:36Z"
+      }
+    },
+    {
+      "id": "ddd25a3c36efa1b1c4",
+      "title": "El sector de la construcción aplaude llegada de Guillermo Rolando al ministerio de Vivienda: “No hay mejor persona”",
+      "url": "https://www.latercera.com/pulso/noticia/el-sector-de-la-construccion-aplaude-llegada-de-guillermo-rolando-al-ministerio-de-vivienda-no-hay-mejor-persona/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-09T15:10:37Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&smart=true&width=1024&height=682",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/el-sector-de-la-construccion-aplaude-llegada-de-guillermo-rolando-al-ministerio-de-vivienda-no-hay-mejor-persona/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-10T00:56:36Z"
+      }
+    },
+    {
       "id": "593994b62c8cb99f2b",
       "title": "La Florida: departamentos de 1 dormitorio y 1 baño representan el 45,4% de las ventas registradas",
       "url": "https://eldiarioinmobiliario.cl/destacadas/la-florida-departamentos-1d1b-ventas/",
@@ -44,7 +96,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -208,7 +260,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -219,13 +271,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-06T11:49:57Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/UOFZTC5OL5AS5AWPFTPCTGRFT4.jpg?auth=882596fbbd664912c54a1c8f47ab17689687ed0bbb0646024e521f2763c38f6d&smart=true&width=1920&height=1080",
+        "url": "https://www.latercera.com/resizer/v2/UOFZTC5OL5AS5AWPFTPCTGRFT4.jpg?auth=882596fbbd664912c54a1c8f47ab17689687ed0bbb0646024e521f2763c38f6d&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
-        "checkedAt": "2026-12-06T18:45:17Z"
-      }
+        "checkedAt": "2026-12-10T00:56:36Z"
+      },
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "8b97d0e816e8dc02a9",
@@ -236,13 +289,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-06T00:26:48Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/VRUZFPZGRVDSVJSX7XFYAS2O5I.jpg?auth=b8165c97ddf812bb820a4e41848f444490654d888e43cf4cc6842785d0a96216&smart=true&width=5297&height=3532",
+        "url": "https://www.latercera.com/resizer/v2/VRUZFPZGRVDSVJSX7XFYAS2O5I.jpg?auth=b8165c97ddf812bb820a4e41848f444490654d888e43cf4cc6842785d0a96216&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
-        "origin": "rss",
-        "credit": "MARCELO HERNANDEZ/ATON CHILE",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "Incendio forestal Marcelo Hernandez/ Aton Chile.",
-        "checkedAt": "2026-12-06T18:45:17Z"
-      }
+        "checkedAt": "2026-12-10T00:56:36Z"
+      },
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "206a3ae456ab5ec175",
@@ -252,6 +306,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-05T15:12:24Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XD6HFB6L3NARBMABGXCBQJXPOQ.jpg?auth=07ad2b58091f2f01db980874e06e311c8a3f469787a520aee6d8bfbc9cb4ecef&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
@@ -259,8 +314,7 @@
         "credit": "La Tercera",
         "alt": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
         "checkedAt": "2026-12-08T21:57:39Z"
-      },
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      }
     },
     {
       "id": "1a14f81553c3bbeafb",
@@ -270,6 +324,7 @@
       "sourceId": "la-tercera",
       "category": "Proyectos",
       "publishedAt": "2026-12-05T10:00:00Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
@@ -277,8 +332,7 @@
         "credit": "La Tercera",
         "alt": "Vicuña Mackenna 1130, Grupo Indumotora, Ingevec",
         "checkedAt": "2026-12-08T21:57:39Z"
-      },
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      }
     },
     {
       "id": "b0438c2e3d78f263fd",
@@ -288,6 +342,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-05T09:00:01Z",
+      "imageCheckedAt": "2026-12-08T21:57:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
@@ -295,8 +350,7 @@
         "credit": "La Tercera",
         "alt": "Dia del Patrimonio Cultural 2026",
         "checkedAt": "2026-12-08T21:57:39Z"
-      },
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      }
     },
     {
       "id": "2efb6a6c1459ee3ba0",
@@ -306,7 +360,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -388,7 +442,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "f1ab3053a2d0c96ae5",
@@ -452,7 +506,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -482,14 +536,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-02T23:40:00Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/LOCSTVYKUBDDNKZY6UMDQFVO6A.jpeg?auth=b59652882334423abc953f0a37bec1fd70a3c5b15f3a59d29bb0a25ac7434700&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/gobierno-estima-que-mas-de-160-proyectos-de-vivienda-social-no-se-realizaran-si-no-se-extiende-el-credito-especial-para-constructoras/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Fuerte caída en expectativas de inversión este año, pero mejoran para 2027 y también PIB",
-        "checkedAt": "2026-12-06T18:45:17Z"
+        "checkedAt": "2026-12-10T00:56:36Z"
       }
     },
     {
@@ -530,7 +584,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T07:47:33Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "45b06f06ab31f3c285",
@@ -540,7 +594,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-12-01T07:46:49Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "b02ad4ed31a0fb6fc9",
@@ -624,7 +678,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:15:20Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "986d258a5c714dd147",
@@ -634,7 +688,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:14:42Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     },
     {
       "id": "e474962ba0b1edb1a8",
@@ -644,14 +698,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T09:30:00Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "26/11/2026 - DARINKA CZISCHKE. Foto: Mario Tellez",
-        "checkedAt": "2026-12-06T18:45:17Z"
+        "checkedAt": "2026-12-10T00:56:36Z"
       }
     },
     {
@@ -662,14 +716,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:40:14Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Turbazo",
-        "checkedAt": "2026-12-06T18:45:17Z"
+        "checkedAt": "2026-12-10T00:56:36Z"
       }
     },
     {
@@ -680,14 +734,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-29T03:11:06Z",
-      "imageCheckedAt": "2026-12-06T18:45:17Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&height=630&width=1200&focal=291%2C356",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: @bayron_lopez01",
-        "checkedAt": "2026-12-06T18:45:17Z"
+        "checkedAt": "2026-12-10T00:56:36Z"
       }
     },
     {
@@ -698,57 +752,11 @@
       "sourceId": "diario-inmobiliario",
       "category": "Proyectos",
       "publishedAt": "2026-11-28T12:16:57Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z"
-    },
-    {
-      "id": "8676b09588dade0726",
-      "title": "Estudio estima que el Fonavi tendrá un efecto acotado en las tasas hipotecarias si no está dispuesto a asumir pérdidas",
-      "url": "https://www.latercera.com/pulso/noticia/estudio-estima-que-el-fonavi-tendra-un-efecto-acotado-en-las-tasas-hipotecarias-si-no-esta-dispuesto-a-asumir-perdidas/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Financiamiento",
-      "publishedAt": "2026-11-28T10:00:00Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/XL5XYDPPPRD3RLJY563G3BUGWM.jpg?auth=9cc88d214973f1f4168f487213f5acbd48b12be1e166e5cbc49cd2558555e8c7&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/pulso/noticia/estudio-estima-que-el-fonavi-tendra-un-efecto-acotado-en-las-tasas-hipotecarias-si-no-esta-dispuesto-a-asumir-perdidas/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Christian Larrain",
-        "checkedAt": "2026-12-08T21:57:39Z"
-      }
-    },
-    {
-      "id": "c1113285b0f568d0de",
-      "title": "Los errores de fin de año que cuestan dinero a los gestores del arriendos, y cómo evitarlos",
-      "url": "https://eldiarioinmobiliario.cl/noticias/los-errores-de-fin-de-ano-que-cuestan-dinero-a-los-gestores-del-arriendos-y-como-evitarlos/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-27T14:19:42Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/images-1.jpeg",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/los-errores-de-fin-de-ano-que-cuestan-dinero-a-los-gestores-del-arriendos-y-como-evitarlos/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-12-08T21:57:39Z"
-      }
-    },
-    {
-      "id": "5e8cdafb7cc1b042fe",
-      "title": "Cae el optimismo para comprar viviendas: pasa de 68% en septiembre de 2025 a 54,3% en noviembre de 2026",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/cae-optimismo-compra-viviendas-chile/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-27T11:31:38Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-10T00:56:36Z"
     }
   ],
   "imageStats": {
-    "total": 30,
+    "total": 31,
     "checkedArticles": 16,
     "unavailable": 10
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-10T00:56:36Z",
-  "lastAttemptAt": "2026-12-10T00:56:36Z",
+  "updatedAt": "2026-12-11T03:33:54Z",
+  "lastAttemptAt": "2026-12-11T03:33:54Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,40 @@
     }
   ],
   "items": [
+    {
+      "id": "3ae21c99be0b737653",
+      "title": "Jefe de Departamento del Cáncer del Minsal por alerta oncológica: “El objetivo se cumplió absolutamente”",
+      "url": "https://www.latercera.com/nacional/noticia/jefe-de-departamento-del-cancer-del-minsal-por-alerta-oncologica-el-objetivo-se-cumplio-absolutamente/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/57SHBXXCZFEF5AVUBLUCU336G4.JPG?auth=812b2323d47c4d2598c1c022b42eacbeec384c447a9036b928c0e4edcc5bc4d8&smart=true&width=4140&height=3162",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/jefe-de-departamento-del-cancer-del-minsal-por-alerta-oncologica-el-objetivo-se-cumplio-absolutamente/",
+        "origin": "rss",
+        "credit": "PEDRO RODRIGUEZ",
+        "alt": "10-12 -2026. Alejandro Berkovits, jefe del Departamento del Cáncer del Minsal. Foto: Pedro Rodríguez.",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      }
+    },
+    {
+      "id": "90dbba891b7d3516ea",
+      "title": "Tribunal Ambiental da luz verde a megaproyecto inmobiliario por US$100 millones en Quilicura",
+      "url": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-10T20:22:55Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/VUFRI2XE6FAKXN2BKENHOGNICA.jpg?auth=ca10c3c1942bf0ee76ef2820439e0cf7cce7e6b9a3f0d19fa2f44d8423ecbf27&smart=true&width=4777&height=3028",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
+        "origin": "rss",
+        "credit": "Andres Perez",
+        "alt": "",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      }
+    },
     {
       "id": "81f698932a204e425c",
       "title": "Priorizar lo urgente y presencia de la industria de la construcción: la mirada del nuevo titular del Minvu en política habitacional",
@@ -124,13 +158,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:30:28Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/XQS2BTRDRVGERJVUAHNQSH6CHA.jpg?auth=67af5fa0b613edc667f269a8473f7bf19afbbd9e95f84de7c01e614b20db9cc0&smart=true&width=1098&height=669",
+        "url": "https://www.latercera.com/resizer/v2/XQS2BTRDRVGERJVUAHNQSH6CHA.jpg?auth=67af5fa0b613edc667f269a8473f7bf19afbbd9e95f84de7c01e614b20db9cc0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/exsubsecretario-de-pinera-e-integrante-del-equipo-programatico-de-matthei-quien-es-guillermo-rolando-el-sucesor-de-poduje-en-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "alt": "Guillermo Rolando, Minvu",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "f68c6a2f5738548fd1",
@@ -141,13 +176,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:15:21Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/4TFEJVKGSVFGZHRWONOXU7M5VI.png?auth=f5f70581c327e12c53fae29a38dd4a708a7ebbb320b11991f8b82e7bd17bbce0&smart=true&width=561&height=569",
+        "url": "https://www.latercera.com/resizer/v2/4TFEJVKGSVFGZHRWONOXU7M5VI.png?auth=f5f70581c327e12c53fae29a38dd4a708a7ebbb320b11991f8b82e7bd17bbce0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-como-nuevo-ministro-de-vivienda-en-reemplazo-de-ivan-poduje/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "alt": "GUILLERMO ROLANDO",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "5882accfe619416d88",
@@ -158,13 +194,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T16:14:01Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/OAXDH7EHQZAABNPSRIBFJ4PPWM.jpg?auth=22d5a29bffba7ad39865e54bf8c519885e3fb2f31755c56ec2a224f8044fd46b&smart=true&width=6720&height=4480",
+        "url": "https://www.latercera.com/resizer/v2/OAXDH7EHQZAABNPSRIBFJ4PPWM.jpg?auth=22d5a29bffba7ad39865e54bf8c519885e3fb2f31755c56ec2a224f8044fd46b&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-a-la-tarjeta-banco-de-materiales-como-acceder-a-reparaciones-para-la-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Últimos días para postular a la Tarjeta Banco de Materiales: ¿Cómo acceder a reparaciones para la vivienda? Foto referencial de archivo",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "7003534ce36893ce27",
@@ -175,13 +212,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:56:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&smart=true&width=888&height=500",
+        "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "alt": "Poduje play",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "e386ef88c9f1068bbc",
@@ -192,13 +230,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&smart=true&width=5859&height=3906",
+        "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
-        "origin": "rss",
-        "credit": "MARIO TELLEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "3be7b469284a420004",
@@ -209,13 +248,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&smart=true&width=5184&height=3888",
+        "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
+        "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
+        "checkedAt": "2026-12-11T03:33:54Z"
+      },
+      "imageCheckedAt": "2026-12-11T03:33:54Z"
     },
     {
       "id": "d82bbcd0272bfe64f3",
@@ -225,7 +265,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -270,6 +310,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-06T11:49:57Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UOFZTC5OL5AS5AWPFTPCTGRFT4.jpg?auth=882596fbbd664912c54a1c8f47ab17689687ed0bbb0646024e521f2763c38f6d&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
@@ -277,8 +318,7 @@
         "credit": "La Tercera",
         "alt": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
         "checkedAt": "2026-12-10T00:56:36Z"
-      },
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
+      }
     },
     {
       "id": "8b97d0e816e8dc02a9",
@@ -288,6 +328,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-06T00:26:48Z",
+      "imageCheckedAt": "2026-12-10T00:56:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VRUZFPZGRVDSVJSX7XFYAS2O5I.jpg?auth=b8165c97ddf812bb820a4e41848f444490654d888e43cf4cc6842785d0a96216&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
@@ -295,8 +336,7 @@
         "credit": "La Tercera",
         "alt": "Incendio forestal Marcelo Hernandez/ Aton Chile.",
         "checkedAt": "2026-12-10T00:56:36Z"
-      },
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
+      }
     },
     {
       "id": "206a3ae456ab5ec175",
@@ -370,14 +410,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T19:05:11Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RXEMIQ3XJNDFNNFK73FVWASUAY.jpg?auth=9cae069499ec356da8f62ac460f41e45895d241ded437033142980830dfaad82&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Colo Colo y la U se enfrentan en el Nacional.",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -388,14 +428,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T18:41:21Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/KYMJTMQMUFE3NHF7HHJKIBIO4E.jpg?auth=9c84d69706f202fef232982aa21119a11184a0e8b2331a39b40372d381af9e22&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto referencial",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -406,14 +446,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T15:00:06Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/A5ANAN3XLZC2LN4JJNBHRUI2HI.jpg?auth=0e6abad2f3d063736cce5d3f5f17300a776276a8768c07130c4601138a2da6d8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/inversionistas-de-grupo-santafe-presentan-querella-por-estafa-y-acusan-perjuicio-de-3840-millones-en-negocio-inmobiliario/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Santiago 28 de enero 2025. Fachada de Juzgados de Garantia y Tribunales de juicio oral peal en el centro de Justicia. Javier Torres/Aton Chile",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -424,14 +464,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-04T14:19:52Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Cuentas de la luz",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -452,14 +492,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-03T21:58:51Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6ZCMHWEITVDZBA6XM26U4RJ2OM.jpg?auth=ef3a3d9eedd8b9e4307119bf90f0227981811be55ee53809f5834ce90affc6b1&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/contraloria-detecta-irregularidades-por-mas-de-761-millones-en-construccion-del-consultorio-de-bahia-mansa/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Construcción del proyecto “Reposición Consultorio de Salud Rural Bahía Mansa, San Juan de la Costa”, a cargo del Servicio de Salud Osorno. Foto: contraloria.cl.",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -470,7 +510,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T16:11:17Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
@@ -488,7 +528,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T14:24:25Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/ESTACION-CENTRAL.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
@@ -604,14 +644,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-30T18:49:51Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/MXX3DARZIZHF3HPB25S7GOPHSA.jpeg?auth=ac59535e2ef332ed6f0a7483431dd66823e25db209af426873bd0d1b8000213e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/asmar-destaca-el-impacto-de-elevar-las-compras-locales-en-construccion-naval-para-impulsar-la-economia/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Segunda versión del Encuentro Empresarial de Magallanes en Punta Arenas.",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -622,14 +662,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-11-30T16:29:40Z",
-      "imageCheckedAt": "2026-12-07T23:51:49Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "17-06-2026 PABLO LONGUEIRA FOTO: PEDRO RODRIGUEZ",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2026-12-11T03:33:54Z"
       }
     },
     {
@@ -725,39 +765,11 @@
         "alt": "Turbazo",
         "checkedAt": "2026-12-10T00:56:36Z"
       }
-    },
-    {
-      "id": "db4028b265d90338e2",
-      "title": "Tragedia en Ñuñoa: adulto mayor muere en incendio que afectó a cuatro viviendas",
-      "url": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-29T03:11:06Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/IUM4FBQAQRCU3FGPKTREEVCZMY.jpg?auth=6fb2fedf365fe40dc3569d1b19c009091c960bc1938e232ab1b8fb8bfd535f2f&height=630&width=1200&focal=291%2C356",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/tragedia-en-nunoa-adulto-mayor-muere-en-incendio-que-afecto-a-cuatro-viviendas/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Foto: @bayron_lopez01",
-        "checkedAt": "2026-12-10T00:56:36Z"
-      }
-    },
-    {
-      "id": "00d0b401efd88f990b",
-      "title": "Viviendas nuevas: oferta de Black Days contempla más de 140 departamentos con entrega inmediata",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/departamentos-entrega-inmediata-black-days/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Proyectos",
-      "publishedAt": "2026-11-28T12:16:57Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
     }
   ],
   "imageStats": {
-    "total": 31,
+    "total": 32,
     "checkedArticles": 16,
-    "unavailable": 10
+    "unavailable": 3
   }
 }

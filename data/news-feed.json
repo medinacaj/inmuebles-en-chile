@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-11T03:33:54Z",
-  "lastAttemptAt": "2026-12-11T03:33:54Z",
+  "updatedAt": "2026-12-12T03:26:00Z",
+  "lastAttemptAt": "2026-12-12T03:26:00Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,57 @@
     }
   ],
   "items": [
+    {
+      "id": "2879c86a5fbbb94169",
+      "title": "“Condominio Iván Poduje”: tras votación, vecinos de Ñuble nombran conjunto habitacional en honor al exministro",
+      "url": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-11T19:22:30Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/I3M3HO24AJDZDPJCQZHCD7LT3Y.jpg?auth=30cd57cdfa77379cee66576fe6ef32ba08b0e99ee9e16199812d7502e285cbb8&smart=true&width=6000&height=4000",
+        "sourceUrl": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
+        "origin": "rss",
+        "credit": "RAUL ZAMORA/ATON CHILE",
+        "alt": "Raul Zamora/Aton Chile",
+        "checkedAt": "2026-12-12T03:26:00Z"
+      }
+    },
+    {
+      "id": "e0781a98b0fbd39843",
+      "title": "Más asientos sin perder espacio: Cómo elegir poltronas y taburetes para un departamento que recibe visitas",
+      "url": "https://www.latercera.com/branded/noticia/mas-asientos-sin-perder-espacio-como-elegir-poltronas-y-taburetes-para-un-departamento-que-recibe-visitas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-11T14:16:53Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/IKICSFH22FFX3P4HGHWFLQ5KVQ.jpg?auth=2e9331a6f9366b559909d9d378b2b873c8e962db08fc9defdaef3c1558898ea7&smart=true&width=1999&height=1125",
+        "sourceUrl": "https://www.latercera.com/branded/noticia/mas-asientos-sin-perder-espacio-como-elegir-poltronas-y-taburetes-para-un-departamento-que-recibe-visitas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Más asientos sin perder espacio: Cómo elegir poltronas y taburetes para un departamento que recibe visitas",
+        "checkedAt": "2026-12-12T03:26:00Z"
+      }
+    },
+    {
+      "id": "7472c0858853e487f1",
+      "title": "Subsidio Eléctrico: ¿Cómo postular y cuáles son los montos para 2027?",
+      "url": "https://www.latercera.com/servicios/noticia/subsidio-electrico-como-postular-y-cuales-son-los-montos-para-2027/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-11T14:14:07Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&smart=true&width=1900&height=1070",
+        "sourceUrl": "https://www.latercera.com/servicios/noticia/subsidio-electrico-como-postular-y-cuales-son-los-montos-para-2027/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Subsidio Eléctrico: ¿Cómo postular y cuáles son los montos para 2027? Foto referencial de archivo",
+        "checkedAt": "2026-12-12T03:26:00Z"
+      }
+    },
     {
       "id": "3ae21c99be0b737653",
       "title": "Jefe de Departamento del Cáncer del Minsal por alerta oncológica: “El objetivo se cumplió absolutamente”",
@@ -130,7 +181,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -141,13 +192,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T23:50:26Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/3EDWEKB7JVGKRCXPA5JUJLU7OA.jpg?auth=6465af6194db32824fcbd68d153c00806675d6c73251b7c7e7623b927c4d26f0&smart=true&width=1072&height=626",
+        "url": "https://www.latercera.com/resizer/v2/3EDWEKB7JVGKRCXPA5JUJLU7OA.jpg?auth=6465af6194db32824fcbd68d153c00806675d6c73251b7c7e7623b927c4d26f0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-para-vivienda-y-mantiene-la-cartera-en-manos-de-un-independiente/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-08T21:57:39Z"
-      }
+        "alt": "Guillermo Rolando, Minvu",
+        "checkedAt": "2026-12-12T03:26:00Z"
+      },
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "bd6dfd98523c0a105a",
@@ -157,6 +209,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:30:28Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XQS2BTRDRVGERJVUAHNQSH6CHA.jpg?auth=67af5fa0b613edc667f269a8473f7bf19afbbd9e95f84de7c01e614b20db9cc0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/exsubsecretario-de-pinera-e-integrante-del-equipo-programatico-de-matthei-quien-es-guillermo-rolando-el-sucesor-de-poduje-en-vivienda/",
@@ -164,8 +217,7 @@
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, Minvu",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "f68c6a2f5738548fd1",
@@ -175,6 +227,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:15:21Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/4TFEJVKGSVFGZHRWONOXU7M5VI.png?auth=f5f70581c327e12c53fae29a38dd4a708a7ebbb320b11991f8b82e7bd17bbce0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-como-nuevo-ministro-de-vivienda-en-reemplazo-de-ivan-poduje/",
@@ -182,8 +235,7 @@
         "credit": "La Tercera",
         "alt": "GUILLERMO ROLANDO",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "5882accfe619416d88",
@@ -193,6 +245,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T16:14:01Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OAXDH7EHQZAABNPSRIBFJ4PPWM.jpg?auth=22d5a29bffba7ad39865e54bf8c519885e3fb2f31755c56ec2a224f8044fd46b&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-a-la-tarjeta-banco-de-materiales-como-acceder-a-reparaciones-para-la-vivienda/",
@@ -200,8 +253,7 @@
         "credit": "La Tercera",
         "alt": "Últimos días para postular a la Tarjeta Banco de Materiales: ¿Cómo acceder a reparaciones para la vivienda? Foto referencial de archivo",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "7003534ce36893ce27",
@@ -211,6 +263,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:56:00Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
@@ -218,8 +271,7 @@
         "credit": "La Tercera",
         "alt": "Poduje play",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "e386ef88c9f1068bbc",
@@ -229,6 +281,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
@@ -236,8 +289,7 @@
         "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "3be7b469284a420004",
@@ -247,6 +299,7 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
+      "imageCheckedAt": "2026-12-11T03:33:54Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
@@ -254,8 +307,7 @@
         "credit": "La Tercera",
         "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
         "checkedAt": "2026-12-11T03:33:54Z"
-      },
-      "imageCheckedAt": "2026-12-11T03:33:54Z"
+      }
     },
     {
       "id": "d82bbcd0272bfe64f3",
@@ -290,7 +342,8 @@
         "credit": "El Diario Inmobiliario",
         "alt": "Raimundo Rencoret, presidente de la Cámara Chilena de la Construcción, durante la ceremonia del Premio Aporte Urbano 2026.",
         "checkedAt": "2026-12-08T21:57:39Z"
-      }
+      },
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "8de631f73da40f9c33",
@@ -300,7 +353,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -346,14 +399,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-05T15:12:24Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
+      "imageCheckedAt": "2026-12-12T03:26:00Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XD6HFB6L3NARBMABGXCBQJXPOQ.jpg?auth=07ad2b58091f2f01db980874e06e311c8a3f469787a520aee6d8bfbc9cb4ecef&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/alvarado-afirma-que-salida-de-poduje-respondio-a-la-necesidad-de-un-cambio-de-direccion-en-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
-        "checkedAt": "2026-12-08T21:57:39Z"
+        "checkedAt": "2026-12-12T03:26:00Z"
       }
     },
     {
@@ -364,14 +417,14 @@
       "sourceId": "la-tercera",
       "category": "Proyectos",
       "publishedAt": "2026-12-05T10:00:00Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
+      "imageCheckedAt": "2026-12-12T03:26:00Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Vicuña Mackenna 1130, Grupo Indumotora, Ingevec",
-        "checkedAt": "2026-12-08T21:57:39Z"
+        "checkedAt": "2026-12-12T03:26:00Z"
       }
     },
     {
@@ -382,14 +435,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-05T09:00:01Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
+      "imageCheckedAt": "2026-12-12T03:26:00Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Dia del Patrimonio Cultural 2026",
-        "checkedAt": "2026-12-08T21:57:39Z"
+        "checkedAt": "2026-12-12T03:26:00Z"
       }
     },
     {
@@ -400,7 +453,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -556,7 +609,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -566,7 +619,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -594,7 +647,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -604,7 +657,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -614,7 +667,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -680,7 +733,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -690,7 +743,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z",
+      "imageCheckedAt": "2026-12-12T03:26:00Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/og-gps-property.jpg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/gps-property-acompana-la-expansion-de-kavak-en-chile-con-asesoria-para-el-arriendo-de-su-nuevo-hub-en-huechuraba/",
@@ -708,7 +761,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
-      "imageCheckedAt": "2026-12-08T21:57:39Z"
+      "imageCheckedAt": "2026-12-12T03:26:00Z"
     },
     {
       "id": "d55e3e411e4fad2814",
@@ -719,57 +772,11 @@
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:15:20Z",
       "imageCheckedAt": "2026-12-10T00:56:36Z"
-    },
-    {
-      "id": "986d258a5c714dd147",
-      "title": "Desempleo en Chile alcanza el 10% y construcción registra un alza de 4,3% en sus ocupados",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/desempleo-en-chile-alcanza-el-10-y-construccion-registra-un-alza-de-43-en-sus-ocupados/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-30T09:14:42Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z"
-    },
-    {
-      "id": "e474962ba0b1edb1a8",
-      "title": "Darinka Czischke, urbanista: “Esos guetos verticales hay que pararlos. Definitivamente, eso no es vivienda adecuada para nadie”",
-      "url": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-29T09:30:00Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/VUEABWYR2FAD5JLFV5AL3MKLME.jpg?auth=cc0be5ad6954fdbf582c13719327eeb238b90cfba04768316eee781e99f93ad4&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/darinka-czischke-urbanista-esos-guetos-verticales-hay-que-pararlos-definitivamente-eso-no-es-vivienda-adecuada-para-nadie/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "26/11/2026 - DARINKA CZISCHKE. Foto: Mario Tellez",
-        "checkedAt": "2026-12-10T00:56:36Z"
-      }
-    },
-    {
-      "id": "cf75f4e6d8573f5747",
-      "title": "Tres detenidos tras violento turbazo a una madre y su hijo en vivienda de San Bernardo",
-      "url": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-29T03:40:14Z",
-      "imageCheckedAt": "2026-12-10T00:56:36Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/M65OHLQ3T5CF7MW6LLMK44DZ5E.jpeg?auth=e666d99c575f4aa63ae076dca198825b80d58a06d7df8fd4931fae8eb93741d7&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/tres-detenidos-tras-violento-turbazo-a-una-madre-y-su-hijo-en-vivienda-de-san-bernardo/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Turbazo",
-        "checkedAt": "2026-12-10T00:56:36Z"
-      }
     }
   ],
   "imageStats": {
-    "total": 32,
+    "total": 33,
     "checkedArticles": 16,
-    "unavailable": 3
+    "unavailable": 12
   }
 }

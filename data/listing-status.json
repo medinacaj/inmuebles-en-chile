@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T04:22:56.581Z",
+  "checkedAt": "2026-12-13T03:04:12.619Z",
   "listings": [
     {
       "id": "IEC-PUB-2026-000001",
@@ -8,7 +8,7 @@
       "status": "unknown",
       "reason": "La fuente devuelve HTTP 403; requiere revisión",
       "httpStatus": 403,
-      "checkedAt": "2026-12-12T04:22:44.526Z"
+      "checkedAt": "2026-12-13T03:04:00.141Z"
     },
     {
       "id": "IEC-PUB-2026-000002",
@@ -16,7 +16,7 @@
       "status": "unknown",
       "reason": "La fuente devuelve HTTP 403; requiere revisión",
       "httpStatus": 403,
-      "checkedAt": "2026-12-12T04:22:44.558Z"
+      "checkedAt": "2026-12-13T03:04:00.189Z"
     },
     {
       "id": "IEC-PUB-2026-000003",
@@ -24,7 +24,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:46.507Z"
+      "checkedAt": "2026-12-13T03:04:02.328Z"
     },
     {
       "id": "IEC-PUB-2026-000004",
@@ -32,7 +32,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:48.089Z"
+      "checkedAt": "2026-12-13T03:04:03.870Z"
     },
     {
       "id": "IEC-PUB-2026-000005",
@@ -40,7 +40,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:49.703Z"
+      "checkedAt": "2026-12-13T03:04:05.409Z"
     },
     {
       "id": "IEC-PUB-2026-000006",
@@ -48,7 +48,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:51.277Z"
+      "checkedAt": "2026-12-13T03:04:06.941Z"
     },
     {
       "id": "IEC-PUB-2026-000007",
@@ -56,7 +56,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:52.838Z"
+      "checkedAt": "2026-12-13T03:04:08.432Z"
     },
     {
       "id": "IEC-PUB-2026-000008",
@@ -64,7 +64,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:54.371Z"
+      "checkedAt": "2026-12-13T03:04:09.875Z"
     },
     {
       "id": "IEC-PUB-2026-000009",
@@ -72,7 +72,7 @@
       "status": "unknown",
       "reason": "Ficha accesible; disponibilidad no confirmada",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:55.969Z"
+      "checkedAt": "2026-12-13T03:04:11.395Z"
     },
     {
       "id": "IEC-PUB-2026-000010",
@@ -80,7 +80,7 @@
       "status": "unavailable",
       "reason": "Baja detectada anteriormente; requiere revisión manual para reactivar",
       "httpStatus": 200,
-      "checkedAt": "2026-12-12T04:22:56.581Z"
+      "checkedAt": "2026-12-13T03:04:12.619Z"
     }
   ]
 }

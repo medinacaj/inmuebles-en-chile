@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "health": "empty",
   "updatedAt": "2026-12-12T03:26:00Z",
-  "lastAttemptAt": "2026-12-13T02:02:26Z",
+  "lastAttemptAt": "2026-12-14T01:57:23Z",
   "sources": [
     {
       "id": "df-economia",
@@ -130,6 +130,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T20:20:51Z",
+      "imageCheckedAt": "2026-12-13T02:02:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/W235P52ZUNFSBMDXD3EM2YCRUE.jpg?auth=2c9cb2ec4d070f6e4b6dcbc3b1de5f427209607a4e29d13d7f540acedcef3757&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/priorizar-lo-urgente-y-presencia-de-la-industria-de-la-construccion-la-mirada-del-nuevo-titular-del-minvu-en-politica-habitacional/",
@@ -137,8 +138,7 @@
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, ministro de Vivienda y Urbanismo.",
         "checkedAt": "2026-12-13T02:02:26Z"
-      },
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
+      }
     },
     {
       "id": "5094138bed7287aae4",
@@ -148,6 +148,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T18:18:20Z",
+      "imageCheckedAt": "2026-12-13T02:02:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/KXCYC64EMZERVCXR7DHP746H5I.jpg?auth=bf1f042367722d3b83f80f7d0326968e273ab1ea692e805ee2d50fd6d1e9db63&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/natalia-aguilar-removida-de-vivienda-asumira-en-la-subsecretaria-de-la-segegob/",
@@ -155,8 +156,7 @@
         "credit": "La Tercera",
         "alt": "Natalia Aguilar",
         "checkedAt": "2026-12-13T02:02:26Z"
-      },
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
+      }
     },
     {
       "id": "ddd25a3c36efa1b1c4",
@@ -166,6 +166,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T15:10:37Z",
+      "imageCheckedAt": "2026-12-13T02:02:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/el-sector-de-la-construccion-aplaude-llegada-de-guillermo-rolando-al-ministerio-de-vivienda-no-hay-mejor-persona/",
@@ -173,8 +174,7 @@
         "credit": "La Tercera",
         "alt": "Guillermo Rolando",
         "checkedAt": "2026-12-13T02:02:26Z"
-      },
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
+      }
     },
     {
       "id": "593994b62c8cb99f2b",
@@ -184,7 +184,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -320,7 +320,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z",
+      "imageCheckedAt": "2026-12-14T01:57:23Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -338,7 +338,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z",
+      "imageCheckedAt": "2026-12-14T01:57:23Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -356,7 +356,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -456,7 +456,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -538,7 +538,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "f1ab3053a2d0c96ae5",
@@ -566,7 +566,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T16:11:17Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z",
+      "imageCheckedAt": "2026-12-14T01:57:23Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
@@ -584,7 +584,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T14:24:25Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z",
+      "imageCheckedAt": "2026-12-14T01:57:23Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/ESTACION-CENTRAL.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
@@ -612,7 +612,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -622,7 +622,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -650,7 +650,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -660,7 +660,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -670,7 +670,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -736,7 +736,7 @@
       "sourceId": "sii-noticias",
       "category": "Proyectos",
       "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "47928643ef9ab6df34",
@@ -746,7 +746,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z",
+      "imageCheckedAt": "2026-12-14T01:57:23Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/og-gps-property.jpg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/gps-property-acompana-la-expansion-de-kavak-en-chile-con-asesoria-para-el-arriendo-de-su-nuevo-hub-en-huechuraba/",
@@ -764,7 +764,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
-      "imageCheckedAt": "2026-12-12T03:26:00Z"
+      "imageCheckedAt": "2026-12-14T01:57:23Z"
     },
     {
       "id": "d55e3e411e4fad2814",
@@ -780,6 +780,6 @@
   "imageStats": {
     "total": 33,
     "checkedArticles": 16,
-    "unavailable": 10
+    "unavailable": 16
   }
 }

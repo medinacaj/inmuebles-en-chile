@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "empty",
-  "updatedAt": "2026-12-12T03:26:00Z",
-  "lastAttemptAt": "2026-12-14T01:57:23Z",
+  "health": "degraded",
+  "updatedAt": "2026-12-15T07:43:05Z",
+  "lastAttemptAt": "2026-12-15T07:43:05Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "id": "sii-noticias",
@@ -38,6 +38,23 @@
   ],
   "items": [
     {
+      "id": "9b5e53681033f1c117",
+      "title": "A prisión preventiva e internación provisoria sujetos que fingieron ser funcionarios de la PDI para robar vivienda en Traiguén",
+      "url": "https://www.latercera.com/nacional/noticia/a-prision-preventiva-e-internacion-provisoria-sujetos-que-fingieron-ser-funcionarios-de-la-pdi-para-robar-vivienda-en-traiguen/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-14T22:13:18Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/LKXTF544QVBARFDIE5C4DHKWYE.jpg?auth=5c7465ebc89ace77d7f51a50e9c0fd677721fee2395b756ef0744e91ce226379&smart=true&width=1900&height=1070",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/a-prision-preventiva-e-internacion-provisoria-sujetos-que-fingieron-ser-funcionarios-de-la-pdi-para-robar-vivienda-en-traiguen/",
+        "origin": "rss",
+        "credit": "JAVIER TORRES/ATON CHILE",
+        "alt": "Foto: Referencial / Aton Chile",
+        "checkedAt": "2026-12-15T07:43:05Z"
+      }
+    },
+    {
       "id": "2879c86a5fbbb94169",
       "title": "“Condominio Iván Poduje”: tras votación, vecinos de Ñuble nombran conjunto habitacional en honor al exministro",
       "url": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
@@ -46,13 +63,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-11T19:22:30Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/I3M3HO24AJDZDPJCQZHCD7LT3Y.jpg?auth=30cd57cdfa77379cee66576fe6ef32ba08b0e99ee9e16199812d7502e285cbb8&smart=true&width=6000&height=4000",
+        "url": "https://www.latercera.com/resizer/v2/I3M3HO24AJDZDPJCQZHCD7LT3Y.jpg?auth=30cd57cdfa77379cee66576fe6ef32ba08b0e99ee9e16199812d7502e285cbb8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
-        "origin": "rss",
-        "credit": "RAUL ZAMORA/ATON CHILE",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "Raul Zamora/Aton Chile",
-        "checkedAt": "2026-12-12T03:26:00Z"
-      }
+        "checkedAt": "2026-12-15T07:43:05Z"
+      },
+      "imageCheckedAt": "2026-12-15T07:43:05Z"
     },
     {
       "id": "e0781a98b0fbd39843",
@@ -63,13 +81,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-11T14:16:53Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/IKICSFH22FFX3P4HGHWFLQ5KVQ.jpg?auth=2e9331a6f9366b559909d9d378b2b873c8e962db08fc9defdaef3c1558898ea7&smart=true&width=1999&height=1125",
+        "url": "https://www.latercera.com/resizer/v2/IKICSFH22FFX3P4HGHWFLQ5KVQ.jpg?auth=2e9331a6f9366b559909d9d378b2b873c8e962db08fc9defdaef3c1558898ea7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/branded/noticia/mas-asientos-sin-perder-espacio-como-elegir-poltronas-y-taburetes-para-un-departamento-que-recibe-visitas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Más asientos sin perder espacio: Cómo elegir poltronas y taburetes para un departamento que recibe visitas",
-        "checkedAt": "2026-12-12T03:26:00Z"
-      }
+        "checkedAt": "2026-12-15T07:43:05Z"
+      },
+      "imageCheckedAt": "2026-12-15T07:43:05Z"
     },
     {
       "id": "7472c0858853e487f1",
@@ -80,13 +99,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-12-11T14:14:07Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&smart=true&width=1900&height=1070",
+        "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/subsidio-electrico-como-postular-y-cuales-son-los-montos-para-2027/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Subsidio Eléctrico: ¿Cómo postular y cuáles son los montos para 2027? Foto referencial de archivo",
-        "checkedAt": "2026-12-12T03:26:00Z"
-      }
+        "checkedAt": "2026-12-15T07:43:05Z"
+      },
+      "imageCheckedAt": "2026-12-15T07:43:05Z"
     },
     {
       "id": "3ae21c99be0b737653",
@@ -97,13 +117,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-11T00:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/57SHBXXCZFEF5AVUBLUCU336G4.JPG?auth=812b2323d47c4d2598c1c022b42eacbeec384c447a9036b928c0e4edcc5bc4d8&smart=true&width=4140&height=3162",
+        "url": "https://www.latercera.com/resizer/v2/57SHBXXCZFEF5AVUBLUCU336G4.JPG?auth=812b2323d47c4d2598c1c022b42eacbeec384c447a9036b928c0e4edcc5bc4d8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/jefe-de-departamento-del-cancer-del-minsal-por-alerta-oncologica-el-objetivo-se-cumplio-absolutamente/",
-        "origin": "rss",
-        "credit": "PEDRO RODRIGUEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "10-12 -2026. Alejandro Berkovits, jefe del Departamento del Cáncer del Minsal. Foto: Pedro Rodríguez.",
-        "checkedAt": "2026-12-11T03:33:54Z"
-      }
+        "checkedAt": "2026-12-15T07:43:05Z"
+      },
+      "imageCheckedAt": "2026-12-15T07:43:05Z"
     },
     {
       "id": "90dbba891b7d3516ea",
@@ -114,13 +135,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-10T20:22:55Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/VUFRI2XE6FAKXN2BKENHOGNICA.jpg?auth=ca10c3c1942bf0ee76ef2820439e0cf7cce7e6b9a3f0d19fa2f44d8423ecbf27&smart=true&width=4777&height=3028",
+        "url": "https://www.latercera.com/resizer/v2/VUFRI2XE6FAKXN2BKENHOGNICA.jpg?auth=ca10c3c1942bf0ee76ef2820439e0cf7cce7e6b9a3f0d19fa2f44d8423ecbf27&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
-        "origin": "rss",
-        "credit": "Andres Perez",
-        "alt": "",
-        "checkedAt": "2026-12-11T03:33:54Z"
-      }
+        "origin": "opengraph",
+        "credit": "La Tercera",
+        "alt": "Construccion",
+        "checkedAt": "2026-12-15T07:43:05Z"
+      },
+      "imageCheckedAt": "2026-12-15T07:43:05Z"
     },
     {
       "id": "81f698932a204e425c",
@@ -212,14 +234,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:30:28Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XQS2BTRDRVGERJVUAHNQSH6CHA.jpg?auth=67af5fa0b613edc667f269a8473f7bf19afbbd9e95f84de7c01e614b20db9cc0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/exsubsecretario-de-pinera-e-integrante-del-equipo-programatico-de-matthei-quien-es-guillermo-rolando-el-sucesor-de-poduje-en-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, Minvu",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -230,14 +252,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:15:21Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/4TFEJVKGSVFGZHRWONOXU7M5VI.png?auth=f5f70581c327e12c53fae29a38dd4a708a7ebbb320b11991f8b82e7bd17bbce0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-como-nuevo-ministro-de-vivienda-en-reemplazo-de-ivan-poduje/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "GUILLERMO ROLANDO",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -248,14 +270,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T16:14:01Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OAXDH7EHQZAABNPSRIBFJ4PPWM.jpg?auth=22d5a29bffba7ad39865e54bf8c519885e3fb2f31755c56ec2a224f8044fd46b&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-a-la-tarjeta-banco-de-materiales-como-acceder-a-reparaciones-para-la-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Últimos días para postular a la Tarjeta Banco de Materiales: ¿Cómo acceder a reparaciones para la vivienda? Foto referencial de archivo",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -266,14 +288,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:56:00Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Poduje play",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -284,14 +306,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -302,14 +324,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -466,14 +488,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T19:05:11Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/RXEMIQ3XJNDFNNFK73FVWASUAY.jpg?auth=9cae069499ec356da8f62ac460f41e45895d241ded437033142980830dfaad82&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Colo Colo y la U se enfrentan en el Nacional.",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -484,14 +506,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T18:41:21Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/KYMJTMQMUFE3NHF7HHJKIBIO4E.jpg?auth=9c84d69706f202fef232982aa21119a11184a0e8b2331a39b40372d381af9e22&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto referencial",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -502,14 +524,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-04T15:00:06Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/A5ANAN3XLZC2LN4JJNBHRUI2HI.jpg?auth=0e6abad2f3d063736cce5d3f5f17300a776276a8768c07130c4601138a2da6d8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/inversionistas-de-grupo-santafe-presentan-querella-por-estafa-y-acusan-perjuicio-de-3840-millones-en-negocio-inmobiliario/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Santiago 28 de enero 2025. Fachada de Juzgados de Garantia y Tribunales de juicio oral peal en el centro de Justicia. Javier Torres/Aton Chile",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -520,14 +542,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-04T14:19:52Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Cuentas de la luz",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -548,14 +570,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-03T21:58:51Z",
-      "imageCheckedAt": "2026-12-11T03:33:54Z",
+      "imageCheckedAt": "2026-12-15T07:43:05Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6ZCMHWEITVDZBA6XM26U4RJ2OM.jpg?auth=ef3a3d9eedd8b9e4307119bf90f0227981811be55ee53809f5834ce90affc6b1&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/contraloria-detecta-irregularidades-por-mas-de-761-millones-en-construccion-del-consultorio-de-bahia-mansa/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Construcción del proyecto “Reposición Consultorio de Salud Rural Bahía Mansa, San Juan de la Costa”, a cargo del Servicio de Salud Osorno. Foto: contraloria.cl.",
-        "checkedAt": "2026-12-11T03:33:54Z"
+        "checkedAt": "2026-12-15T07:43:05Z"
       }
     },
     {
@@ -765,21 +787,11 @@
       "category": "Mercado",
       "publishedAt": "2026-11-30T09:16:26Z",
       "imageCheckedAt": "2026-12-14T01:57:23Z"
-    },
-    {
-      "id": "d55e3e411e4fad2814",
-      "title": "Seguros hipotecarios y de consumo: la inteligencia artificial abre una nueva forma de revisar las pólizas",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/seguros-asociados-creditos-inteligencia-artificial/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-30T09:15:20Z",
-      "imageCheckedAt": "2026-12-13T02:02:26Z"
     }
   ],
   "imageStats": {
-    "total": 33,
+    "total": 34,
     "checkedArticles": 16,
-    "unavailable": 16
+    "unavailable": 0
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-16T04:45:55Z",
-  "lastAttemptAt": "2026-12-16T04:45:55Z",
+  "updatedAt": "2026-12-16T19:56:27Z",
+  "lastAttemptAt": "2026-12-16T19:56:27Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 0
+      "count": 3
     },
     {
       "id": "sii-noticias",
@@ -38,14 +38,65 @@
   ],
   "items": [
     {
+      "id": "1358cf2bf8e5eab401",
+      "title": "La demora para nombrar al nuevo subsecretario de Vivienda que tiene en un limbo a su par en Segegob",
+      "url": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-16T16:30:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&smart=true&width=1024&height=682",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-16T19:56:27Z"
+      }
+    },
+    {
+      "id": "04cb9f0fc704d9dd74",
+      "title": "Ministro Rau lamenta falta recursos para reforzar los subsidios al empleo: “La crítica es gratis y gobernar es costoso”",
+      "url": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-16T16:03:38Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&smart=true&width=1280&height=854",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-16T19:56:27Z"
+      }
+    },
+    {
+      "id": "22b0eb82954fc009db",
+      "title": "Allanan Seremi de Vivienda y Serviu en Valparaíso en el marco de indagatoria que involucra al exministro Poduje",
+      "url": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-16T14:28:41Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&smart=true&width=1605&height=976",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-16T19:56:27Z"
+      }
+    },
+    {
       "id": "2250e513ba93a3c8fe",
       "title": "Más de 134 mil Adultos Mayores de 65 años ya han presentado la solicitud de exención del 100% de contribuciones para su vivienda principal",
       "url": "https://www.sii.cl/noticias/2026/151226noti01pcr.htm",
       "source": "Servicio de Impuestos Internos",
       "sourceId": "sii-noticias",
       "category": "Normativa",
-      "publishedAt": "2026-12-15T17:01:20Z",
-      "imageCheckedAt": "2026-12-16T04:45:55Z"
+      "publishedAt": "2026-12-15T17:12:01Z",
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -216,7 +267,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -352,7 +403,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z",
+      "imageCheckedAt": "2026-12-16T19:56:27Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -370,7 +421,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z",
+      "imageCheckedAt": "2026-12-16T19:56:27Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -388,7 +439,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -488,7 +539,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -570,7 +621,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "f1ab3053a2d0c96ae5",
@@ -598,7 +649,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T16:11:17Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z",
+      "imageCheckedAt": "2026-12-16T19:56:27Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
@@ -616,7 +667,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T14:24:25Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z",
+      "imageCheckedAt": "2026-12-16T19:56:27Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/ESTACION-CENTRAL.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
@@ -634,7 +685,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-16T04:45:55Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -644,7 +695,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -654,7 +705,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "7b1b5ef97b79cbe292",
@@ -682,7 +733,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-02T09:44:28Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "c481d5d6f7a6c4281b",
@@ -692,7 +743,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-02T09:43:40Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "efe59c543a3cced69c",
@@ -702,7 +753,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T16:22:47Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "af6c550ce117ee46b3",
@@ -712,7 +763,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-01T07:47:33Z",
-      "imageCheckedAt": "2026-12-16T04:45:55Z"
+      "imageCheckedAt": "2026-12-16T19:56:27Z"
     },
     {
       "id": "45b06f06ab31f3c285",
@@ -741,57 +792,11 @@
         "alt": "Segunda versión del Encuentro Empresarial de Magallanes en Punta Arenas.",
         "checkedAt": "2026-12-16T04:45:55Z"
       }
-    },
-    {
-      "id": "269711c945af78f229",
-      "title": "Pablo Longueira anuncia la creación de fundación que tendrá como objetivo la construcción de una coalición política",
-      "url": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-11-30T16:29:40Z",
-      "imageCheckedAt": "2026-12-16T04:45:55Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/OS3CNISNTNCQPH2CJ2XED4LVCU.JPG?auth=fe2077442f56ce6cc221d7e80c3bb50588a1f3e9b83b50893559082cbff11b8c&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/politica/noticia/pablo-longueira-anuncia-la-creacion-de-fundacion-que-tendra-como-objetivo-la-construccion-de-una-coalicion-politica/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "17-06-2026 PABLO LONGUEIRA FOTO: PEDRO RODRIGUEZ",
-        "checkedAt": "2026-12-16T04:45:55Z"
-      }
-    },
-    {
-      "id": "22d2a5306ce362a77e",
-      "title": "Este 1Â° de diciembre entra en vigencia la exenciÃ³n y la devoluciÃ³n especial transitorias del IVA a la venta de viviendas nuevas",
-      "url": "https://www.sii.cl/noticias/2026/301126noti02pcr.htm",
-      "source": "Servicio de Impuestos Internos",
-      "sourceId": "sii-noticias",
-      "category": "Proyectos",
-      "publishedAt": "2026-11-30T14:51:27Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z"
-    },
-    {
-      "id": "47928643ef9ab6df34",
-      "title": "GPS Property acompaña la expansión de Kavak en Chile con asesoría para el arriendo de su nuevo hub en Huechuraba",
-      "url": "https://eldiarioinmobiliario.cl/noticias/gps-property-acompana-la-expansion-de-kavak-en-chile-con-asesoria-para-el-arriendo-de-su-nuevo-hub-en-huechuraba/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-11-30T12:50:05Z",
-      "imageCheckedAt": "2026-12-14T01:57:23Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/og-gps-property.jpg",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/noticias/gps-property-acompana-la-expansion-de-kavak-en-chile-con-asesoria-para-el-arriendo-de-su-nuevo-hub-en-huechuraba/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-12-08T21:57:39Z"
-      }
     }
   ],
   "imageStats": {
-    "total": 34,
+    "total": 35,
     "checkedArticles": 16,
-    "unavailable": 4
+    "unavailable": 16
   }
 }

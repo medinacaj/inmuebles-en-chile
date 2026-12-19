@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-19T15:29:07Z",
-  "lastAttemptAt": "2026-12-19T15:29:07Z",
+  "updatedAt": "2026-12-19T21:24:34Z",
+  "lastAttemptAt": "2026-12-19T21:24:34Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "sii-noticias",
@@ -51,7 +51,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "Dos detenidos por amenazas con arma de fuego en Lo Espejo: incautan armamento y municiones en vivienda",
-        "checkedAt": "2026-12-19T15:29:07Z"
+        "checkedAt": "2026-12-19T21:24:34Z"
       }
     },
     {
@@ -68,7 +68,7 @@
         "origin": "rss",
         "credit": "Andres Perez",
         "alt": "21 Diciembre 2025 Gente Compras Navidad, comercio, mall Costanera Center Foto: Andres Perez",
-        "checkedAt": "2026-12-19T15:29:07Z"
+        "checkedAt": "2026-12-19T21:24:34Z"
       }
     },
     {
@@ -165,13 +165,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-16T16:30:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&smart=true&width=1024&height=682",
+        "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-16T19:56:27Z"
-      }
+        "alt": "Guillermo Rolando",
+        "checkedAt": "2026-12-19T21:24:34Z"
+      },
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     },
     {
       "id": "04cb9f0fc704d9dd74",
@@ -182,13 +183,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-12-16T16:03:38Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&smart=true&width=1280&height=854",
+        "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-16T19:56:27Z"
-      }
+        "alt": "Tomás Rau, ministro del Trabajo",
+        "checkedAt": "2026-12-19T21:24:34Z"
+      },
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     },
     {
       "id": "22b0eb82954fc009db",
@@ -199,13 +201,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-16T14:28:41Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&smart=true&width=1605&height=976",
+        "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-16T19:56:27Z"
-      }
+        "alt": "PDI",
+        "checkedAt": "2026-12-19T21:24:34Z"
+      },
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     },
     {
       "id": "2250e513ba93a3c8fe",
@@ -769,7 +772,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T16:11:17Z",
-      "imageCheckedAt": "2026-12-18T22:04:04Z",
+      "imageCheckedAt": "2026-12-19T21:24:34Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
@@ -787,7 +790,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T14:24:25Z",
-      "imageCheckedAt": "2026-12-18T22:04:04Z",
+      "imageCheckedAt": "2026-12-19T21:24:34Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/11/ESTACION-CENTRAL.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/dos-comunas-icono-de-la-inversion-comportamiento-de-pago-de-arriendos-en-santiago-y-estacion-central/",
@@ -805,7 +808,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-18T22:04:04Z"
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     },
     {
       "id": "0d3ec03d40e3a4db0c",
@@ -815,7 +818,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-18T22:04:04Z"
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     },
     {
       "id": "0f90c9eea2749b9963",
@@ -825,12 +828,12 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-03T07:21:36Z",
-      "imageCheckedAt": "2026-12-18T22:04:04Z"
+      "imageCheckedAt": "2026-12-19T21:24:34Z"
     }
   ],
   "imageStats": {
     "total": 40,
-    "checkedArticles": 16,
-    "unavailable": 7
+    "checkedArticles": 8,
+    "unavailable": 5
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-20T15:42:08Z",
-  "lastAttemptAt": "2026-12-20T15:42:08Z",
+  "updatedAt": "2026-12-20T21:40:05Z",
+  "lastAttemptAt": "2026-12-20T21:40:05Z",
   "sources": [
     {
       "id": "df-economia",
@@ -51,7 +51,7 @@
         "origin": "rss",
         "credit": "MARIO TELLEZ",
         "alt": "17/12/2026 - GUILLERMO ROLANDO. Foto: Mario Tellez",
-        "checkedAt": "2026-12-20T15:42:08Z"
+        "checkedAt": "2026-12-20T21:40:05Z"
       }
     },
     {
@@ -840,7 +840,7 @@
   ],
   "imageStats": {
     "total": 41,
-    "checkedArticles": 11,
-    "unavailable": 11
+    "checkedArticles": 0,
+    "unavailable": 0
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-20T21:40:05Z",
-  "lastAttemptAt": "2026-12-20T21:40:05Z",
+  "updatedAt": "2026-12-21T19:50:22Z",
+  "lastAttemptAt": "2026-12-21T19:50:22Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,16 +27,50 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "id": "sii-noticias",
       "name": "Servicio de Impuestos Internos",
       "ok": true,
-      "count": 1
+      "count": 0
     }
   ],
   "items": [
+    {
+      "id": "2bd8ea667dc78ae4e4",
+      "title": "RADAR LT: MMCValue: la plataforma que mide los beneficios de la construcción industrializada",
+      "url": "https://www.latercera.com/videos/noticia/radar-lt-mmcvalue-la-plataforma-que-mide-los-beneficios-de-la-construccion-industrializada/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-21T17:08:27Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/FIUKUKKP4RHMJOA7TR2NL45VAU.jpg?auth=9cdcfb52dbd080c073943cf367d7245f827edde2d6df5b83b30780a797c4d4b9&smart=true&width=4480&height=3556",
+        "sourceUrl": "https://www.latercera.com/videos/noticia/radar-lt-mmcvalue-la-plataforma-que-mide-los-beneficios-de-la-construccion-industrializada/",
+        "origin": "rss",
+        "credit": "@mikestarkov",
+        "alt": "",
+        "checkedAt": "2026-12-21T19:50:22Z"
+      }
+    },
+    {
+      "id": "90c2d4cc448ab7dea9",
+      "title": "Últimos días para postular al Subsidio Eléctrico: ¿Cómo solicitar la rebaja de hasta $32 mil?",
+      "url": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-al-subsidio-electrico-como-solicitar-la-rebaja-de-hasta-32-mil/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-21T15:14:37Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/Q4OGLLA6T5EBNNIYF5ZYR5Y6WY.jpg?auth=621dbfacc19e4e9d0d8d0f5ddba6f1dc5056f8bdfb61e972957e7f68a02084f0&smart=true&width=3872&height=2592",
+        "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-al-subsidio-electrico-como-solicitar-la-rebaja-de-hasta-32-mil/",
+        "origin": "rss",
+        "credit": "Oscar Martín",
+        "alt": "Últimos días para postular al Subsidio Eléctrico: ¿Cómo solicitar la rebaja de hasta $32 mil? Foto referencial de archivo",
+        "checkedAt": "2026-12-21T19:50:22Z"
+      }
+    },
     {
       "id": "362cec9d4bf99085e6",
       "title": "Guillermo Rolando, ministro de Vivienda: “El número de construcción de viviendas está bajito”",
@@ -114,13 +148,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-12-18T11:54:53Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/DGSNKEXJZBDZ7MIWZFTA2U3YFQ.jpeg?auth=473d6b9f25e096a99ab77374019d77e9153d288ac4cd13c21fc91a62c4d6932e&smart=true&width=1600&height=900",
+        "url": "https://www.latercera.com/resizer/v2/DGSNKEXJZBDZ7MIWZFTA2U3YFQ.jpeg?auth=473d6b9f25e096a99ab77374019d77e9153d288ac4cd13c21fc91a62c4d6932e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/kast-anuncia-550-mil-millones-adicionales-para-subsidios-al-empleo-y-apura-a-schalper-a-presentar-agenda-laboral-el-lunes/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-18T16:18:00Z"
-      }
+        "alt": "Kast en su cuarto cambio de gabinete",
+        "checkedAt": "2026-12-21T19:50:22Z"
+      },
+      "imageCheckedAt": "2026-12-21T19:50:22Z"
     },
     {
       "id": "eb7d8e27ce290a9f6b",
@@ -131,13 +166,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-18T00:09:05Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/WAG77CMQWNH43FYRANDA5ZIIWQ.jpeg?auth=2e95158c4d575cbeb2d266a82e5ea5998a5f077eac5a29e207f540cc7b854949&smart=true&width=1280&height=853",
+        "url": "https://www.latercera.com/resizer/v2/WAG77CMQWNH43FYRANDA5ZIIWQ.jpeg?auth=2e95158c4d575cbeb2d266a82e5ea5998a5f077eac5a29e207f540cc7b854949&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/alcalde-de-puerto-montt-solicita-apoyo-del-ejercito-para-reparar-viviendas-afectadas-por-tornado/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Alcalde Rodrigo Wainraihgt encabeza Cogrid comunal y pide colaboración militar para reparar viviendas afectadas por tornado en Puerto Montt.",
-        "checkedAt": "2026-12-18T16:18:00Z"
-      }
+        "checkedAt": "2026-12-21T19:50:22Z"
+      },
+      "imageCheckedAt": "2026-12-21T19:50:22Z"
     },
     {
       "id": "3da7dd1ebde1c1ca63",
@@ -148,13 +184,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-17T19:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/JE5AQTNVQ5EX7MKKRVM4ESDY24.jpg?auth=caf07699fb6980722ffd491cb18f6aaaadd714a0c3824daf3533ee27dcb46d1a&smart=true&width=707&height=530",
+        "url": "https://www.latercera.com/resizer/v2/JE5AQTNVQ5EX7MKKRVM4ESDY24.jpg?auth=caf07699fb6980722ffd491cb18f6aaaadd714a0c3824daf3533ee27dcb46d1a&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/mundo/noticia/eisenkot-en-la-senda-de-la-politica-de-netanyahu-israel-aprueba-mas-de-3000-viviendas-en-asentamientos-en-cisjordania-y-criticos-acusan-decision-deliberada/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Vista de un asentamiento israelí.",
-        "checkedAt": "2026-12-17T22:09:28Z"
-      }
+        "checkedAt": "2026-12-21T19:50:22Z"
+      },
+      "imageCheckedAt": "2026-12-21T19:50:22Z"
     },
     {
       "id": "fc8185e72005345eb0",
@@ -165,13 +202,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-17T18:41:46Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/56GAOIMF6RFKVOKLDFKFXZ6VLU.jpg?auth=bfd961aa8d84bdf6662638d036c4c8ec3d04b5402c0dd47503cb8f01fcd448b2&smart=true&width=1200&height=800",
+        "url": "https://www.latercera.com/resizer/v2/56GAOIMF6RFKVOKLDFKFXZ6VLU.jpg?auth=bfd961aa8d84bdf6662638d036c4c8ec3d04b5402c0dd47503cb8f01fcd448b2&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/tornado-en-puerto-montt-provoca-danos-en-viviendas-y-voladuras-de-techumbres/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Imágenes del tornado en Puerto Montt.",
-        "checkedAt": "2026-12-17T22:09:28Z"
-      }
+        "checkedAt": "2026-12-21T19:50:22Z"
+      },
+      "imageCheckedAt": "2026-12-21T19:50:22Z"
     },
     {
       "id": "1358cf2bf8e5eab401",
@@ -245,14 +283,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-14T22:13:18Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/LKXTF544QVBARFDIE5C4DHKWYE.jpg?auth=5c7465ebc89ace77d7f51a50e9c0fd677721fee2395b756ef0744e91ce226379&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/a-prision-preventiva-e-internacion-provisoria-sujetos-que-fingieron-ser-funcionarios-de-la-pdi-para-robar-vivienda-en-traiguen/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: Referencial / Aton Chile",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -263,14 +301,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-11T19:22:30Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/I3M3HO24AJDZDPJCQZHCD7LT3Y.jpg?auth=30cd57cdfa77379cee66576fe6ef32ba08b0e99ee9e16199812d7502e285cbb8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/condominio-ivan-poduje-tras-votacion-vecinos-de-nuble-nombran-conjunto-habitacional-en-honor-al-exministro/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Raul Zamora/Aton Chile",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -281,14 +319,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-11T14:16:53Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/IKICSFH22FFX3P4HGHWFLQ5KVQ.jpg?auth=2e9331a6f9366b559909d9d378b2b873c8e962db08fc9defdaef3c1558898ea7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/branded/noticia/mas-asientos-sin-perder-espacio-como-elegir-poltronas-y-taburetes-para-un-departamento-que-recibe-visitas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Más asientos sin perder espacio: Cómo elegir poltronas y taburetes para un departamento que recibe visitas",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -299,14 +337,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-11T14:14:07Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/subsidio-electrico-como-postular-y-cuales-son-los-montos-para-2027/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Subsidio Eléctrico: ¿Cómo postular y cuáles son los montos para 2027? Foto referencial de archivo",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -317,14 +355,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-11T00:00:00Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/57SHBXXCZFEF5AVUBLUCU336G4.JPG?auth=812b2323d47c4d2598c1c022b42eacbeec384c447a9036b928c0e4edcc5bc4d8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/jefe-de-departamento-del-cancer-del-minsal-por-alerta-oncologica-el-objetivo-se-cumplio-absolutamente/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "10-12 -2026. Alejandro Berkovits, jefe del Departamento del Cáncer del Minsal. Foto: Pedro Rodríguez.",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -335,14 +373,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-10T20:22:55Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/VUFRI2XE6FAKXN2BKENHOGNICA.jpg?auth=ca10c3c1942bf0ee76ef2820439e0cf7cce7e6b9a3f0d19fa2f44d8423ecbf27&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/tribunal-rechaza-reclamaciones-de-la-municipalidad-de-quilicura-y-vecinos-contra-proyecto-inmobiliario-por-us100-millones/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Construccion",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -435,14 +473,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:30:28Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XQS2BTRDRVGERJVUAHNQSH6CHA.jpg?auth=67af5fa0b613edc667f269a8473f7bf19afbbd9e95f84de7c01e614b20db9cc0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/exsubsecretario-de-pinera-e-integrante-del-equipo-programatico-de-matthei-quien-es-guillermo-rolando-el-sucesor-de-poduje-en-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, Minvu",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -453,14 +491,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T22:15:21Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/4TFEJVKGSVFGZHRWONOXU7M5VI.png?auth=f5f70581c327e12c53fae29a38dd4a708a7ebbb320b11991f8b82e7bd17bbce0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-como-nuevo-ministro-de-vivienda-en-reemplazo-de-ivan-poduje/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "GUILLERMO ROLANDO",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -471,14 +509,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T16:14:01Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/OAXDH7EHQZAABNPSRIBFJ4PPWM.jpg?auth=22d5a29bffba7ad39865e54bf8c519885e3fb2f31755c56ec2a224f8044fd46b&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-a-la-tarjeta-banco-de-materiales-como-acceder-a-reparaciones-para-la-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Últimos días para postular a la Tarjeta Banco de Materiales: ¿Cómo acceder a reparaciones para la vivienda? Foto referencial de archivo",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -489,14 +527,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:56:00Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Poduje play",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -507,14 +545,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -525,14 +563,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
-      "imageCheckedAt": "2026-12-18T16:18:00Z",
+      "imageCheckedAt": "2026-12-21T19:50:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
-        "checkedAt": "2026-12-18T16:18:00Z"
+        "checkedAt": "2026-12-21T19:50:22Z"
       }
     },
     {
@@ -816,31 +854,11 @@
         "alt": "",
         "checkedAt": "2026-12-07T23:51:49Z"
       }
-    },
-    {
-      "id": "899e27117dab4e3664",
-      "title": "SERNAC, CChC y CONAR presentan decálogo de buenas prácticas para la publicidad inmobiliaria",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/decalogo-publicidad-inmobiliaria-sernac-cchc-conar/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-03T07:22:09Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
-    },
-    {
-      "id": "0d3ec03d40e3a4db0c",
-      "title": "Viviendas usadas bajo presión: cómo la exención del IVA podría cambiar los precios del mercado",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/exencion-iva-viviendas-usadas-precios/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-03T07:21:59Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
     }
   ],
   "imageStats": {
-    "total": 41,
-    "checkedArticles": 0,
+    "total": 43,
+    "checkedArticles": 16,
     "unavailable": 0
   }
 }

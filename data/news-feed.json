@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-22T17:34:45Z",
-  "lastAttemptAt": "2026-12-22T17:34:45Z",
+  "updatedAt": "2026-12-22T23:12:26Z",
+  "lastAttemptAt": "2026-12-22T23:12:26Z",
   "sources": [
     {
       "id": "df-economia",
@@ -37,6 +37,23 @@
     }
   ],
   "items": [
+    {
+      "id": "d5517d2679baed09f6",
+      "title": "El extenso currículum de César Rodríguez que se puso bajo la lupa antes de confirmarlo como subsecretario de Vivienda",
+      "url": "https://www.latercera.com/nacional/noticia/el-extenso-curriculum-de-cesar-rodriguez-que-se-puso-bajo-la-lupa-antes-de-confirmarlo-como-subsecretario-de-vivienda/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&smart=true&width=1142&height=1378",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/el-extenso-curriculum-de-cesar-rodriguez-que-se-puso-bajo-la-lupa-antes-de-confirmarlo-como-subsecretario-de-vivienda/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-22T23:12:26Z"
+      }
+    },
     {
       "id": "ac2330705270eb4750",
       "title": "Presidente Kast nombra a César Rodríguez Rojas como nuevo subsecretario de Vivienda",
@@ -114,13 +131,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-19T15:19:39Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/QNLZGPLGD5C7RNVUU6OJ47GEJ4.jpeg?auth=33ebb18588a2bd25669f10173b5778f85576ea833e1392a68cdea171bb066020&smart=true&width=1600&height=1183",
+        "url": "https://www.latercera.com/resizer/v2/QNLZGPLGD5C7RNVUU6OJ47GEJ4.jpeg?auth=33ebb18588a2bd25669f10173b5778f85576ea833e1392a68cdea171bb066020&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/dos-detenidos-por-amenazas-con-arma-de-fuego-en-lo-espejo-incautan-armamento-y-municiones-en-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Dos detenidos por amenazas con arma de fuego en Lo Espejo: incautan armamento y municiones en vivienda",
-        "checkedAt": "2026-12-19T21:24:34Z"
-      }
+        "checkedAt": "2026-12-22T23:12:26Z"
+      },
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "9d3280efc69513a857",
@@ -131,13 +149,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-19T10:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/64BXOEZSLFGHZK56HV7YK3Z4IA.JPG?auth=cecb2c4f52a0941fe76f7c1bee5286d72664a8379e44fbc463f790a2a395d4d3&smart=true&width=5584&height=3632",
+        "url": "https://www.latercera.com/resizer/v2/64BXOEZSLFGHZK56HV7YK3Z4IA.JPG?auth=cecb2c4f52a0941fe76f7c1bee5286d72664a8379e44fbc463f790a2a395d4d3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/un-relato-de-navidad-ia-que-dicen-los-modelos-sobre-el-comercio-electronico-las-tiendas-por-departamento-y-los-couriers/",
-        "origin": "rss",
-        "credit": "Andres Perez",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "21 Diciembre 2025 Gente Compras Navidad, comercio, mall Costanera Center Foto: Andres Perez",
-        "checkedAt": "2026-12-19T21:24:34Z"
-      }
+        "checkedAt": "2026-12-22T23:12:26Z"
+      },
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "f47f4339cd98284179",
@@ -147,6 +166,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T04:22:23Z",
+      "imageCheckedAt": "2026-12-22T17:34:45Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/5NKEBVPSUZFUPD4ZNEPM2BXV7M.jpeg?auth=640f523428ace615364ed366cc00d16f3bc462e053a91284a612a3c57be472a7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/detienen-a-sujeto-venezolano-por-secuestro-de-dos-bolivianos-en-san-bernardo-victimas-escaparon-desde-departamento/",
@@ -154,8 +174,7 @@
         "credit": "La Tercera",
         "alt": "ECOH y carabineros realizan operativo en departamento de San Bernardo donde las víctimas permanecieron secuestradas.",
         "checkedAt": "2026-12-22T17:34:45Z"
-      },
-      "imageCheckedAt": "2026-12-22T17:34:45Z"
+      }
     },
     {
       "id": "57c2363833216cd42f",
@@ -237,14 +256,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T16:30:00Z",
-      "imageCheckedAt": "2026-12-19T21:24:34Z",
+      "imageCheckedAt": "2026-12-22T23:12:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando",
-        "checkedAt": "2026-12-19T21:24:34Z"
+        "checkedAt": "2026-12-22T23:12:26Z"
       }
     },
     {
@@ -255,14 +274,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-16T16:03:38Z",
-      "imageCheckedAt": "2026-12-19T21:24:34Z",
+      "imageCheckedAt": "2026-12-22T23:12:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Tomás Rau, ministro del Trabajo",
-        "checkedAt": "2026-12-19T21:24:34Z"
+        "checkedAt": "2026-12-22T23:12:26Z"
       }
     },
     {
@@ -273,14 +292,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T14:28:41Z",
-      "imageCheckedAt": "2026-12-19T21:24:34Z",
+      "imageCheckedAt": "2026-12-22T23:12:26Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "PDI",
-        "checkedAt": "2026-12-19T21:24:34Z"
+        "checkedAt": "2026-12-22T23:12:26Z"
       }
     },
     {
@@ -463,7 +482,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -599,7 +618,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z",
+      "imageCheckedAt": "2026-12-22T23:12:26Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -617,7 +636,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z",
+      "imageCheckedAt": "2026-12-22T23:12:26Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -635,7 +654,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -735,7 +754,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -817,7 +836,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z"
+      "imageCheckedAt": "2026-12-22T23:12:26Z"
     },
     {
       "id": "f1ab3053a2d0c96ae5",
@@ -836,29 +855,11 @@
         "alt": "Construcción del proyecto “Reposición Consultorio de Salud Rural Bahía Mansa, San Juan de la Costa”, a cargo del Servicio de Salud Osorno. Foto: contraloria.cl.",
         "checkedAt": "2026-12-22T17:34:45Z"
       }
-    },
-    {
-      "id": "707a61078d9d191637",
-      "title": "Sala Cuna Universal: el impacto en la demanda de locales y la inversión inmobiliaria",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-03T16:11:17Z",
-      "imageCheckedAt": "2026-12-20T15:42:08Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Cristina-Melo-abogada-laboral-@abogada.cristinamelo_mercados-Inmobiliarios-1.webp",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/sala-cuna-universal-el-impacto-en-la-demanda-de-locales-y-la-inversion-inmobiliaria/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
-      }
     }
   ],
   "imageStats": {
     "total": 43,
-    "checkedArticles": 16,
-    "unavailable": 1
+    "checkedArticles": 11,
+    "unavailable": 6
   }
 }

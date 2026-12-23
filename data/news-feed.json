@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-23T17:23:39Z",
-  "lastAttemptAt": "2026-12-23T17:23:39Z",
+  "updatedAt": "2026-12-23T23:03:01Z",
+  "lastAttemptAt": "2026-12-23T23:03:01Z",
   "sources": [
     {
       "id": "df-economia",
@@ -37,6 +37,23 @@
     }
   ],
   "items": [
+    {
+      "id": "29f05512327ec2981e",
+      "title": "Hacienda solicita estudio para identificar posibles obstáculos para el acceso a la vivienda",
+      "url": "https://www.latercera.com/pulso/noticia/hacienda-solicita-estudio-para-identificar-posibles-obstaculos-para-el-acceso-a-la-vivienda/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-23T18:26:44Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/4YCYFK3P65FMPM5O3EFSX3FICA.jpg?auth=5faeccd6d93200853c49ef3d26be5299fea3e6246d9dc2be44d8ee8721c81a13&smart=true&width=1024&height=683",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/hacienda-solicita-estudio-para-identificar-posibles-obstaculos-para-el-acceso-a-la-vivienda/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "¿Qué tan real es el sueño de la casa propia? Familias deberían destinar dos años de sueldo completo para un pie",
+        "checkedAt": "2026-12-23T23:03:01Z"
+      }
+    },
     {
       "id": "542bff4930b8a0ce07",
       "title": "Estas son las comunas donde podría haber un mayor impacto en los precios de departamentos con la exención del IVA",
@@ -131,13 +148,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-20T11:00:23Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/DZ6LTBQ6UNGHZHELCXXS44NPNY.jpg?auth=35631baaae9aeec2c870c6b6f7f3c68ba8294cdab8d1986040667ef798bae649&smart=true&width=5393&height=3893",
+        "url": "https://www.latercera.com/resizer/v2/DZ6LTBQ6UNGHZHELCXXS44NPNY.jpg?auth=35631baaae9aeec2c870c6b6f7f3c68ba8294cdab8d1986040667ef798bae649&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/guillermo-rolando-ministro-de-vivienda-el-numero-de-construccion-de-viviendas-esta-bajito/",
-        "origin": "rss",
-        "credit": "MARIO TELLEZ",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "17/12/2026 - GUILLERMO ROLANDO. Foto: Mario Tellez",
-        "checkedAt": "2026-12-20T21:40:05Z"
-      }
+        "checkedAt": "2026-12-23T23:03:01Z"
+      },
+      "imageCheckedAt": "2026-12-23T23:03:01Z"
     },
     {
       "id": "14cc880c1cdd029b0d",
@@ -844,21 +862,11 @@
         "alt": "Cuentas de la luz",
         "checkedAt": "2026-12-22T17:34:45Z"
       }
-    },
-    {
-      "id": "a07d306a066cf98303",
-      "title": "Estación Central, Independencia y Cerrillos lideran los arriendos más económicos de la Región Metropolitana",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/arriendos-mas-baratos-region-metropolitana/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-04T10:30:57Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z"
     }
   ],
   "imageStats": {
-    "total": 43,
-    "checkedArticles": 7,
-    "unavailable": 7
+    "total": 44,
+    "checkedArticles": 1,
+    "unavailable": 0
   }
 }

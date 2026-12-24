@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-23T23:03:01Z",
-  "lastAttemptAt": "2026-12-23T23:03:01Z",
+  "updatedAt": "2026-12-24T17:18:05Z",
+  "lastAttemptAt": "2026-12-24T17:18:05Z",
   "sources": [
     {
       "id": "df-economia",
@@ -37,6 +37,23 @@
     }
   ],
   "items": [
+    {
+      "id": "bff738b671ca3aef26",
+      "title": "Quiebra de Unión Inmobiliaria: acreedores aprueban remate del histórico edificio del Club de La Unión",
+      "url": "https://www.latercera.com/pulso/noticia/quiebra-de-union-inmobiliaria-acreedores-aprueban-remate-del-historico-edificio-del-club-de-la-union/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-24T14:50:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/SHXTYHRWC5DL5B2BBYD6DOPKVU.jpg?auth=3ad14cd91af46d2fad8cdf696b9023c6ef9fa4164b92de2ab218324d92def45a&smart=true&width=1510&height=913",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/quiebra-de-union-inmobiliaria-acreedores-aprueban-remate-del-historico-edificio-del-club-de-la-union/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-24T17:18:05Z"
+      }
+    },
     {
       "id": "29f05512327ec2981e",
       "title": "Hacienda solicita estudio para identificar posibles obstáculos para el acceso a la vivienda",
@@ -147,6 +164,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-20T11:00:23Z",
+      "imageCheckedAt": "2026-12-23T23:03:01Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/DZ6LTBQ6UNGHZHELCXXS44NPNY.jpg?auth=35631baaae9aeec2c870c6b6f7f3c68ba8294cdab8d1986040667ef798bae649&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/guillermo-rolando-ministro-de-vivienda-el-numero-de-construccion-de-viviendas-esta-bajito/",
@@ -154,8 +172,7 @@
         "credit": "La Tercera",
         "alt": "17/12/2026 - GUILLERMO ROLANDO. Foto: Mario Tellez",
         "checkedAt": "2026-12-23T23:03:01Z"
-      },
-      "imageCheckedAt": "2026-12-23T23:03:01Z"
+      }
     },
     {
       "id": "14cc880c1cdd029b0d",
@@ -345,7 +362,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z"
+      "imageCheckedAt": "2026-12-24T17:18:05Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -517,7 +534,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z"
+      "imageCheckedAt": "2026-12-24T17:18:05Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -653,7 +670,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z",
+      "imageCheckedAt": "2026-12-24T17:18:05Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -671,7 +688,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z",
+      "imageCheckedAt": "2026-12-24T17:18:05Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -689,7 +706,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z"
+      "imageCheckedAt": "2026-12-24T17:18:05Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -789,7 +806,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-23T17:23:39Z"
+      "imageCheckedAt": "2026-12-24T17:18:05Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -844,29 +861,11 @@
         "alt": "Santiago 28 de enero 2025. Fachada de Juzgados de Garantia y Tribunales de juicio oral peal en el centro de Justicia. Javier Torres/Aton Chile",
         "checkedAt": "2026-12-22T17:34:45Z"
       }
-    },
-    {
-      "id": "9ecd4f42a969748bcc",
-      "title": "Este lunes comienza la sexta convocatoria al Subsidio Eléctrico: ¿Cómo postular?",
-      "url": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Financiamiento",
-      "publishedAt": "2026-12-04T14:19:52Z",
-      "imageCheckedAt": "2026-12-22T17:34:45Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/TZM4XPE4NVGGVNT2USFIUUH3QU.jpg?auth=2aba72c390422660a9edc99e22744bbffb80993616a0b121c173adba95082ca8&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/servicios/noticia/este-lunes-comienza-la-sexta-convocatoria-al-subsidio-electrico-como-postular/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Cuentas de la luz",
-        "checkedAt": "2026-12-22T17:34:45Z"
-      }
     }
   ],
   "imageStats": {
     "total": 44,
-    "checkedArticles": 1,
-    "unavailable": 0
+    "checkedArticles": 6,
+    "unavailable": 6
   }
 }

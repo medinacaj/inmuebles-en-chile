@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "degraded",
+  "health": "empty",
   "updatedAt": "2026-12-24T22:59:23Z",
-  "lastAttemptAt": "2026-12-24T22:59:23Z",
+  "lastAttemptAt": "2026-12-25T17:15:03Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "sii-noticias",
@@ -130,6 +130,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-21T17:08:27Z",
+      "imageCheckedAt": "2026-12-24T22:59:23Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/FIUKUKKP4RHMJOA7TR2NL45VAU.jpg?auth=9cdcfb52dbd080c073943cf367d7245f827edde2d6df5b83b30780a797c4d4b9&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/radar-lt-mmcvalue-la-plataforma-que-mide-los-beneficios-de-la-construccion-industrializada/",
@@ -137,8 +138,7 @@
         "credit": "La Tercera",
         "alt": "foto play",
         "checkedAt": "2026-12-24T22:59:23Z"
-      },
-      "imageCheckedAt": "2026-12-24T22:59:23Z"
+      }
     },
     {
       "id": "90c2d4cc448ab7dea9",
@@ -148,6 +148,7 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-21T15:14:37Z",
+      "imageCheckedAt": "2026-12-24T22:59:23Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/Q4OGLLA6T5EBNNIYF5ZYR5Y6WY.jpg?auth=621dbfacc19e4e9d0d8d0f5ddba6f1dc5056f8bdfb61e972957e7f68a02084f0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/servicios/noticia/ultimos-dias-para-postular-al-subsidio-electrico-como-solicitar-la-rebaja-de-hasta-32-mil/",
@@ -155,8 +156,7 @@
         "credit": "La Tercera",
         "alt": "Últimos días para postular al Subsidio Eléctrico: ¿Cómo solicitar la rebaja de hasta $32 mil? Foto referencial de archivo",
         "checkedAt": "2026-12-24T22:59:23Z"
-      },
-      "imageCheckedAt": "2026-12-24T22:59:23Z"
+      }
     },
     {
       "id": "362cec9d4bf99085e6",
@@ -364,7 +364,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z"
+      "imageCheckedAt": "2026-12-25T17:15:03Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -536,7 +536,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z"
+      "imageCheckedAt": "2026-12-25T17:15:03Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -636,14 +636,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
-      "imageCheckedAt": "2026-12-21T19:50:22Z",
+      "imageCheckedAt": "2026-12-25T17:15:03Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
-        "checkedAt": "2026-12-21T19:50:22Z"
+        "checkedAt": "2026-12-25T17:15:03Z"
       }
     },
     {
@@ -654,14 +654,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
-      "imageCheckedAt": "2026-12-21T19:50:22Z",
+      "imageCheckedAt": "2026-12-25T17:15:03Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
-        "checkedAt": "2026-12-21T19:50:22Z"
+        "checkedAt": "2026-12-25T17:15:03Z"
       }
     },
     {
@@ -672,7 +672,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z",
+      "imageCheckedAt": "2026-12-25T17:15:03Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -690,7 +690,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z",
+      "imageCheckedAt": "2026-12-25T17:15:03Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -708,7 +708,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z"
+      "imageCheckedAt": "2026-12-25T17:15:03Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -808,7 +808,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-24T17:18:05Z"
+      "imageCheckedAt": "2026-12-25T17:15:03Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -867,7 +867,7 @@
   ],
   "imageStats": {
     "total": 44,
-    "checkedArticles": 16,
-    "unavailable": 0
+    "checkedArticles": 8,
+    "unavailable": 6
   }
 }

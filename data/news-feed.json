@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-25T22:59:20Z",
-  "lastAttemptAt": "2026-12-25T22:59:20Z",
+  "updatedAt": "2026-12-26T16:27:36Z",
+  "lastAttemptAt": "2026-12-26T16:27:36Z",
   "sources": [
     {
       "id": "df-economia",
@@ -37,6 +37,23 @@
     }
   ],
   "items": [
+    {
+      "id": "b1123fa313a7d3a2bb",
+      "title": "Crisis laboral: las opciones que analiza el ministro Schalper para su plan de subsidios al empleo",
+      "url": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-26T10:00:00Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/GHJHMKHBDFAJBGURGBE45D5Q4Q.jpg?auth=454365ec093154f3ef3d66790635514c2dabcd5ede46792484d03a23a0184441&smart=true&width=6240&height=4160",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-26T16:27:36Z"
+      }
+    },
     {
       "id": "adc006f210eb659a41",
       "title": "Corte de agua potable afecta a cerca de 1.600 viviendas en Puerto Montt y podría extenderse hasta ocho días más",
@@ -114,13 +131,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-22T19:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&smart=true&width=1142&height=1378",
+        "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&height=630&width=1200&focal=593%2C503",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/el-extenso-curriculum-de-cesar-rodriguez-que-se-puso-bajo-la-lupa-antes-de-confirmarlo-como-subsecretario-de-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-22T23:12:26Z"
-      }
+        "alt": "Presidente Kast nombra a César Rodríguez Rojas",
+        "checkedAt": "2026-12-26T16:27:36Z"
+      },
+      "imageCheckedAt": "2026-12-26T16:27:36Z"
     },
     {
       "id": "ac2330705270eb4750",
@@ -130,6 +148,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-22T12:21:30Z",
+      "imageCheckedAt": "2026-12-25T22:59:20Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&height=630&width=1200&focal=574%2C494",
         "sourceUrl": "https://www.latercera.com/politica/noticia/presidente-kast-nombra-a-cesar-rodriguez-rojas-como-nuevo-subsecretario-de-vivienda/",
@@ -137,8 +156,7 @@
         "credit": "La Tercera",
         "alt": "Presidente Kast nombra a César Rodríguez Rojas",
         "checkedAt": "2026-12-25T22:59:20Z"
-      },
-      "imageCheckedAt": "2026-12-25T22:59:20Z"
+      }
     },
     {
       "id": "2bd8ea667dc78ae4e4",
@@ -202,14 +220,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T15:19:39Z",
-      "imageCheckedAt": "2026-12-22T23:12:26Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/QNLZGPLGD5C7RNVUU6OJ47GEJ4.jpeg?auth=33ebb18588a2bd25669f10173b5778f85576ea833e1392a68cdea171bb066020&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/dos-detenidos-por-amenazas-con-arma-de-fuego-en-lo-espejo-incautan-armamento-y-municiones-en-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Dos detenidos por amenazas con arma de fuego en Lo Espejo: incautan armamento y municiones en vivienda",
-        "checkedAt": "2026-12-22T23:12:26Z"
+        "checkedAt": "2026-12-26T16:27:36Z"
       }
     },
     {
@@ -220,14 +238,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T10:00:00Z",
-      "imageCheckedAt": "2026-12-22T23:12:26Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/64BXOEZSLFGHZK56HV7YK3Z4IA.JPG?auth=cecb2c4f52a0941fe76f7c1bee5286d72664a8379e44fbc463f790a2a395d4d3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/un-relato-de-navidad-ia-que-dicen-los-modelos-sobre-el-comercio-electronico-las-tiendas-por-departamento-y-los-couriers/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "21 Diciembre 2025 Gente Compras Navidad, comercio, mall Costanera Center Foto: Andres Perez",
-        "checkedAt": "2026-12-22T23:12:26Z"
+        "checkedAt": "2026-12-26T16:27:36Z"
       }
     },
     {
@@ -328,14 +346,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T16:30:00Z",
-      "imageCheckedAt": "2026-12-22T23:12:26Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando",
-        "checkedAt": "2026-12-22T23:12:26Z"
+        "checkedAt": "2026-12-26T16:27:36Z"
       }
     },
     {
@@ -346,14 +364,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-16T16:03:38Z",
-      "imageCheckedAt": "2026-12-22T23:12:26Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Tomás Rau, ministro del Trabajo",
-        "checkedAt": "2026-12-22T23:12:26Z"
+        "checkedAt": "2026-12-26T16:27:36Z"
       }
     },
     {
@@ -364,14 +382,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T14:28:41Z",
-      "imageCheckedAt": "2026-12-22T23:12:26Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "PDI",
-        "checkedAt": "2026-12-22T23:12:26Z"
+        "checkedAt": "2026-12-26T16:27:36Z"
       }
     },
     {
@@ -382,7 +400,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z"
+      "imageCheckedAt": "2026-12-26T16:27:36Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -554,7 +572,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z"
+      "imageCheckedAt": "2026-12-26T16:27:36Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -690,7 +708,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -708,7 +726,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -726,7 +744,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z"
+      "imageCheckedAt": "2026-12-26T16:27:36Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -826,7 +844,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-25T17:15:03Z"
+      "imageCheckedAt": "2026-12-26T16:27:36Z"
     },
     {
       "id": "98a6fe4668e9584317",
@@ -845,29 +863,11 @@
         "alt": "Colo Colo y la U se enfrentan en el Nacional.",
         "checkedAt": "2026-12-25T22:59:20Z"
       }
-    },
-    {
-      "id": "ea4f7b30c86d51ed52",
-      "title": "Incendio destruye cuatro viviendas de un cité en Estación Central",
-      "url": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-12-04T18:41:21Z",
-      "imageCheckedAt": "2026-12-25T22:59:20Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/KYMJTMQMUFE3NHF7HHJKIBIO4E.jpg?auth=9c84d69706f202fef232982aa21119a11184a0e8b2331a39b40372d381af9e22&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-destruye-cuatro-viviendas-de-un-cite-en-estacion-central/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Foto referencial",
-        "checkedAt": "2026-12-25T22:59:20Z"
-      }
     }
   ],
   "imageStats": {
     "total": 44,
-    "checkedArticles": 13,
-    "unavailable": 0
+    "checkedArticles": 12,
+    "unavailable": 6
   }
 }

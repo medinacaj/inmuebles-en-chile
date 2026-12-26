@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-26T16:27:36Z",
-  "lastAttemptAt": "2026-12-26T16:27:36Z",
+  "updatedAt": "2026-12-26T21:56:13Z",
+  "lastAttemptAt": "2026-12-26T21:56:13Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,40 @@
     }
   ],
   "items": [
+    {
+      "id": "ffb1b207b09fad88eb",
+      "title": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
+      "url": "https://www.latercera.com/nacional/noticia/incendio-afecta-a-tres-viviendas-en-penalolen-nueve-companias-de-bomberos-combaten-las-llamas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-26T20:38:31Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/UCVH6JZVVBDMVBEH5PBYAELVGU.jpg?auth=337a08a963c458a2e20098a67c969823ba587ef9a8bff15043edf2f5f518efe0&smart=true&width=1920&height=1080",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-afecta-a-tres-viviendas-en-penalolen-nueve-companias-de-bomberos-combaten-las-llamas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
+        "checkedAt": "2026-12-26T21:56:13Z"
+      }
+    },
+    {
+      "id": "61f4840671993bac4f",
+      "title": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas",
+      "url": "https://www.latercera.com/nacional/noticia/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-potable-que-afecta-a-cerca-de-1600-viviendas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-26T19:28:25Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/QX4EGJMVCVH6ZP5RHBC4WANH3I.jpg?auth=aeddc13329db2fbc3bf474c0b210e4de2a561802d007b3808ba2a259c8e617c6&smart=true&width=1920&height=1080",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-potable-que-afecta-a-cerca-de-1600-viviendas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas",
+        "checkedAt": "2026-12-26T21:56:13Z"
+      }
+    },
     {
       "id": "b1123fa313a7d3a2bb",
       "title": "Crisis laboral: las opciones que analiza el ministro Schalper para su plan de subsidios al empleo",
@@ -51,7 +85,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "",
-        "checkedAt": "2026-12-26T16:27:36Z"
+        "checkedAt": "2026-12-26T21:56:13Z"
       }
     },
     {
@@ -114,13 +148,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-23T14:40:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/CJGAH5CUU5DVVIUL3FMLSHSIMA.jpeg?auth=f4a024be9f423174b0484b51ab6f079caae1012ba5908df6c51f0aa2824434d5&smart=true&width=2400&height=1600",
+        "url": "https://www.latercera.com/resizer/v2/CJGAH5CUU5DVVIUL3FMLSHSIMA.jpeg?auth=f4a024be9f423174b0484b51ab6f079caae1012ba5908df6c51f0aa2824434d5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estas-son-las-comunas-donde-podria-haber-un-mayor-impacto-en-los-precios-de-departamentos-con-la-exencion-del-iva/",
-        "origin": "rss",
-        "credit": "Pablo Vásquez R.",
+        "origin": "opengraph",
+        "credit": "La Tercera",
         "alt": "Departamentos",
-        "checkedAt": "2026-12-23T17:23:39Z"
-      }
+        "checkedAt": "2026-12-26T21:56:13Z"
+      },
+      "imageCheckedAt": "2026-12-26T21:56:13Z"
     },
     {
       "id": "d5517d2679baed09f6",
@@ -130,6 +165,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-22T19:00:00Z",
+      "imageCheckedAt": "2026-12-26T16:27:36Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&height=630&width=1200&focal=593%2C503",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/el-extenso-curriculum-de-cesar-rodriguez-que-se-puso-bajo-la-lupa-antes-de-confirmarlo-como-subsecretario-de-vivienda/",
@@ -137,8 +173,7 @@
         "credit": "La Tercera",
         "alt": "Presidente Kast nombra a César Rodríguez Rojas",
         "checkedAt": "2026-12-26T16:27:36Z"
-      },
-      "imageCheckedAt": "2026-12-26T16:27:36Z"
+      }
     },
     {
       "id": "ac2330705270eb4750",
@@ -835,39 +870,11 @@
         "alt": "Dia del Patrimonio Cultural 2026",
         "checkedAt": "2026-12-25T22:59:20Z"
       }
-    },
-    {
-      "id": "2efb6a6c1459ee3ba0",
-      "title": "Kast remueve a Iván Poduje del Ministerio de Vivienda tras disputa con la Dipres: los hitos de su gestión y su evaluación en encuestas",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/kast-pide-salida-ivan-poduje-ministerio-vivienda/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-05T00:03:04Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z"
-    },
-    {
-      "id": "98a6fe4668e9584317",
-      "title": "“Yo soy del Colo”: alcalde de Santiago descarta la construcción del Estadio de la U en el Parque O’Higgins",
-      "url": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-12-04T19:05:11Z",
-      "imageCheckedAt": "2026-12-25T22:59:20Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/RXEMIQ3XJNDFNNFK73FVWASUAY.jpg?auth=9cae069499ec356da8f62ac460f41e45895d241ded437033142980830dfaad82&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/el-deportivo/noticia/yo-soy-del-colo-alcalde-de-santiago-descarta-la-construccion-del-estadio-de-la-u-en-el-parque-ohiggins/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Colo Colo y la U se enfrentan en el Nacional.",
-        "checkedAt": "2026-12-25T22:59:20Z"
-      }
     }
   ],
   "imageStats": {
-    "total": 44,
-    "checkedArticles": 12,
-    "unavailable": 6
+    "total": 45,
+    "checkedArticles": 1,
+    "unavailable": 0
   }
 }

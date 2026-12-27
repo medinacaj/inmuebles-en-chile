@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-26T21:56:13Z",
-  "lastAttemptAt": "2026-12-26T21:56:13Z",
+  "updatedAt": "2026-12-27T16:58:46Z",
+  "lastAttemptAt": "2026-12-27T16:58:46Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,40 @@
     }
   ],
   "items": [
+    {
+      "id": "7f6325d1101564a1e6",
+      "title": "Adulta mayor de 66 años muere tras incendio en su vivienda en Quilicura",
+      "url": "https://www.latercera.com/nacional/noticia/adulta-mayor-de-66-anos-muere-tras-incendio-en-su-vivienda-en-quilicura/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-27T12:48:09Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/PPWTIIKJ7RBXDFNB6ULPVPZDEM.jpeg?auth=01c82bca0a0fa47467f92901bbf2f28d20efc7323bf0ebfbec5f52058260bba8&smart=true&width=1242&height=772",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/adulta-mayor-de-66-anos-muere-tras-incendio-en-su-vivienda-en-quilicura/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Adulta mayor de 66 años muere tras incendio en su vivienda en Quilicura",
+        "checkedAt": "2026-12-27T16:58:46Z"
+      }
+    },
+    {
+      "id": "e70a3d089793830917",
+      "title": "Senapred declara alerta roja para comuna de Navidad por incendio forestal cercano a viviendas",
+      "url": "https://www.latercera.com/nacional/noticia/senapred-declara-alerta-roja-para-comuna-de-navidad-por-incendio-forestal-cercano-a-viviendas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-26T22:48:09Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/GIV64MIPCRBQFOUIHUPARP4OWI.jpg?auth=6278941b16af0c6039afc406b653f7d1dc5d033322324b725aaeb9a53d220f75&smart=true&width=1280&height=854",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/senapred-declara-alerta-roja-para-comuna-de-navidad-por-incendio-forestal-cercano-a-viviendas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-27T16:58:46Z"
+      }
+    },
     {
       "id": "ffb1b207b09fad88eb",
       "title": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
@@ -131,13 +165,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-23T18:26:44Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/4YCYFK3P65FMPM5O3EFSX3FICA.jpg?auth=5faeccd6d93200853c49ef3d26be5299fea3e6246d9dc2be44d8ee8721c81a13&smart=true&width=1024&height=683",
+        "url": "https://www.latercera.com/resizer/v2/4YCYFK3P65FMPM5O3EFSX3FICA.jpg?auth=5faeccd6d93200853c49ef3d26be5299fea3e6246d9dc2be44d8ee8721c81a13&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/hacienda-solicita-estudio-para-identificar-posibles-obstaculos-para-el-acceso-a-la-vivienda/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "¿Qué tan real es el sueño de la casa propia? Familias deberían destinar dos años de sueldo completo para un pie",
-        "checkedAt": "2026-12-23T23:03:01Z"
-      }
+        "checkedAt": "2026-12-27T16:58:46Z"
+      },
+      "imageCheckedAt": "2026-12-27T16:58:46Z"
     },
     {
       "id": "542bff4930b8a0ce07",
@@ -147,6 +182,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-23T14:40:00Z",
+      "imageCheckedAt": "2026-12-26T21:56:13Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/CJGAH5CUU5DVVIUL3FMLSHSIMA.jpeg?auth=f4a024be9f423174b0484b51ab6f079caae1012ba5908df6c51f0aa2824434d5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estas-son-las-comunas-donde-podria-haber-un-mayor-impacto-en-los-precios-de-departamentos-con-la-exencion-del-iva/",
@@ -154,8 +190,7 @@
         "credit": "La Tercera",
         "alt": "Departamentos",
         "checkedAt": "2026-12-26T21:56:13Z"
-      },
-      "imageCheckedAt": "2026-12-26T21:56:13Z"
+      }
     },
     {
       "id": "d5517d2679baed09f6",
@@ -237,14 +272,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-20T11:00:23Z",
-      "imageCheckedAt": "2026-12-23T23:03:01Z",
+      "imageCheckedAt": "2026-12-27T16:58:46Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/DZ6LTBQ6UNGHZHELCXXS44NPNY.jpg?auth=35631baaae9aeec2c870c6b6f7f3c68ba8294cdab8d1986040667ef798bae649&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/guillermo-rolando-ministro-de-vivienda-el-numero-de-construccion-de-viviendas-esta-bajito/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "17/12/2026 - GUILLERMO ROLANDO. Foto: Mario Tellez",
-        "checkedAt": "2026-12-23T23:03:01Z"
+        "checkedAt": "2026-12-27T16:58:46Z"
       }
     },
     {
@@ -435,7 +470,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z"
+      "imageCheckedAt": "2026-12-27T16:58:46Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -607,7 +642,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z"
+      "imageCheckedAt": "2026-12-27T16:58:46Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -743,7 +778,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z",
+      "imageCheckedAt": "2026-12-27T16:58:46Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -761,7 +796,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z",
+      "imageCheckedAt": "2026-12-27T16:58:46Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -779,7 +814,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z"
+      "imageCheckedAt": "2026-12-27T16:58:46Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -834,47 +869,11 @@
         "alt": "Alvarado afirma que salida de Poduje respondió a la necesidad de un “cambio de dirección” en Vivienda",
         "checkedAt": "2026-12-25T22:59:20Z"
       }
-    },
-    {
-      "id": "1a14f81553c3bbeafb",
-      "title": "Grupo Indumotora e Ingevec se alían para un proyecto inmobiliario de más de US$ 50 millones",
-      "url": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Proyectos",
-      "publishedAt": "2026-12-05T10:00:00Z",
-      "imageCheckedAt": "2026-12-25T22:59:20Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/VXW2VNUL35GIDKTIWK6WEZWWGU.jpeg?auth=71c35ec945969655442fe7ec760777abc9d3e90cf5ce439889be2ae74e3d7065&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/pulso/noticia/grupo-indumotora-se-alia-ahora-con-ingevec-para-un-proyecto-inmobiliario-de-mas-de-us-50-millones/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Vicuña Mackenna 1130, Grupo Indumotora, Ingevec",
-        "checkedAt": "2026-12-25T22:59:20Z"
-      }
-    },
-    {
-      "id": "b0438c2e3d78f263fd",
-      "title": "Anticiparse para cuidar: la renovada misión del urbanismo",
-      "url": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-12-05T09:00:01Z",
-      "imageCheckedAt": "2026-12-25T22:59:20Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/TNP6KTD4QBBH5JYDGPRAZ2BDOQ.jpeg?auth=ae4602bb331777f90b113e58c5883aa6e7e68b4ff27593d4b850aad608469dc8&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/opinion/noticia/anticiparse-para-cuidar-la-renovada-mision-del-urbanismo/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Dia del Patrimonio Cultural 2026",
-        "checkedAt": "2026-12-25T22:59:20Z"
-      }
     }
   ],
   "imageStats": {
     "total": 45,
-    "checkedArticles": 1,
-    "unavailable": 0
+    "checkedArticles": 7,
+    "unavailable": 5
   }
 }

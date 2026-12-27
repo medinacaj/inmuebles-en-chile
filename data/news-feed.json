@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-27T16:58:46Z",
-  "lastAttemptAt": "2026-12-27T16:58:46Z",
+  "updatedAt": "2026-12-27T22:21:26Z",
+  "lastAttemptAt": "2026-12-27T22:21:26Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "id": "sii-noticias",
@@ -51,7 +51,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "Adulta mayor de 66 años muere tras incendio en su vivienda en Quilicura",
-        "checkedAt": "2026-12-27T16:58:46Z"
+        "checkedAt": "2026-12-27T22:21:26Z"
       }
     },
     {
@@ -164,6 +164,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-23T18:26:44Z",
+      "imageCheckedAt": "2026-12-27T16:58:46Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/4YCYFK3P65FMPM5O3EFSX3FICA.jpg?auth=5faeccd6d93200853c49ef3d26be5299fea3e6246d9dc2be44d8ee8721c81a13&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/hacienda-solicita-estudio-para-identificar-posibles-obstaculos-para-el-acceso-a-la-vivienda/",
@@ -171,8 +172,7 @@
         "credit": "La Tercera",
         "alt": "¿Qué tan real es el sueño de la casa propia? Familias deberían destinar dos años de sueldo completo para un pie",
         "checkedAt": "2026-12-27T16:58:46Z"
-      },
-      "imageCheckedAt": "2026-12-27T16:58:46Z"
+      }
     },
     {
       "id": "542bff4930b8a0ce07",
@@ -873,7 +873,7 @@
   ],
   "imageStats": {
     "total": 45,
-    "checkedArticles": 7,
-    "unavailable": 5
+    "checkedArticles": 0,
+    "unavailable": 0
   }
 }

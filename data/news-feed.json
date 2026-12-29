@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-29T18:05:44Z",
-  "lastAttemptAt": "2026-12-29T18:05:44Z",
+  "updatedAt": "2026-12-29T23:43:15Z",
+  "lastAttemptAt": "2026-12-29T23:43:15Z",
   "sources": [
     {
       "id": "df-economia",
@@ -51,7 +51,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "José Alaluf y Eduardo Israel.",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2026-12-29T23:43:15Z"
       }
     },
     {
@@ -97,13 +97,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-26T20:38:31Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/UCVH6JZVVBDMVBEH5PBYAELVGU.jpg?auth=337a08a963c458a2e20098a67c969823ba587ef9a8bff15043edf2f5f518efe0&smart=true&width=1920&height=1080",
+        "url": "https://www.latercera.com/resizer/v2/UCVH6JZVVBDMVBEH5PBYAELVGU.jpg?auth=337a08a963c458a2e20098a67c969823ba587ef9a8bff15043edf2f5f518efe0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-afecta-a-tres-viviendas-en-penalolen-nueve-companias-de-bomberos-combaten-las-llamas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
-        "checkedAt": "2026-12-26T21:56:13Z"
-      }
+        "checkedAt": "2026-12-29T23:43:15Z"
+      },
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "61f4840671993bac4f",
@@ -114,13 +115,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-26T19:28:25Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/QX4EGJMVCVH6ZP5RHBC4WANH3I.jpg?auth=aeddc13329db2fbc3bf474c0b210e4de2a561802d007b3808ba2a259c8e617c6&smart=true&width=1920&height=1080",
+        "url": "https://www.latercera.com/resizer/v2/QX4EGJMVCVH6ZP5RHBC4WANH3I.jpg?auth=aeddc13329db2fbc3bf474c0b210e4de2a561802d007b3808ba2a259c8e617c6&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-potable-que-afecta-a-cerca-de-1600-viviendas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas",
-        "checkedAt": "2026-12-26T21:56:13Z"
-      }
+        "checkedAt": "2026-12-29T23:43:15Z"
+      },
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "b1123fa313a7d3a2bb",
@@ -131,13 +133,14 @@
       "category": "Financiamiento",
       "publishedAt": "2026-12-26T10:00:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/GHJHMKHBDFAJBGURGBE45D5Q4Q.jpg?auth=454365ec093154f3ef3d66790635514c2dabcd5ede46792484d03a23a0184441&smart=true&width=6240&height=4160",
+        "url": "https://www.latercera.com/resizer/v2/GHJHMKHBDFAJBGURGBE45D5Q4Q.jpg?auth=454365ec093154f3ef3d66790635514c2dabcd5ede46792484d03a23a0184441&height=630&width=1200&focal=2748%2C1219",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-26T21:56:13Z"
-      }
+        "alt": "Schalper",
+        "checkedAt": "2026-12-29T23:43:15Z"
+      },
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "adc006f210eb659a41",
@@ -147,6 +150,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-25T19:31:34Z",
+      "imageCheckedAt": "2026-12-29T18:05:44Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TDGAR576ABAORINPNBNZFGI3W4.jpg?auth=511ff18deb6e067c8efe11fab639b0ee41144aabb6ae04b67681c153062dde27&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/corte-de-agua-potable-afecta-a-cerca-de-1600-viviendas-en-puerto-montt-y-podria-extenderse-hasta-ocho-dias-mas/",
@@ -154,8 +158,7 @@
         "credit": "La Tercera",
         "alt": "Corte de agua potable afecta a cerca de 1.600 viviendas en Puerto Montt y podría extenderse hasta ocho días más. Imagen referencial.",
         "checkedAt": "2026-12-29T18:05:44Z"
-      },
-      "imageCheckedAt": "2026-12-29T18:05:44Z"
+      }
     },
     {
       "id": "bff738b671ca3aef26",
@@ -201,14 +204,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-23T14:40:00Z",
-      "imageCheckedAt": "2026-12-26T21:56:13Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/CJGAH5CUU5DVVIUL3FMLSHSIMA.jpeg?auth=f4a024be9f423174b0484b51ab6f079caae1012ba5908df6c51f0aa2824434d5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estas-son-las-comunas-donde-podria-haber-un-mayor-impacto-en-los-precios-de-departamentos-con-la-exencion-del-iva/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Departamentos",
-        "checkedAt": "2026-12-26T21:56:13Z"
+        "checkedAt": "2026-12-29T23:43:15Z"
       }
     },
     {
@@ -453,14 +456,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-16T16:03:38Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Tomás Rau, ministro del Trabajo",
-        "checkedAt": "2026-12-26T16:27:36Z"
+        "checkedAt": "2026-12-29T23:43:15Z"
       }
     },
     {
@@ -471,14 +474,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T14:28:41Z",
-      "imageCheckedAt": "2026-12-26T16:27:36Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "PDI",
-        "checkedAt": "2026-12-26T16:27:36Z"
+        "checkedAt": "2026-12-29T23:43:15Z"
       }
     },
     {
@@ -489,7 +492,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z"
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -661,7 +664,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z"
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -797,7 +800,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -815,7 +818,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -833,7 +836,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z"
+      "imageCheckedAt": "2026-12-29T23:43:15Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -874,7 +877,7 @@
   ],
   "imageStats": {
     "total": 45,
-    "checkedArticles": 16,
-    "unavailable": 0
+    "checkedArticles": 11,
+    "unavailable": 5
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "empty",
-  "updatedAt": "2026-12-29T23:43:15Z",
-  "lastAttemptAt": "2026-12-30T17:41:39Z",
+  "health": "degraded",
+  "updatedAt": "2026-12-30T23:40:09Z",
+  "lastAttemptAt": "2026-12-30T23:40:09Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,40 @@
     }
   ],
   "items": [
+    {
+      "id": "9d3bc46de40518ac79",
+      "title": "Reportan tres viviendas afectadas en toma de Lampa por incendio forestal: fuego afecta a 180 hectáreas",
+      "url": "https://www.latercera.com/nacional/noticia/reportan-tres-viviendas-afectadas-en-toma-de-lampa-por-incendio-forestal-fuego-afecta-a-180-hectareas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-30T22:10:11Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/XWHEFGPTIFB5XELUJZYTCDHJWQ.png?auth=9dd41dfd291ceaccf7427ccbb96ce1f8431c773953b8952d043a6082e2084ffd&smart=true&width=1684&height=947",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/reportan-tres-viviendas-afectadas-en-toma-de-lampa-por-incendio-forestal-fuego-afecta-a-180-hectareas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Incendio en Lampa.",
+        "checkedAt": "2026-12-30T23:40:09Z"
+      }
+    },
+    {
+      "id": "ee37b46da42bae7b5b",
+      "title": "Crédito hipotecario a 40 años: la alternativa flexible de MetLife para facilitar el acceso a la vivienda",
+      "url": "https://www.latercera.com/publirreportajes/noticia/credito-hipotecario-a-40-anos-la-alternativa-flexible-de-metlife-para-facilitar-el-acceso-a-la-vivienda/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-30T20:00:31Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/RVORMSBSFBGY7KZ6LEAUV7K73A.jpg?auth=de7b73d2fa7701ef6a59865c5fc1ee2392a737a4afe932aee173a07cf4bdfbe2&smart=true&width=1920&height=1080",
+        "sourceUrl": "https://www.latercera.com/publirreportajes/noticia/credito-hipotecario-a-40-anos-la-alternativa-flexible-de-metlife-para-facilitar-el-acceso-a-la-vivienda/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "Crédito hipotecario a 40 años: la alternativa flexible de MetLife para facilitar el acceso a la vivienda",
+        "checkedAt": "2026-12-30T23:40:09Z"
+      }
+    },
     {
       "id": "a46b6e1cc944aa673f",
       "title": "Alaluf vs. Israel: la disputa entre dos socios del negocio inmobiliario en Huechuraba que escala en tribunales",
@@ -63,13 +97,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-27T12:48:09Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/PPWTIIKJ7RBXDFNB6ULPVPZDEM.jpeg?auth=01c82bca0a0fa47467f92901bbf2f28d20efc7323bf0ebfbec5f52058260bba8&smart=true&width=1242&height=772",
+        "url": "https://www.latercera.com/resizer/v2/PPWTIIKJ7RBXDFNB6ULPVPZDEM.jpeg?auth=01c82bca0a0fa47467f92901bbf2f28d20efc7323bf0ebfbec5f52058260bba8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/adulta-mayor-de-66-anos-muere-tras-incendio-en-su-vivienda-en-quilicura/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Adulta mayor de 66 años muere tras incendio en su vivienda en Quilicura",
-        "checkedAt": "2026-12-27T22:21:26Z"
-      }
+        "checkedAt": "2026-12-30T23:40:09Z"
+      },
+      "imageCheckedAt": "2026-12-30T23:40:09Z"
     },
     {
       "id": "e70a3d089793830917",
@@ -79,6 +114,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-26T22:48:09Z",
+      "imageCheckedAt": "2026-12-30T17:41:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/GIV64MIPCRBQFOUIHUPARP4OWI.jpg?auth=6278941b16af0c6039afc406b653f7d1dc5d033322324b725aaeb9a53d220f75&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/senapred-declara-alerta-roja-para-comuna-de-navidad-por-incendio-forestal-cercano-a-viviendas/",
@@ -86,8 +122,7 @@
         "credit": "La Tercera",
         "alt": "Brigadistas Conaf",
         "checkedAt": "2026-12-30T17:41:39Z"
-      },
-      "imageCheckedAt": "2026-12-30T17:41:39Z"
+      }
     },
     {
       "id": "ffb1b207b09fad88eb",
@@ -838,47 +873,11 @@
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
       "imageCheckedAt": "2026-12-30T17:41:39Z"
-    },
-    {
-      "id": "a263f8242630060f01",
-      "title": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
-      "url": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-12-06T11:49:57Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/UOFZTC5OL5AS5AWPFTPCTGRFT4.jpg?auth=882596fbbd664912c54a1c8f47ab17689687ed0bbb0646024e521f2763c38f6d&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/mundo/noticia/tormentas-y-granizos-dejan-al-menos-diez-viviendas-danadas-en-texas/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Tormentas y granizos dejan al menos diez viviendas dañadas en Texas",
-        "checkedAt": "2026-12-29T18:05:44Z"
-      }
-    },
-    {
-      "id": "8b97d0e816e8dc02a9",
-      "title": "Despliegan brigadas nocturnas para combatir incendio forestal cercano a viviendas en Paine",
-      "url": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
-      "source": "La Tercera",
-      "sourceId": "la-tercera",
-      "category": "Mercado",
-      "publishedAt": "2026-12-06T00:26:48Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
-      "image": {
-        "url": "https://www.latercera.com/resizer/v2/VRUZFPZGRVDSVJSX7XFYAS2O5I.jpg?auth=b8165c97ddf812bb820a4e41848f444490654d888e43cf4cc6842785d0a96216&height=630&width=1200&smart=true",
-        "sourceUrl": "https://www.latercera.com/nacional/noticia/despliegan-brigadas-nocturnas-para-combatir-incendio-forestal-en-paine/",
-        "origin": "opengraph",
-        "credit": "La Tercera",
-        "alt": "Incendio forestal Marcelo Hernandez/ Aton Chile.",
-        "checkedAt": "2026-12-29T18:05:44Z"
-      }
     }
   ],
   "imageStats": {
     "total": 45,
-    "checkedArticles": 8,
-    "unavailable": 5
+    "checkedArticles": 1,
+    "unavailable": 0
   }
 }

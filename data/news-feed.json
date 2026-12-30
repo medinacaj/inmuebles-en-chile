@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "degraded",
+  "health": "empty",
   "updatedAt": "2026-12-29T23:43:15Z",
-  "lastAttemptAt": "2026-12-29T23:43:15Z",
+  "lastAttemptAt": "2026-12-30T17:41:39Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "sii-noticias",
@@ -80,13 +80,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-26T22:48:09Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/GIV64MIPCRBQFOUIHUPARP4OWI.jpg?auth=6278941b16af0c6039afc406b653f7d1dc5d033322324b725aaeb9a53d220f75&smart=true&width=1280&height=854",
+        "url": "https://www.latercera.com/resizer/v2/GIV64MIPCRBQFOUIHUPARP4OWI.jpg?auth=6278941b16af0c6039afc406b653f7d1dc5d033322324b725aaeb9a53d220f75&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/senapred-declara-alerta-roja-para-comuna-de-navidad-por-incendio-forestal-cercano-a-viviendas/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
-        "alt": "",
-        "checkedAt": "2026-12-27T16:58:46Z"
-      }
+        "alt": "Brigadistas Conaf",
+        "checkedAt": "2026-12-30T17:41:39Z"
+      },
+      "imageCheckedAt": "2026-12-30T17:41:39Z"
     },
     {
       "id": "ffb1b207b09fad88eb",
@@ -96,6 +97,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-26T20:38:31Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UCVH6JZVVBDMVBEH5PBYAELVGU.jpg?auth=337a08a963c458a2e20098a67c969823ba587ef9a8bff15043edf2f5f518efe0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-afecta-a-tres-viviendas-en-penalolen-nueve-companias-de-bomberos-combaten-las-llamas/",
@@ -103,8 +105,7 @@
         "credit": "La Tercera",
         "alt": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
         "checkedAt": "2026-12-29T23:43:15Z"
-      },
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      }
     },
     {
       "id": "61f4840671993bac4f",
@@ -114,6 +115,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-26T19:28:25Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/QX4EGJMVCVH6ZP5RHBC4WANH3I.jpg?auth=aeddc13329db2fbc3bf474c0b210e4de2a561802d007b3808ba2a259c8e617c6&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-potable-que-afecta-a-cerca-de-1600-viviendas/",
@@ -121,8 +123,7 @@
         "credit": "La Tercera",
         "alt": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas",
         "checkedAt": "2026-12-29T23:43:15Z"
-      },
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      }
     },
     {
       "id": "b1123fa313a7d3a2bb",
@@ -132,6 +133,7 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-26T10:00:00Z",
+      "imageCheckedAt": "2026-12-29T23:43:15Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/GHJHMKHBDFAJBGURGBE45D5Q4Q.jpg?auth=454365ec093154f3ef3d66790635514c2dabcd5ede46792484d03a23a0184441&height=630&width=1200&focal=2748%2C1219",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
@@ -139,8 +141,7 @@
         "credit": "La Tercera",
         "alt": "Schalper",
         "checkedAt": "2026-12-29T23:43:15Z"
-      },
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      }
     },
     {
       "id": "adc006f210eb659a41",
@@ -186,14 +187,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-23T18:26:44Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z",
+      "imageCheckedAt": "2026-12-30T17:41:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/4YCYFK3P65FMPM5O3EFSX3FICA.jpg?auth=5faeccd6d93200853c49ef3d26be5299fea3e6246d9dc2be44d8ee8721c81a13&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/hacienda-solicita-estudio-para-identificar-posibles-obstaculos-para-el-acceso-a-la-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "¿Qué tan real es el sueño de la casa propia? Familias deberían destinar dos años de sueldo completo para un pie",
-        "checkedAt": "2026-12-27T16:58:46Z"
+        "checkedAt": "2026-12-30T17:41:39Z"
       }
     },
     {
@@ -294,14 +295,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-20T11:00:23Z",
-      "imageCheckedAt": "2026-12-27T16:58:46Z",
+      "imageCheckedAt": "2026-12-30T17:41:39Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/DZ6LTBQ6UNGHZHELCXXS44NPNY.jpg?auth=35631baaae9aeec2c870c6b6f7f3c68ba8294cdab8d1986040667ef798bae649&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/guillermo-rolando-ministro-de-vivienda-el-numero-de-construccion-de-viviendas-esta-bajito/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "17/12/2026 - GUILLERMO ROLANDO. Foto: Mario Tellez",
-        "checkedAt": "2026-12-27T16:58:46Z"
+        "checkedAt": "2026-12-30T17:41:39Z"
       }
     },
     {
@@ -492,7 +493,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      "imageCheckedAt": "2026-12-30T17:41:39Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -664,7 +665,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      "imageCheckedAt": "2026-12-30T17:41:39Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -800,7 +801,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2026-12-30T17:41:39Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -818,7 +819,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2026-12-30T17:41:39Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
@@ -836,7 +837,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z"
+      "imageCheckedAt": "2026-12-30T17:41:39Z"
     },
     {
       "id": "a263f8242630060f01",
@@ -877,7 +878,7 @@
   ],
   "imageStats": {
     "total": 45,
-    "checkedArticles": 11,
+    "checkedArticles": 8,
     "unavailable": 5
   }
 }

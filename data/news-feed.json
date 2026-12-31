@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-30T23:40:09Z",
-  "lastAttemptAt": "2026-12-30T23:40:09Z",
+  "updatedAt": "2026-12-31T17:55:52Z",
+  "lastAttemptAt": "2026-12-31T17:55:52Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "id": "sii-noticias",
@@ -38,8 +38,42 @@
   ],
   "items": [
     {
+      "id": "18f8d2ad0beda46de0",
+      "title": "Schalper adelanta cambios a los subsidios al empleo para que lleguen a las pymes: cuatro meses “no es suficiente”",
+      "url": "https://www.latercera.com/pulso/noticia/schalper-adelanta-cambios-a-los-subsidios-al-empleo-para-que-lleguen-a-las-pymes-cuatro-meses-no-es-suficiente/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Financiamiento",
+      "publishedAt": "2026-12-31T11:40:17Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/F2PITVWOQNBCZJNGO5GJA2CQUA.jpeg?auth=81202c2a5e59221c5c6456b2028efcce8e302e237362778684a8859a7c7f3696&smart=true&width=2400&height=1600",
+        "sourceUrl": "https://www.latercera.com/pulso/noticia/schalper-adelanta-cambios-a-los-subsidios-al-empleo-para-que-lleguen-a-las-pymes-cuatro-meses-no-es-suficiente/",
+        "origin": "rss",
+        "credit": "Pablo Vásquez R.",
+        "alt": "El ministro del Trabajo, Diego Schalper.",
+        "checkedAt": "2026-12-31T17:55:52Z"
+      }
+    },
+    {
+      "id": "e66f71238cf4f28e92",
+      "title": "Incendio estructural en Paine afectó a cuatro viviendas y dejó a cuatro personas fallecidas",
+      "url": "https://www.latercera.com/nacional/noticia/incendio-estructural-en-paine-afecto-a-cuatro-viviendas-y-dejo-a-cuatro-personas-fallecidas/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2026-12-31T11:28:04Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/JGFWXKW2XBE5LDXJJ5B5TS3GAA.jpeg?auth=29a58ac65b49281061b203b36229fbc257904207796ea0a8b4086d424a257106&smart=true&width=1162&height=601",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-estructural-en-paine-afecto-a-cuatro-viviendas-y-dejo-a-cuatro-personas-fallecidas/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "",
+        "checkedAt": "2026-12-31T17:55:52Z"
+      }
+    },
+    {
       "id": "9d3bc46de40518ac79",
-      "title": "Reportan tres viviendas afectadas en toma de Lampa por incendio forestal: fuego afecta a 180 hectáreas",
+      "title": "Reportan tres viviendas afectadas en toma de Lampa por incendio forestal: fuego afecta a 220 hectáreas",
       "url": "https://www.latercera.com/nacional/noticia/reportan-tres-viviendas-afectadas-en-toma-de-lampa-por-incendio-forestal-fuego-afecta-a-180-hectareas/",
       "source": "La Tercera",
       "sourceId": "la-tercera",
@@ -51,7 +85,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "Incendio en Lampa.",
-        "checkedAt": "2026-12-30T23:40:09Z"
+        "checkedAt": "2026-12-31T17:55:52Z"
       }
     },
     {
@@ -68,7 +102,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "Crédito hipotecario a 40 años: la alternativa flexible de MetLife para facilitar el acceso a la vivienda",
-        "checkedAt": "2026-12-30T23:40:09Z"
+        "checkedAt": "2026-12-31T17:55:52Z"
       }
     },
     {
@@ -96,6 +130,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-27T12:48:09Z",
+      "imageCheckedAt": "2026-12-30T23:40:09Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/PPWTIIKJ7RBXDFNB6ULPVPZDEM.jpeg?auth=01c82bca0a0fa47467f92901bbf2f28d20efc7323bf0ebfbec5f52058260bba8&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/adulta-mayor-de-66-anos-muere-tras-incendio-en-su-vivienda-en-quilicura/",
@@ -103,8 +138,7 @@
         "credit": "La Tercera",
         "alt": "Adulta mayor de 66 años muere tras incendio en su vivienda en Quilicura",
         "checkedAt": "2026-12-30T23:40:09Z"
-      },
-      "imageCheckedAt": "2026-12-30T23:40:09Z"
+      }
     },
     {
       "id": "e70a3d089793830917",
@@ -528,7 +562,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-30T17:41:39Z"
+      "imageCheckedAt": "2026-12-31T17:55:52Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -700,7 +734,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-30T17:41:39Z"
+      "imageCheckedAt": "2026-12-31T17:55:52Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -836,7 +870,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-30T17:41:39Z",
+      "imageCheckedAt": "2026-12-31T17:55:52Z",
       "image": {
         "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
         "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
@@ -845,39 +879,11 @@
         "alt": "",
         "checkedAt": "2026-12-07T23:51:49Z"
       }
-    },
-    {
-      "id": "556597197d9c2bf613",
-      "title": "Nueve proyectos de distintas regiones reciben el Premio Aporte Urbano 2026: vivienda social, patrimonio y recuperación de espacios públicos",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-07T07:11:37Z",
-      "imageCheckedAt": "2026-12-30T17:41:39Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/RAIMUNDO-RENCORET-1024x623.png",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/nueve-proyectos-de-distintas-regiones-reciben-el-premio-aporte-urbano-2026-vivienda-social-patrimonio-y-recuperacion-de-espacios-publicos/",
-        "origin": "rss",
-        "credit": "El Diario Inmobiliario",
-        "alt": "Raimundo Rencoret, presidente de la Cámara Chilena de la Construcción, durante la ceremonia del Premio Aporte Urbano 2026.",
-        "checkedAt": "2026-12-08T21:57:39Z"
-      }
-    },
-    {
-      "id": "8de631f73da40f9c33",
-      "title": "Departamentos de menor tamaño podrían cambiar el mapa residencial de la RM",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/departamentos-pequenos-santiago-cambios-oguc/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Mercado",
-      "publishedAt": "2026-12-07T07:11:28Z",
-      "imageCheckedAt": "2026-12-30T17:41:39Z"
     }
   ],
   "imageStats": {
-    "total": 45,
-    "checkedArticles": 1,
-    "unavailable": 0
+    "total": 46,
+    "checkedArticles": 3,
+    "unavailable": 3
   }
 }

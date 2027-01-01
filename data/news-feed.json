@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2026-12-31T23:39:44Z",
-  "lastAttemptAt": "2026-12-31T23:39:44Z",
+  "updatedAt": "2027-01-01T18:16:22Z",
+  "lastAttemptAt": "2027-01-01T18:16:22Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 3
+      "count": 1
     },
     {
       "id": "sii-noticias",
@@ -37,6 +37,23 @@
     }
   ],
   "items": [
+    {
+      "id": "8cc3de6de75f472e30",
+      "title": "24 proyectos del Municipio de Valparaíso avanzan en el proceso del Programa de Viviendas y Barrios del Minvu",
+      "url": "https://www.latercera.com/nacional/noticia/24-proyectos-del-municipio-de-valparaiso-avanzan-en-el-proceso-del-programa-de-viviendas-y-barrios-del-minvu/",
+      "source": "La Tercera",
+      "sourceId": "la-tercera",
+      "category": "Mercado",
+      "publishedAt": "2027-01-01T16:08:46Z",
+      "image": {
+        "url": "https://www.latercera.com/resizer/v2/JO4M4NEB6BCFFKNIHZSKA527QY.jpeg?auth=f70add7a477d0ac8a9f017997986655a56e0c1e658d763dfd915c28b8d48400e&smart=true&width=1600&height=1066",
+        "sourceUrl": "https://www.latercera.com/nacional/noticia/24-proyectos-del-municipio-de-valparaiso-avanzan-en-el-proceso-del-programa-de-viviendas-y-barrios-del-minvu/",
+        "origin": "rss",
+        "credit": "La Tercera",
+        "alt": "24 proyectos del Municipio de Valparaíso avanzan en el proceso del Programa de Viviendas y Barrios del Minvu",
+        "checkedAt": "2027-01-01T18:16:22Z"
+      }
+    },
     {
       "id": "18f8d2ad0beda46de0",
       "title": "Schalper adelanta cambios a los subsidios al empleo para que lleguen a las pymes: cuatro meses “no es suficiente”",
@@ -220,14 +237,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-25T19:31:34Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/TDGAR576ABAORINPNBNZFGI3W4.jpg?auth=511ff18deb6e067c8efe11fab639b0ee41144aabb6ae04b67681c153062dde27&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/corte-de-agua-potable-afecta-a-cerca-de-1600-viviendas-en-puerto-montt-y-podria-extenderse-hasta-ocho-dias-mas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Corte de agua potable afecta a cerca de 1.600 viviendas en Puerto Montt y podría extenderse hasta ocho días más. Imagen referencial.",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -292,14 +309,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-22T19:00:00Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&height=630&width=1200&focal=593%2C503",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/el-extenso-curriculum-de-cesar-rodriguez-que-se-puso-bajo-la-lupa-antes-de-confirmarlo-como-subsecretario-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Presidente Kast nombra a César Rodríguez Rojas",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -310,14 +327,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-22T12:21:30Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UT2FLBXST5DHZKQY3HNGQUP7F4.jpeg?auth=cc0f0f470f19a1895b0fa359dd2c9f4064bebc28a4790665e00099e051006d8e&height=630&width=1200&focal=574%2C494",
         "sourceUrl": "https://www.latercera.com/politica/noticia/presidente-kast-nombra-a-cesar-rodriguez-rojas-como-nuevo-subsecretario-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Presidente Kast nombra a César Rodríguez Rojas",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -382,14 +399,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T15:19:39Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/QNLZGPLGD5C7RNVUU6OJ47GEJ4.jpeg?auth=33ebb18588a2bd25669f10173b5778f85576ea833e1392a68cdea171bb066020&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/dos-detenidos-por-amenazas-con-arma-de-fuego-en-lo-espejo-incautan-armamento-y-municiones-en-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Dos detenidos por amenazas con arma de fuego en Lo Espejo: incautan armamento y municiones en vivienda",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -400,14 +417,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T10:00:00Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/64BXOEZSLFGHZK56HV7YK3Z4IA.JPG?auth=cecb2c4f52a0941fe76f7c1bee5286d72664a8379e44fbc463f790a2a395d4d3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/un-relato-de-navidad-ia-que-dicen-los-modelos-sobre-el-comercio-electronico-las-tiendas-por-departamento-y-los-couriers/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "21 Diciembre 2025 Gente Compras Navidad, comercio, mall Costanera Center Foto: Andres Perez",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -418,14 +435,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-19T04:22:23Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/5NKEBVPSUZFUPD4ZNEPM2BXV7M.jpeg?auth=640f523428ace615364ed366cc00d16f3bc462e053a91284a612a3c57be472a7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/detienen-a-sujeto-venezolano-por-secuestro-de-dos-bolivianos-en-san-bernardo-victimas-escaparon-desde-departamento/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "ECOH y carabineros realizan operativo en departamento de San Bernardo donde las víctimas permanecieron secuestradas.",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -508,14 +525,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T16:30:00Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/las-dificultades-del-nuevo-ministro-rolando-para-encontrar-un-subsecretario-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -562,7 +579,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2026-12-31T17:55:52Z"
+      "imageCheckedAt": "2027-01-01T18:16:22Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -680,14 +697,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T20:20:51Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/W235P52ZUNFSBMDXD3EM2YCRUE.jpg?auth=2c9cb2ec4d070f6e4b6dcbc3b1de5f427209607a4e29d13d7f540acedcef3757&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/priorizar-lo-urgente-y-presencia-de-la-industria-de-la-construccion-la-mirada-del-nuevo-titular-del-minvu-en-politica-habitacional/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, ministro de Vivienda y Urbanismo.",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -698,14 +715,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T18:18:20Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/KXCYC64EMZERVCXR7DHP746H5I.jpg?auth=bf1f042367722d3b83f80f7d0326968e273ab1ea692e805ee2d50fd6d1e9db63&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/natalia-aguilar-removida-de-vivienda-asumira-en-la-subsecretaria-de-la-segegob/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Natalia Aguilar",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -716,14 +733,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-09T15:10:37Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/XEKAL3HRDZDG7CRYOTR5ZG3J3Q.jpeg?auth=59ef31cc6b9c3224715f4ca59a148a86553bbd126f29dc9445778469a98b1973&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/el-sector-de-la-construccion-aplaude-llegada-de-guillermo-rolando-al-ministerio-de-vivienda-no-hay-mejor-persona/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -734,7 +751,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2026-12-31T17:55:52Z"
+      "imageCheckedAt": "2027-01-01T18:16:22Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -744,14 +761,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T23:50:26Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/3EDWEKB7JVGKRCXPA5JUJLU7OA.jpg?auth=6465af6194db32824fcbd68d153c00806675d6c73251b7c7e7623b927c4d26f0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/kast-opta-por-guillermo-rolando-para-vivienda-y-mantiene-la-cartera-en-manos-de-un-independiente/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Guillermo Rolando, Minvu",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -816,14 +833,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:56:00Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/YQXI4NIOXFGOTLVQFFE6DM5OPE.jpg?auth=8caf51d585fcec709c38af091f1d42dfd4b30cf4e0f6b7156c89ca62718713f7&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/videos/noticia/se-llevo-hasta-las-plantitas-asi-fue-la-salida-de-poduje-del-ministerio-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Poduje play",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -834,14 +851,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-07T15:43:46Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/6U24D5FKPRCOFABLQNADLYMZCE.jpg?auth=8763fa11363e9568b37f99ba1484fa460af64e2e33accc25a6fc661783350c6e&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/politica/noticia/vocero-evita-referirse-a-cifras-presentadas-por-poduje-y-anuncia-que-este-miercoles-se-dara-a-conocer-al-nuevo-ministro-de-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Foto: Mario Tellez",
-        "checkedAt": "2026-12-29T18:05:44Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     },
     {
@@ -852,38 +869,20 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-07T15:18:44Z",
-      "imageCheckedAt": "2026-12-29T18:05:44Z",
+      "imageCheckedAt": "2027-01-01T18:16:22Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/X4VUM4CXVNBAZKZGQTIEFNYWUQ.jpg?auth=74639068328ac5db38f968d9b49cbc9595618adb985c7d0ef2dc653914a019f3&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/los-efectos-en-el-credito-hipotecario-que-preve-la-cmf-tras-propuesta-que-modifica-costos-para-el-pie-de-una-vivienda/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "El precio de las viviendas creció tres veces más que los ingresos de los hogares en las últimas dos décadas",
-        "checkedAt": "2026-12-29T18:05:44Z"
-      }
-    },
-    {
-      "id": "d82bbcd0272bfe64f3",
-      "title": "Giovanni Prelle, director ejecutivo de usatusubsidio.cl: «El acceso a la primera vivienda exige planificación y una correcta elección del subsidio»",
-      "url": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
-      "source": "El Diario Inmobiliario",
-      "sourceId": "diario-inmobiliario",
-      "category": "Financiamiento",
-      "publishedAt": "2026-12-07T07:21:17Z",
-      "imageCheckedAt": "2026-12-31T17:55:52Z",
-      "image": {
-        "url": "https://eldiarioinmobiliario.cl/wp-content/uploads/2026/12/Giovanni-Prelle_EDI.jpeg",
-        "sourceUrl": "https://eldiarioinmobiliario.cl/destacadas/giovanni-prelle-director-ejecutivo-de-usatusubsidio-cl-el-acceso-a-la-primera-vivienda-exige-planificacion-y-una-correcta-eleccion-del-subsidio/",
-        "origin": "opengraph",
-        "credit": "El Diario Inmobiliario",
-        "alt": "",
-        "checkedAt": "2026-12-07T23:51:49Z"
+        "checkedAt": "2027-01-01T18:16:22Z"
       }
     }
   ],
   "imageStats": {
     "total": 46,
     "checkedArticles": 16,
-    "unavailable": 0
+    "unavailable": 2
   }
 }

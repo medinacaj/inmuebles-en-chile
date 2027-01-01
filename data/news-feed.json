@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "health": "degraded",
-  "updatedAt": "2027-01-01T18:16:22Z",
-  "lastAttemptAt": "2027-01-01T18:16:22Z",
+  "updatedAt": "2027-01-01T23:51:57Z",
+  "lastAttemptAt": "2027-01-01T23:51:57Z",
   "sources": [
     {
       "id": "df-economia",
@@ -51,7 +51,7 @@
         "origin": "rss",
         "credit": "La Tercera",
         "alt": "24 proyectos del Municipio de Valparaíso avanzan en el proceso del Programa de Viviendas y Barrios del Minvu",
-        "checkedAt": "2027-01-01T18:16:22Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -131,13 +131,14 @@
       "category": "Mercado",
       "publishedAt": "2026-12-29T14:50:00Z",
       "image": {
-        "url": "https://www.latercera.com/resizer/v2/WXDFQXHVMRHH7E5VIKFIGXW2V4.png?auth=4f093db5f84bf3e49ae6e9d35b10af3c689031c026c17e04083bd40e76b04a33&smart=true&width=1344&height=756",
+        "url": "https://www.latercera.com/resizer/v2/WXDFQXHVMRHH7E5VIKFIGXW2V4.png?auth=4f093db5f84bf3e49ae6e9d35b10af3c689031c026c17e04083bd40e76b04a33&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/alaluf-vs-israel-la-disputa-entre-dos-socios-del-negocio-inmobiliario-en-huechuraba-que-escala-en-tribunales/",
-        "origin": "rss",
+        "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "José Alaluf y Eduardo Israel.",
-        "checkedAt": "2026-12-29T23:43:15Z"
-      }
+        "checkedAt": "2027-01-01T23:51:57Z"
+      },
+      "imageCheckedAt": "2027-01-01T23:51:57Z"
     },
     {
       "id": "7f6325d1101564a1e6",
@@ -183,14 +184,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-26T20:38:31Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/UCVH6JZVVBDMVBEH5PBYAELVGU.jpg?auth=337a08a963c458a2e20098a67c969823ba587ef9a8bff15043edf2f5f518efe0&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/incendio-afecta-a-tres-viviendas-en-penalolen-nueve-companias-de-bomberos-combaten-las-llamas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Incendio afecta a tres viviendas en Peñalolén: nueve compañías de Bomberos combaten las llamas",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -201,14 +202,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-26T19:28:25Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/QX4EGJMVCVH6ZP5RHBC4WANH3I.jpg?auth=aeddc13329db2fbc3bf474c0b210e4de2a561802d007b3808ba2a259c8e617c6&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-potable-que-afecta-a-cerca-de-1600-viviendas/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -219,14 +220,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-26T10:00:00Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/GHJHMKHBDFAJBGURGBE45D5Q4Q.jpg?auth=454365ec093154f3ef3d66790635514c2dabcd5ede46792484d03a23a0184441&height=630&width=1200&focal=2748%2C1219",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/crisis-laboral-las-opciones-que-analiza-el-ministro-schalper-para-su-plan-de-subsidios-al-empleo/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Schalper",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -291,14 +292,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-23T14:40:00Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/CJGAH5CUU5DVVIUL3FMLSHSIMA.jpeg?auth=f4a024be9f423174b0484b51ab6f079caae1012ba5908df6c51f0aa2824434d5&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/estas-son-las-comunas-donde-podria-haber-un-mayor-impacto-en-los-precios-de-departamentos-con-la-exencion-del-iva/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Departamentos",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -543,14 +544,14 @@
       "sourceId": "la-tercera",
       "category": "Financiamiento",
       "publishedAt": "2026-12-16T16:03:38Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/ENIM4O4MVVDVBDDZBOQXW4UIW4.jpg?auth=e4b8d4f2ccd1ff84bdfe9265e6a565e9da6b3ea9b43362eb51eba19faac57dbf&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/ministro-rau-lamenta-falta-recursos-para-reforzar-los-subsidios-al-empleo-la-critica-es-gratis-y-gobernar-es-costoso/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "Tomás Rau, ministro del Trabajo",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -561,14 +562,14 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-16T14:28:41Z",
-      "imageCheckedAt": "2026-12-29T23:43:15Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/BMP5OSR2BVEWHPQ2MB2ZEQE7NQ.png?auth=5981156def0f6bb89016ef98ffa17ef54df599f8a4b12298a159b08ba5dc6eeb&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/nacional/noticia/allanan-seremi-de-vivienda-y-serviu-en-valparaiso-en-indagatoria-por-presuntas-irregularidades-en-reconstruccion-de-el-olivar/",
         "origin": "opengraph",
         "credit": "La Tercera",
         "alt": "PDI",
-        "checkedAt": "2026-12-29T23:43:15Z"
+        "checkedAt": "2027-01-01T23:51:57Z"
       }
     },
     {
@@ -882,7 +883,7 @@
   ],
   "imageStats": {
     "total": 46,
-    "checkedArticles": 16,
-    "unavailable": 2
+    "checkedArticles": 7,
+    "unavailable": 0
   }
 }

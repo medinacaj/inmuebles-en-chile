@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "health": "degraded",
+  "health": "empty",
   "updatedAt": "2027-01-01T23:51:57Z",
-  "lastAttemptAt": "2027-01-01T23:51:57Z",
+  "lastAttemptAt": "2027-01-02T16:56:12Z",
   "sources": [
     {
       "id": "df-economia",
@@ -27,7 +27,7 @@
       "id": "la-tercera",
       "name": "La Tercera",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "id": "sii-noticias",
@@ -130,6 +130,7 @@
       "sourceId": "la-tercera",
       "category": "Mercado",
       "publishedAt": "2026-12-29T14:50:00Z",
+      "imageCheckedAt": "2027-01-01T23:51:57Z",
       "image": {
         "url": "https://www.latercera.com/resizer/v2/WXDFQXHVMRHH7E5VIKFIGXW2V4.png?auth=4f093db5f84bf3e49ae6e9d35b10af3c689031c026c17e04083bd40e76b04a33&height=630&width=1200&smart=true",
         "sourceUrl": "https://www.latercera.com/pulso/noticia/alaluf-vs-israel-la-disputa-entre-dos-socios-del-negocio-inmobiliario-en-huechuraba-que-escala-en-tribunales/",
@@ -137,8 +138,7 @@
         "credit": "La Tercera",
         "alt": "José Alaluf y Eduardo Israel.",
         "checkedAt": "2027-01-01T23:51:57Z"
-      },
-      "imageCheckedAt": "2027-01-01T23:51:57Z"
+      }
     },
     {
       "id": "7f6325d1101564a1e6",
@@ -580,7 +580,7 @@
       "sourceId": "sii-noticias",
       "category": "Normativa",
       "publishedAt": "2026-12-15T21:12:01Z",
-      "imageCheckedAt": "2027-01-01T18:16:22Z"
+      "imageCheckedAt": "2027-01-02T16:56:12Z"
     },
     {
       "id": "9b5e53681033f1c117",
@@ -752,7 +752,7 @@
       "sourceId": "diario-inmobiliario",
       "category": "Mercado",
       "publishedAt": "2026-12-08T10:15:06Z",
-      "imageCheckedAt": "2027-01-01T18:16:22Z"
+      "imageCheckedAt": "2027-01-02T16:56:12Z"
     },
     {
       "id": "7f42110023c5d2a23a",
@@ -883,7 +883,7 @@
   ],
   "imageStats": {
     "total": 46,
-    "checkedArticles": 7,
-    "unavailable": 0
+    "checkedArticles": 2,
+    "unavailable": 2
   }
 }
